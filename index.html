@@ -106,19 +106,23 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--leaf);outline-offse
 
 /* Smooth scroll content */
 #smooth-wrapper{overflow:hidden}
+.is-touch #smooth-wrapper{overflow:visible;overflow-x:clip}
+.is-touch .hero_track{height:calc(2 * max(100vh,36rem));height:calc(2 * max(100svh,36rem))}
+.is-touch .section_hero{position:sticky;top:0}
+html.is-locked{overflow:hidden}
 .section_hero{position:relative;z-index:2;height:100vh;height:100svh;min-height:36rem;display:flex;flex-direction:column;justify-content:flex-start;align-items:center;padding-top:max(7.5rem,15vh);overflow:hidden;background:var(--bg)}
 .hero_title{position:relative;z-index:3;max-width:64rem;text-align:center;color:var(--ink)}
 .hero_content{position:relative;z-index:3;display:flex;flex-direction:column;align-items:center;gap:1.4rem;max-width:64rem;padding:0 var(--pad-r) 0 var(--pad-l);text-align:center}
 .hero_sub{max-width:40rem;font-size:1.25rem;line-height:1.35;color:var(--mist)}
 .hero_line{display:block}
 .hero_eyebrow{font-weight:500;font-size:1rem;letter-spacing:.01em;color:var(--leaf)}
-@media (max-height:800px) and (min-width:768px){.section_hero .hero_image-wrapper{height:30%}.section_hero{padding-top:max(6.5rem,13vh)}.hero_content{gap:1rem}}
+@media (max-height:800px) and (min-width:768px){.section_hero .hero_image-wrapper{--hy:70%}.section_hero{padding-top:max(6.5rem,13vh)}.hero_content{gap:1rem}}
 .hero_actions{display:flex;flex-wrap:wrap;justify-content:center;gap:.75rem;margin-top:.25rem}
-.hero_image-wrapper{position:absolute;z-index:0;bottom:0;left:50%;transform:translateX(-50%);width:22%;height:40%;overflow:hidden}
+.hero_image-wrapper{--hx:39%;--hy:60%;position:absolute;z-index:0;inset:0;overflow:hidden;-webkit-clip-path:inset(var(--hy) var(--hx) 0% var(--hx));clip-path:inset(var(--hy) var(--hx) 0% var(--hx));will-change:clip-path;transform:translateZ(0)}
 .hero_image{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .hero_mosaic{position:absolute;left:50%;bottom:0;width:100vw;height:100vh;height:100svh;min-height:32rem;transform:translateX(-50%);display:grid;grid-template-columns:repeat(5,minmax(0,1fr));grid-template-rows:repeat(3,minmax(0,1fr));gap:3px;background:var(--ink)}
 .hero_mosaic img{width:100%;height:100%;object-fit:cover;min-width:0;min-height:0}
-@media (max-width:767px){.hero_mosaic{grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:repeat(5,minmax(0,1fr));grid-auto-flow:dense}.hero_mosaic .hero_key{grid-column:2;grid-row:5}}
+@media (max-width:767px){.hero_mosaic{grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:repeat(5,minmax(0,1fr));grid-auto-flow:dense}.hero_mosaic .hero_key{grid-column:2;grid-row:5}.hero_image-wrapper{--hx:30%}}
 .hero_image_overlay{position:absolute;inset:0;z-index:2;opacity:0;background:var(--shade)}
 
 .container{max-width:80rem;margin:0 auto}
@@ -433,6 +437,7 @@ button.button{font-family:var(--text)}
 .quote__rows dd{margin:0;text-align:right;color:var(--ink)}
 .quote__rows dd.is-save{color:var(--leaf);font-weight:500}
 .compare__foot{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1rem 2rem;margin-top:1.5rem}
+.quotes_foot{margin-top:3rem}
 .compare__foot p{max-width:40rem;font-size:.95rem;line-height:1.45;color:var(--mist)}
 
 /* Category grid */
@@ -467,6 +472,21 @@ button.button{font-family:var(--text)}
   .compare{padding:1.25rem}
   .quote{padding:1.25rem}
 }
+
+/* New restaurants and branches */
+.section_open{padding-block:1rem 7rem}
+.open_grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:4rem;align-items:center}
+.open_media{aspect-ratio:4/5;max-width:100%;overflow:hidden;background:var(--tint)}
+.open_media img{width:100%;height:100%;object-fit:cover}
+.open_body{display:flex;flex-direction:column;align-items:flex-start;gap:1.25rem;min-width:0}
+.open_body .body-l{color:var(--mist);max-width:34rem}
+.open_list{list-style:none;margin:1rem 0 .75rem;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.5rem;width:100%}
+.open_list li{display:flex;flex-direction:column;gap:.35rem;padding-top:1rem;border-top:1px solid var(--line);min-width:0}
+.open_list h3{font-family:var(--display);font-weight:400;font-size:1.2rem;letter-spacing:-.01em;line-height:1.2}
+.open_list p{font-size:.98rem;line-height:1.4;color:var(--mist)}
+@media (max-width:991px){.open_grid{grid-template-columns:minmax(0,1fr);gap:2.5rem}.open_media{aspect-ratio:16/10}}
+@media (max-width:767px){.section_open{padding-block:0 4.5rem}}
+@media (max-width:479px){.open_list{grid-template-columns:minmax(0,1fr);gap:1rem}}
 
 /* Sourcing contracts */
 .section_contracts{background:var(--leaf);color:var(--white);padding-block:7rem;margin-bottom:5rem}
@@ -557,7 +577,7 @@ button.button{font-family:var(--text)}
   .section_experts,.section_cta{padding-block:4rem}
 }
 @media (prefers-reduced-motion:reduce){
-  .hero_image-wrapper{width:40%}
+  .hero_image-wrapper{--hx:30%}
   .button_orb,.menu-link-heading,.menu-link-bg,.footer_icon,.vb__side,.vb__media,.product_img img{transition:none}
   .rotator__caret{animation:none}
 }
@@ -612,6 +632,7 @@ button.button{font-family:var(--text)}
     <div class="menu-inner">
       <ul class="menu-list">
         <li class="menu-list-item"><a class="menu-link" href="#contracts"><p class="menu-link-heading">Contracts</p><div class="menu-link-bg"></div></a></li>
+        <li class="menu-list-item"><a class="menu-link" href="#opening"><p class="menu-link-heading">New openings</p><div class="menu-link-bg"></div></a></li>
         <li class="menu-list-item"><a class="menu-link" href="#vb"><p class="menu-link-heading">Vendors and buyers</p><div class="menu-link-bg"></div></a></li>
         <li class="menu-list-item"><a class="menu-link" href="#quotes"><p class="menu-link-heading">Quotations</p><div class="menu-link-bg"></div></a></li>
         <li class="menu-list-item"><a class="menu-link" href="#categories"><p class="menu-link-heading">Categories</p><div class="menu-link-bg"></div></a></li>
@@ -627,10 +648,12 @@ button.button{font-family:var(--text)}
   </nav>
 </div>
 
+<script>(function(){try{var m=window.matchMedia;if(m("(hover: none) and (pointer: coarse)").matches&&!m("(prefers-reduced-motion: reduce)").matches)document.documentElement.classList.add("is-touch")}catch(e){}})();</script>
 <div id="smooth-wrapper">
   <div id="smooth-content">
     <main id="top">
 
+      <div class="hero_track">
       <section class="section_hero" aria-label="Introduction">
         <div class="hero_content">
           <p class="hero_eyebrow">We know rising food costs hurt.</p>
@@ -646,6 +669,7 @@ button.button{font-family:var(--text)}
           <div class="hero_mosaic" role="img" aria-label="Real photos of what Sourceaze sources: vegetables, fruit, beef, lamb, chicken, fish, salmon, shrimps, dairy, frozen food, rice and grains, a meat cold store, kitchen equipment and restaurant fit-out"><img src="images/cats/veg.jpg" alt="" data-tile="veg"><img src="images/cats/dairy.jpg" alt="" data-tile="dairy"><img src="images/cats/fish.jpg" alt="" data-tile="fish"><img src="images/cats/dry.jpg" alt="" data-tile="dry"><img src="images/cats/fruit.jpg" alt="" data-tile="fruit"><img src="images/cats/poultry.jpg" alt="" data-tile="poultry"><img src="images/cats/m-coldstore.jpg" alt="" data-tile="coldstore"><img src="images/cats/shellfish.jpg" alt="" data-tile="shellfish"><img src="images/cats/frozen.jpg" alt="" data-tile="frozen"><img src="images/cats/m-spread.jpg" alt="" data-tile="spread"><img src="images/cats/equip.jpg" alt="" data-tile="equip"><img src="images/cats/lamb.jpg" alt="" data-tile="lamb"><img class="hero_key" src="images/cats/beef.jpg" alt="" data-tile="beef"><img src="images/products/salmon.jpg" alt="" data-tile="salmon"><img src="images/cats/capex.jpg" alt="" data-tile="capex"></div>
         </div>
       </section>
+      </div>
 
       <section class="section_statement pad" id="about" aria-label="What we do">
         <p class="statement" data-reveal>We connect <span class="rotator"><span class="rotator__word">restaurants</span><span class="rotator__caret" aria-hidden="true"></span></span> with trusted vendors for the best quality at the best price.</p>
@@ -708,6 +732,26 @@ button.button{font-family:var(--text)}
               <div class="care__item"><span class="care__n">Payment terms</span><h3>Monthly, 30 or 60 days</h3><p>Terms that suit your cash flow.</p></div>
               <div class="care__item"><span class="care__n">Reports</span><h3>Purchase reports your way</h3><p>Weekly or monthly, by category or location.</p></div>
             </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section_open pad" id="opening" aria-label="New restaurants and branches">
+        <div class="container open_grid">
+          <div class="open_media"><img src="images/cats/capex.jpg" alt="A newly fitted restaurant dining room" loading="lazy"></div>
+          <div class="open_body">
+            <p class="eyebrow">New restaurants and branches</p>
+            <h2 class="h2" data-split>Opening a new restaurant or branch?</h2>
+            <p class="body-l" data-reveal>From an empty unit to opening day. We find, quote and negotiate everything you need.</p>
+            <ul class="open_list">
+              <li><h3>Location</h3><p>Help finding the right spot.</p></li>
+              <li><h3>Design</h3><p>Designers matched to your concept.</p></li>
+              <li><h3>Contractors</h3><p>Fit-out teams, checked and compared.</p></li>
+              <li><h3>Kitchen equipment</h3><p>From ovens to cold rooms.</p></li>
+              <li><h3>Suppliers</h3><p>Food and packaging ready for day one.</p></li>
+              <li><h3>Quotes and negotiation</h3><p>3 to 5 quotes, the best price agreed.</p></li>
+            </ul>
+            <button class="button" type="button" data-role="buyer" data-plan="opening" data-open-drawer><span class="button_orb"></span><span class="button_text">Plan your opening</span></button>
           </div>
         </div>
       </section>
@@ -791,48 +835,9 @@ button.button{font-family:var(--text)}
             <li><span class="steps__n">3</span><h3>Compare side by side</h3><p>Price, brand and quality.</p></li>
             <li><span class="steps__n">4</span><h3>Approve and receive</h3><p>Our team delivers.</p></li>
           </ol>
-          <div class="compare" role="group" aria-labelledby="compare-title">
-            <div class="compare__head">
-              <p class="compare__title" id="compare-title">Beef topside, chilled · 200 kg a week</p>
-              <p class="compare__note">Example comparison. Prices are for illustration only.</p>
-            </div>
-            <div class="compare__grid">
-              <article class="quote">
-                <p class="quote__label">Quote A</p>
-                <p class="quote__price"><span>AED</span>36.40<small> per kg</small></p>
-                <dl class="quote__rows">
-                  <div><dt>Origin</dt><dd>Australia, grass-fed</dd></div>
-                  <div><dt>Quality</dt><dd>Chilled, same spec as today</dd></div>
-                  <div><dt>Payment</dt><dd>Cash on delivery</dd></div>
-                  <div><dt>Against your price</dt><dd>2% lower</dd></div>
-                </dl>
-              </article>
-              <article class="quote is-pick">
-                <p class="quote__badge">Same quality, best price</p>
-                <p class="quote__label">Quote B</p>
-                <p class="quote__price"><span>AED</span>33.60<small> per kg</small></p>
-                <dl class="quote__rows">
-                  <div><dt>Origin</dt><dd>Australia, grass-fed</dd></div>
-                  <div><dt>Quality</dt><dd>Chilled, same spec as today</dd></div>
-                  <div><dt>Payment</dt><dd>30 days</dd></div>
-                  <div><dt>Against your price</dt><dd class="is-save">10% lower</dd></div>
-                </dl>
-              </article>
-              <article class="quote">
-                <p class="quote__label">Quote C</p>
-                <p class="quote__price"><span>AED</span>27.90<small> per kg</small></p>
-                <dl class="quote__rows">
-                  <div><dt>Origin</dt><dd>Brazil, grain-fed</dd></div>
-                  <div><dt>Quality</dt><dd>Frozen, different spec</dd></div>
-                  <div><dt>Payment</dt><dd>15 days</dd></div>
-                  <div><dt>Against your price</dt><dd>25% lower, lower grade</dd></div>
-                </dl>
-              </article>
-            </div>
-            <div class="compare__foot">
-              <p>We recommend the same quality at the lowest price.</p>
-              <button class="button" type="button" data-role="buyer" data-plan="monthly" data-open-drawer><span class="button_orb"></span><span class="button_text">Start a sourcing contract</span></button>
-            </div>
+          <div class="compare__foot quotes_foot">
+            <p>We recommend the same quality at the lowest price.</p>
+            <button class="button" type="button" data-role="buyer" data-plan="monthly" data-open-drawer><span class="button_orb"></span><span class="button_text">Start a sourcing contract</span></button>
           </div>
         </div>
       </section>
@@ -864,37 +869,6 @@ button.button{font-family:var(--text)}
         </div>
       </section>
 
-
-      <section class="section_products pad" id="products" aria-label="Meat and seafood">
-        <div class="container">
-          <div class="products_head">
-            <p class="eyebrow">Meat and seafood</p>
-            <h2 class="h2" data-split>Premium cuts, the way you need them.</h2>
-          </div>
-          <div class="products_group" data-group="meat">
-            <p class="products_label">Meat</p>
-            <ul class="products_grid">
-          <li class="product"><a class="product_link" href="#catalog" data-find="Beef topside"><div class="product_img"><img src="images/products/beef-topside.jpg" alt="Beef topside" loading="lazy"></div><p class="product_name">Beef topside</p><p class="product_note">Lean, for roasting and slicing</p></a></li>
-          <li class="product"><a class="product_link" href="#catalog" data-find="Beef tenderloin"><div class="product_img"><img src="images/products/beef-tenderloin.jpg" alt="Beef tenderloin" loading="lazy"></div><p class="product_name">Beef tenderloin</p><p class="product_note">Whole fillet or steaks</p></a></li>
-          <li class="product"><a class="product_link" href="#catalog" data-find="Beef striploin"><div class="product_img"><img src="images/products/beef-striploin.jpg" alt="Beef striploin" loading="lazy"></div><p class="product_name">Beef striploin</p><p class="product_note">New York steaks</p></a></li>
-          <li class="product"><a class="product_link" href="#catalog" data-find="Lamb chops"><div class="product_img"><img src="images/products/lamb-chops.jpg" alt="Lamb chops" loading="lazy"></div><p class="product_name">Lamb chops</p><p class="product_note">Loin and rib chops</p></a></li>
-          <li class="product"><a class="product_link" href="#catalog" data-find="Lamb leg"><div class="product_img"><img src="images/products/lamb-leg.jpg" alt="Lamb leg" loading="lazy"></div><p class="product_name">Lamb leg</p><p class="product_note">Bone-in or boneless</p></a></li>
-          <li class="product"><a class="product_link" href="#catalog" data-find="Lamb rack"><div class="product_img"><img src="images/products/lamb-rack.jpg" alt="Lamb rack" loading="lazy"></div><p class="product_name">Lamb rack</p><p class="product_note">Frenched racks</p></a></li>
-            </ul>
-          </div>
-          <div class="products_group" data-group="seafood">
-            <p class="products_label">Seafood</p>
-            <ul class="products_grid">
-          <li class="product"><a class="product_link" href="#catalog" data-find="Salmon fillet"><div class="product_img"><img src="images/products/salmon.jpg" alt="Salmon fillet" loading="lazy"></div><p class="product_name">Salmon fillet</p><p class="product_note">Skin-on fillets</p></a></li>
-          <li class="product"><a class="product_link" href="#catalog" data-find="Barramundi fillet"><div class="product_img"><img src="images/products/barramundi.jpg" alt="Barramundi fillet" loading="lazy"></div><p class="product_name">Barramundi fillet</p><p class="product_note">Fresh and frozen</p></a></li>
-          <li class="product"><a class="product_link" href="#catalog" data-find="Sea bass"><div class="product_img"><img src="images/products/sea-bass.jpg" alt="Sea bass" loading="lazy"></div><p class="product_name">Sea bass</p><p class="product_note">Whole or filleted</p></a></li>
-          <li class="product"><a class="product_link" href="#catalog" data-find="Sea bream"><div class="product_img"><img src="images/products/sea-bream.jpg" alt="Sea bream" loading="lazy"></div><p class="product_name">Sea bream</p><p class="product_note">Whole, on ice</p></a></li>
-          <li class="product"><a class="product_link" href="#catalog" data-find="Tiger prawns"><div class="product_img"><img src="images/products/prawns.jpg" alt="Tiger prawns" loading="lazy"></div><p class="product_name">Tiger prawns</p><p class="product_note">Shell-on and peeled</p></a></li>
-          <li class="product"><a class="product_link" href="#catalog" data-find="Tuna loin"><div class="product_img"><img src="images/products/tuna.jpg" alt="Tuna loin" loading="lazy"></div><p class="product_name">Tuna loin</p><p class="product_note">Steaks and blocks</p></a></li>
-            </ul>
-          </div>
-        </div>
-      </section>
 
       <section class="section_catalog pad" id="catalog" aria-label="Search products">
         <div class="container">
@@ -930,7 +904,7 @@ button.button{font-family:var(--text)}
             <button class="button" type="button" id="cat-empty-btn"><span class="button_orb"></span><span class="button_text">Create a new request</span></button>
             <button class="linkbtn" type="button" id="cat-empty-all" hidden></button>
           </div>
-          <div class="catalog_more" id="cat-more-wrap"><button class="button is-secondary" type="button" id="cat-more"><span class="button_text">Show more</span></button></div>
+          <div class="catalog_more" id="cat-more-wrap"><button class="button is-secondary" type="button" id="cat-more"><span class="button_text">View more</span></button></div>
 
           <div class="newreq" id="newreq">
             <div class="newreq_intro">
@@ -1044,7 +1018,7 @@ button.button{font-family:var(--text)}
         </div>
         <div class="field" data-only="buyer">
           <label for="dr-plan">What do you need?</label>
-          <select class="input" id="dr-plan"><option value="monthly">Monthly sourcing contract</option><option value="yearly">Yearly sourcing contract</option><option value="request">One-off request for quotes</option></select>
+          <select class="input" id="dr-plan"><option value="monthly">Monthly sourcing contract</option><option value="yearly">Yearly sourcing contract</option><option value="opening">New restaurant or branch</option><option value="request">One-off request for quotes</option></select>
         </div>
         <ul class="rlist" id="dr-list"></ul>
         <p class="rempty" id="dr-empty" data-b="No items yet. For a contract, just send your details and we start by reviewing what you buy today. You can also add items with their MOQ from the catalog." data-v="No products yet. You can register as a supplier now, or search the catalog and add the products you supply with your MOQ.">No items yet. For a contract, just send your details and we start by reviewing what you buy today. You can also add items with their MOQ from the catalog.</p>
@@ -1238,6 +1212,8 @@ button.button{font-family:var(--text)}
 
   var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   gsap.registerPlugin(ScrollTrigger);
+  var touch = document.documentElement.classList.contains("is-touch");
+  ScrollTrigger.config({ ignoreMobileResize: true });
   if (typeof ScrollSmoother !== "undefined") gsap.registerPlugin(ScrollSmoother);
   if (typeof CustomEase !== "undefined") {
     gsap.registerPlugin(CustomEase);
@@ -1252,7 +1228,8 @@ button.button{font-family:var(--text)}
 
   /* Smooth scrolling */
   var smoother = null;
-  if (!reduce && typeof ScrollSmoother !== "undefined") {
+  /* Phones keep their own native scrolling, which is smoother there */
+  if (!reduce && !touch && typeof ScrollSmoother !== "undefined") {
     smoother = ScrollSmoother.create({ wrapper: "#smooth-wrapper", content: "#smooth-content", smooth: 0.5, effects: true });
   }
 
@@ -1306,7 +1283,7 @@ button.button{font-family:var(--text)}
       .fromTo(menuLinks, { yPercent: 140, rotate: 10, autoAlpha: 0 }, { yPercent: 0, rotate: 0, autoAlpha: 1, stagger: 0.05 }, "<+=0.35")
       .fromTo(fadeTargets, { autoAlpha: 0, yPercent: 50 }, { autoAlpha: 1, yPercent: 0, stagger: 0.04 }, "<+=0.2");
     document.addEventListener("keydown", trapFocus);
-    if (smoother) smoother.paused(true);
+    if (smoother) smoother.paused(true); else root.classList.add("is-locked");
   }
   function closeNav(focusButton) {
     navWrap.setAttribute("data-nav", "closed");
@@ -1321,7 +1298,7 @@ button.button{font-family:var(--text)}
       .to(menuButtonTexts, { yPercent: 0 }, "<")
       .set(navWrap, { display: "none" });
     document.removeEventListener("keydown", trapFocus);
-    if (smoother) smoother.paused(false);
+    if (smoother) smoother.paused(false); else root.classList.remove("is-locked");
     if (focusButton !== false) menuButton.focus();
   }
   document.querySelectorAll("[data-menu-toggle]").forEach(function (t) {
@@ -1370,17 +1347,22 @@ button.button{font-family:var(--text)}
 
   if (reduce) return;
 
-  /* Hero: pinned, the photo grows to fill the screen and the title turns white */
+  /* Hero: the photo opens out to fill the screen and the title turns white.
+     Desktop pins the hero; phones use CSS sticky, which the browser scrolls natively. */
   var mm = gsap.matchMedia();
+  var heroW = document.querySelector(".hero_image-wrapper");
   mm.add({ wide: "(min-width: 768px)", narrow: "(max-width: 767px)" }, function (ctx) {
-    var start = ctx.conditions.wide ? "22%" : "40%";
-    var mid = ctx.conditions.wide ? "44%" : "64%";
-    gsap.timeline({
-      scrollTrigger: { trigger: ".section_hero", start: "top top", end: "bottom top", scrub: true, pin: true, anticipatePin: 1 }
-    })
-      .set(".hero_image-wrapper", { visibility: "visible", width: start })
-      .fromTo(".hero_image-wrapper", { width: start }, { width: mid, duration: 1, ease: "power2.out" })
-      .to(".hero_image-wrapper", { width: "100%", height: "100%", ease: "sine.in", duration: 4 })
+    if (!heroW) return;
+    var cs = getComputedStyle(heroW);
+    var hx = parseFloat(cs.getPropertyValue("--hx")) || (ctx.conditions.wide ? 39 : 30);
+    var hy = parseFloat(cs.getPropertyValue("--hy")) || 60;
+    var mx = ctx.conditions.wide ? 28 : 18;
+    var st = touch
+      ? { trigger: ".hero_track", start: "top top", end: "bottom bottom", scrub: true }
+      : { trigger: ".section_hero", start: "top top", end: "bottom top", scrub: true, pin: true, anticipatePin: 1 };
+    gsap.timeline({ scrollTrigger: st })
+      .fromTo(heroW, { "--hx": hx + "%", "--hy": hy + "%" }, { "--hx": mx + "%", duration: 1, ease: "power2.out" })
+      .to(heroW, { "--hx": "0%", "--hy": "0%", ease: "sine.in", duration: 4 })
       .to(".hero_title, .hero_sub, .hero_eyebrow", { color: "#FFFFFF", ease: "sine.in", duration: 4 }, "<")
       .to(".hero_image_overlay", { opacity: 1, ease: "sine.in", duration: 4 }, "<");
   });
@@ -1420,7 +1402,7 @@ button.button{font-family:var(--text)}
 (function () {
   "use strict";
   var WHATSAPP = "971505355703";          /* Sourceaze WhatsApp number, digits with country code, for example 9715XXXXXXXX */
-  var PAGE = 24;
+  var PAGE = 8;
   var SZP = window.SZP || {};
   function SZ() { return window.SZ || {}; }
   function $(s) { return document.querySelector(s); }
@@ -1573,6 +1555,14 @@ button.button{font-family:var(--text)}
     return it.cat === cat;
   }
   function catLabel(cat) { return GROUPS[cat] ? GROUPS[cat][0] : CAT[cat]; }
+  /* With no search, show one item from each segment in turn, so the list opens with variety */
+  function mixed(list) {
+    var buckets = {}, order = [], out = [], i = 0;
+    list.forEach(function (it) { if (!buckets[it.cat]) { buckets[it.cat] = []; order.push(it.cat); } buckets[it.cat].push(it); });
+    if (SZP.interest && buckets[SZP.interest]) { order.splice(order.indexOf(SZP.interest), 1); order.unshift(SZP.interest); }
+    while (out.length < list.length) { order.forEach(function (c) { if (buckets[c][i]) out.push(buckets[c][i]); }); i++; }
+    return out;
+  }
   function results(cat) {
     var c = cat || view.cat, q = norm(view.q), toks = q ? q.split(" ") : [];
     function test(it, strict) { return toks.every(function (t) { return strict ? it.s.indexOf(" " + t) > -1 : it.s.indexOf(t) > -1; }); }
@@ -1582,6 +1572,7 @@ button.button{font-family:var(--text)}
       var score = function (it) { return it.n.indexOf(" " + q) === 0 ? 0 : it.n.indexOf(" " + q) > -1 ? 1 : it.n.indexOf(" " + toks[0]) > -1 ? 2 : 3; };
       list = list.map(function (it, i) { return [score(it), i, it]; }).sort(function (a, b) { return a[0] - b[0] || a[1] - b[1]; }).map(function (x) { return x[2]; });
     }
+    else if (c === "all" || GROUPS[c]) list = mixed(list);
     return list;
   }
   function row(it) {
@@ -1614,7 +1605,7 @@ button.button{font-family:var(--text)}
     }
   }
   var stT;
-  function refreshST() { clearTimeout(stT); stT = setTimeout(function () { if (window.ScrollTrigger && SZ().smoother) window.ScrollTrigger.refresh(); }, 300); }
+  function refreshST() { clearTimeout(stT); stT = setTimeout(function () { if (window.ScrollTrigger) window.ScrollTrigger.refresh(); }, 300); }
   function render() {
     var res = results(), total = res.length, frag = document.createDocumentFragment();
     res.slice(0, view.shown).forEach(function (it) { frag.appendChild(row(it)); });
@@ -1624,7 +1615,7 @@ button.button{font-family:var(--text)}
     else countEl.textContent = "Showing " + Math.min(view.shown, total) + " of " + total + " items" + (where || " we source in the Dubai market");
     listEl.hidden = !total;
     moreWrap.hidden = total <= view.shown;
-    moreBtn.querySelector(".button_text").textContent = "Show more (" + Math.max(0, total - view.shown) + " left)";
+    moreBtn.querySelector(".button_text").textContent = "View more";
     emptyEl.hidden = total > 0;
     if (!total) {
       emptyText.textContent = "No match for “" + view.q + "”" + where + ". We source far more than this list. Send it as a new request and our team finds it for you.";
@@ -1788,6 +1779,10 @@ button.button{font-family:var(--text)}
       $("#dr-count").textContent = "Your purchasing team on contract" + (n ? " · " + itemsWord(n) + " to start with" : "");
       $("#dr-heading").textContent = plan() === "yearly" ? "Yearly sourcing contract" : "Monthly sourcing contract";
       $("#dr-submit .button_text").textContent = "Start my contract";
+    } else if (plan() === "opening") {
+      $("#dr-count").textContent = "Location, design, contractors and suppliers" + (n ? " · " + itemsWord(n) : "");
+      $("#dr-heading").textContent = "New restaurant or branch";
+      $("#dr-submit .button_text").textContent = "Plan my opening";
     } else {
       $("#dr-count").textContent = n ? itemsWord(n) : "Add items from the catalog";
       $("#dr-heading").textContent = n ? "Your request" : "Request quotes";
@@ -1851,13 +1846,13 @@ button.button{font-family:var(--text)}
     toastEl.classList.remove("is-on");
     renderDrawer(); show("main"); drMsg("");
     drawer.classList.add("is-open"); drawer.setAttribute("aria-hidden", "false");
-    if (SZ().smoother) SZ().smoother.paused(true);
+    if (SZ().smoother) SZ().smoother.paused(true); else document.documentElement.classList.add("is-locked");
     document.addEventListener("keydown", trap);
     setTimeout(function () { $("#dr-close").focus({ preventScroll: true }); }, 60);
   }
   function closeDrawer() {
     drawer.classList.remove("is-open"); drawer.setAttribute("aria-hidden", "true");
-    if (SZ().smoother) SZ().smoother.paused(false);
+    if (SZ().smoother) SZ().smoother.paused(false); else document.documentElement.classList.remove("is-locked");
     document.removeEventListener("keydown", trap);
     if (lastFocus && lastFocus.focus && document.body.contains(lastFocus)) lastFocus.focus({ preventScroll: true });
   }
@@ -1891,7 +1886,7 @@ button.button{font-family:var(--text)}
   function makeRef() { return "SZ-" + (Date.now().toString(36).slice(-4) + Math.random().toString(36).slice(2, 4)).toUpperCase(); }
   function summary(ref, d) {
     var L = [];
-    var title = { account: "account request", supplier: "supplier registration", supply: "supply list", quote: "quote request", "contract-monthly": "monthly sourcing contract request", "contract-yearly": "yearly sourcing contract request" }[d.kind] || "request";
+    var title = { account: "account request", supplier: "supplier registration", supply: "supply list", quote: "quote request", "contract-monthly": "monthly sourcing contract request", "contract-yearly": "yearly sourcing contract request", opening: "new restaurant or branch request" }[d.kind] || "request";
     L.push("Sourceaze " + title + " " + ref);
     L.push(role === "vendor" ? "I want to supply" : "I want to buy");
     L.push("");
@@ -1901,7 +1896,7 @@ button.button{font-family:var(--text)}
     if (d.email) L.push("Email: " + d.email);
     L.push((role === "vendor" ? "Supplies from: " : "Delivery to: ") + d.emirate);
     L.push((role === "vendor" ? "Can supply: " : "Deliveries: ") + d.frequency);
-    if (d.plan) L.push("Plan: " + ({ monthly: "Monthly sourcing contract", yearly: "Yearly sourcing contract", request: "One-off request for quotes" }[d.plan] || d.plan));
+    if (d.plan) L.push("Plan: " + ({ monthly: "Monthly sourcing contract", yearly: "Yearly sourcing contract", opening: "New restaurant or branch", request: "One-off request for quotes" }[d.plan] || d.plan));
     if (role === "buyer") { L.push("Monthly spend: " + d.monthlySpend); L.push("Outlets: " + d.outlets); L.push("Quotations wanted: " + d.quotes); L.push("Priority: " + d.priority); }
     if (d.brands) L.push((role === "vendor" ? "Brands carried: " : "Preferred brands: ") + d.brands);
     if (d.items.length) {
@@ -1946,7 +1941,7 @@ button.button{font-family:var(--text)}
     if (val("dr-email") && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val("dr-email"))) { $("#dr-email").classList.add("is-invalid"); drMsg("Check the email address."); $("#dr-email").focus(); return; }
 
     var ref = makeRef();
-    var kind = role === "vendor" ? (basket.length ? "supply" : "supplier") : isContract() ? "contract-" + plan() : (basket.length ? "quote" : "account");
+    var kind = role === "vendor" ? (basket.length ? "supply" : "supplier") : isContract() ? "contract-" + plan() : plan() === "opening" ? "opening" : (basket.length ? "quote" : "account");
     var d = {
       ref: ref, kind: kind, role: role,
       business: val("dr-biz"), businessType: val("dr-type"), contact: val("dr-name"), phone: val("dr-phone"), email: val("dr-email"),
@@ -1981,7 +1976,7 @@ button.button{font-family:var(--text)}
         else throw err;
       }
       $("#dr-ref").textContent = ref;
-      $("#dr-done-text").textContent = kind.indexOf("contract") === 0 ? "Our team will call you to review what you buy today and set up your contract." : kind === "quote" ? "We will send you 3 to 5 quotations to compare on price, brand and quality." : kind === "account" ? "Our team will call you to open your account." : "Our team will call you to go through your products and prices.";
+      $("#dr-done-text").textContent = kind.indexOf("contract") === 0 ? "Our team will call you to review what you buy today and set up your contract." : kind === "opening" ? "Our team will call you to plan your opening: location, design, contractors and suppliers." : kind === "quote" ? "We will send you 3 to 5 quotations to compare on price, brand and quality." : kind === "account" ? "Our team will call you to open your account." : "Our team will call you to go through your products and prices.";
       $("#dr-photo-note").hidden = !photoMissed;
       basket = []; persist(); Object.keys(rows).forEach(syncRow); updateCounts();
       show("done"); $("#dr-done").focus({ preventScroll: true });
@@ -2035,12 +2030,22 @@ button.button{font-family:var(--text)}
   var header = document.querySelector(".header"), logo = document.querySelector(".nav-logo");
   if (!header || !logo) return;
   var els = Array.prototype.slice.call(document.querySelectorAll(".hero_image-wrapper, .section_contracts, .fw_image-wrapper, .footer_top, .vb__side.is-vendor"));
+  var heroW = document.querySelector(".hero_image-wrapper");
+  function rectOf(el) {
+    var b = el.getBoundingClientRect();
+    if (el !== heroW) return b;
+    var t = parseFloat(el.style.getPropertyValue("--hy")), x = parseFloat(el.style.getPropertyValue("--hx"));
+    if (isNaN(t) || isNaN(x)) { var cs = getComputedStyle(el); t = parseFloat(cs.getPropertyValue("--hy")); x = parseFloat(cs.getPropertyValue("--hx")); }
+    if (isNaN(t) || isNaN(x)) return b;
+    t /= 100; x /= 100;
+    return { width: b.width * (1 - 2 * x), left: b.left + b.width * x, right: b.right - b.width * x, top: b.top + b.height * t, bottom: b.bottom };
+  }
   var last = null;
   function check() {
     var r = logo.getBoundingClientRect(), x = r.left + r.width / 2, y = r.top + r.height / 2, dark = false;
     if (!header.hasAttribute("data-nav-open")) {
       for (var i = 0; i < els.length; i++) {
-        var b = els[i].getBoundingClientRect();
+        var b = rectOf(els[i]);
         if (b.width && x >= b.left && x <= b.right && y >= b.top && y <= b.bottom) { dark = true; break; }
       }
     }
