@@ -1,0 +1,2055 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#1E6B3A">
+<meta property="og:title" content="Sourceaze | We cut your food costs. Not your quality.">
+<meta property="og:description" content="Your purchasing team on a monthly or yearly contract, for restaurants, caterers and hotels across the UAE.">
+<meta property="og:image" content="https://sourceaze.com/images/cats/beef.jpg">
+<meta property="og:url" content="https://sourceaze.com/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%231E6B3A'/%3E%3Cpath d='M70 30 C70 16 30 14 30 34 C30 52 70 48 70 68 C70 86 30 84 30 70' fill='none' stroke='%239ED65C' stroke-width='13' stroke-linecap='round'/%3E%3C/svg%3E">
+<style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
+<title>Sourceaze | Food sourcing for restaurants, caterers and hotels in the UAE</title>
+<meta name="description" content="Sourceaze is your purchasing team on a monthly or yearly contract. We source every food and FMCG item restaurants, caterers and hotels buy in the UAE, with 3 to 5 quotes, the same quality and lower costs.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500&family=Inter:wght@300;400;500&display=swap">
+<style>
+/* Layout: editorial one-page site on a pale leaf ground. Fixed header over a smooth-scrolled column:
+   pinned hero, intro, staggered image pair, full-width image, category trio, CTA band, rounded footer.
+   Brand: Sora (display, wordmark) + Inter (text); leaf, fresh and ink greens from the Sourceaze brand book. */
+:root{
+  --bg:#EEF5E8; --ink:#14231B; --leaf:#1E6B3A; --leaf-deep:#164F2C; --fresh:#9ED65C;
+  --mist:#55705E; --on-leaf:#D6EBD9; --white:#FFFFFF; --shade:rgba(20,35,27,.5);
+  --display:Sora,"Inter",system-ui,sans-serif; --text:Inter,system-ui,sans-serif;
+  --pad-l:max(5vw,16px,env(safe-area-inset-left,0px)); --pad-r:max(5vw,16px,env(safe-area-inset-right,0px));
+  --header-blur:0px; --line:rgba(20,35,27,.12); --tint:#DDEBD3; --error:#B3261E;
+  color-scheme:light;
+}
+html{font-size:clamp(14px,calc(10.5px + .35vw),18px)}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--text);font-weight:300;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+p{margin:0}
+h1,h2,h3{margin:0;font-weight:400}
+a:focus-visible,button:focus-visible{outline:2px solid var(--leaf);outline-offset:3px}
+.skip{position:fixed;left:16px;top:-80px;z-index:200;padding:.7rem 1rem;border-radius:.5rem;background:var(--leaf);color:var(--white);text-decoration:none;font-weight:500}
+.skip:focus{top:12px}
+
+/* Wordmark: Sourc + split e + aze */
+.wm{font-family:var(--display);font-weight:500;letter-spacing:-.02em;line-height:1;white-space:nowrap;color:var(--ink)}
+.wm .split{position:relative;display:inline-block;color:var(--leaf)}
+.wm .e-l{position:absolute;left:0;top:0;color:var(--ink);clip-path:inset(0 50% 0 0)}
+.wm .aze{color:var(--leaf)}
+.wm.rev{color:var(--white)} .wm.rev .split,.wm.rev .aze{color:var(--fresh)} .wm.rev .e-l{color:var(--white)}
+
+/* Shared type */
+.h1{font-family:var(--display);font-weight:400;font-size:clamp(2.5rem,4.85vw,4.5rem);line-height:1.07;letter-spacing:-.025em;text-wrap:balance}
+.h2{font-family:var(--display);font-weight:400;font-size:clamp(2.2rem,3.9vw,3.6rem);line-height:1.2;letter-spacing:-.025em;text-wrap:balance}
+.lede{font-family:var(--display);font-weight:300;font-size:2.125rem;line-height:1.2;letter-spacing:-.015em}
+.body-l{font-size:1.25rem;line-height:1.3}
+.text-link{display:inline-flex;align-items:center;gap:.5rem;font-size:1.25rem;font-weight:400;text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:.1rem;transition:opacity .2s ease}
+.text-link:hover{opacity:.5}
+.text-link svg{width:1em;height:1em}
+
+/* Buttons */
+.button{position:relative;display:inline-flex;align-items:center;overflow:hidden;isolation:isolate;border-radius:.5rem;border:1px solid transparent;background:var(--leaf);color:var(--white);padding:.8rem 1.05rem .85rem;text-decoration:none;font:400 1.25rem/1 var(--text);letter-spacing:.025rem;cursor:pointer;transition:color .5s ease-in-out}
+.button_orb{position:absolute;left:1.1rem;top:50%;width:.5rem;height:.5rem;border-radius:50%;background:var(--fresh);transform:translate(-50%,-50%);z-index:0;transition:width .5s ease-in-out,height .5s ease-in-out}
+.button_text{position:relative;z-index:1;margin-left:1.25rem}
+.button:hover{color:var(--ink)}
+.button:hover .button_orb{width:30rem;height:30rem}
+.button.is-secondary{background:transparent;border-color:var(--ink);color:var(--ink);transition:background .2s,color .2s}
+.button.is-secondary:hover{background:var(--leaf);color:var(--fresh)}
+.button.is-secondary .button_text{margin-left:0}
+
+/* Header */
+.header{position:fixed;inset:0 0 auto;z-index:110;padding:calc(2rem + env(safe-area-inset-top,0px)) var(--pad-r) 2rem var(--pad-l);-webkit-backdrop-filter:blur(var(--header-blur));backdrop-filter:blur(var(--header-blur));transition:background-color .3s}
+.nav-wrapper{display:grid;grid-template-columns:1fr auto 1fr;align-items:center}
+.nav-left{justify-self:start;display:flex}
+.nav-logo{justify-self:center;text-decoration:none;display:flex;transition:transform .2s}
+.nav-logo:hover{transform:scale(1.1)}
+.nav-logo .wm{font-size:2.1rem}
+/* Header over dark areas: reversed logo and light controls */
+.header .wm,.header .wm .split,.header .wm .aze,.header .wm .e-l{transition:color .35s ease}
+.header.is-dark .wm{color:var(--white)}
+.header.is-dark .wm .split,.header.is-dark .wm .aze{color:var(--fresh)}
+.header.is-dark .wm .e-l{color:var(--white)}
+.header.is-dark .menu-button{border-color:var(--white);color:var(--white)}
+.header.is-dark .menu-button:hover{background:var(--fresh);border-color:var(--fresh);color:var(--ink)}
+.header.is-dark .nav-right .button{background:var(--fresh);color:var(--ink)}
+.header.is-dark .nav-right .button .button_orb{background:var(--white)}
+.nav-right{justify-self:end}
+.menu-button{display:flex;align-items:center;background:transparent;border:1px solid var(--ink);border-radius:.5rem;padding:.8rem 1rem .9rem;color:var(--ink);font:400 1.25rem/1 var(--text);cursor:pointer;transition:background .2s,color .2s}
+.menu-button:hover,[data-nav-open] .menu-button{background:var(--leaf);color:var(--fresh);border-color:var(--leaf)}
+.menu-button-text{display:flex;flex-direction:column;height:1.125em;line-height:1.125em;overflow:hidden}
+.menu-button-text p{line-height:1.125em}
+
+/* Full-screen menu */
+.nav{position:fixed;inset:0;z-index:100;display:none}
+.overlay{position:absolute;inset:0;background:rgba(20,35,27,.4);cursor:pointer}
+.menu{position:relative;width:100vw;height:100%;display:flex;flex-direction:column;overflow:hidden}
+.menu-bg{position:absolute;inset:0}
+.bg-panel{position:absolute;inset:0}
+.bg-panel.first{background:var(--leaf)}
+.bg-panel.second{background:var(--white)}
+.bg-panel.third{background:var(--fresh);display:flex}
+.bg-panel_image{width:50%;height:100%;margin-left:auto;object-fit:cover;filter:grayscale(1) contrast(1.08)}
+.menu-inner{position:relative;z-index:1;width:50%;height:100%;display:flex;flex-direction:column;justify-content:space-between;padding:calc(9rem + env(safe-area-inset-top,0px)) 0 4vh;overflow:auto}
+.menu-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
+.menu-list-item{position:relative;height:clamp(2.9em,13vh,5em);margin-bottom:2vh;overflow:hidden}
+.menu-link{position:relative;display:flex;padding:.3em 0 .75em var(--pad-l);text-decoration:none}
+.menu-link-heading{position:relative;z-index:1;font-family:var(--display);font-weight:400;font-size:clamp(2rem,7vh,4rem);line-height:.9;letter-spacing:-.025em;color:var(--ink);text-shadow:0 1.25em 0 var(--fresh);transition:transform .55s cubic-bezier(.65,.05,0,1)}
+.menu-link-bg{position:absolute;inset:0;z-index:0;background:var(--leaf);transform:scaleY(0);transform-origin:50% 100%;transition:transform .55s cubic-bezier(.65,.05,0,1)}
+.menu-link:hover .menu-link-heading,.menu-link:focus-visible .menu-link-heading{transform:translateY(-1.25em);transition-delay:.1s}
+.menu-link:hover .menu-link-bg,.menu-link:focus-visible .menu-link-bg{transform:scaleY(1)}
+.menu-details{padding-left:var(--pad-l);display:flex;flex-direction:column;gap:.4rem;font-size:1rem;line-height:1.3;font-style:normal}
+
+/* Smooth scroll content */
+#smooth-wrapper{overflow:hidden}
+.section_hero{position:relative;z-index:2;height:100vh;height:100svh;min-height:36rem;display:flex;flex-direction:column;justify-content:flex-start;align-items:center;padding-top:max(7.5rem,15vh);overflow:hidden;background:var(--bg)}
+.hero_title{position:relative;z-index:3;max-width:64rem;text-align:center;color:var(--ink)}
+.hero_content{position:relative;z-index:3;display:flex;flex-direction:column;align-items:center;gap:1.4rem;max-width:64rem;padding:0 var(--pad-r) 0 var(--pad-l);text-align:center}
+.hero_sub{max-width:40rem;font-size:1.25rem;line-height:1.35;color:var(--mist)}
+.hero_line{display:block}
+.hero_eyebrow{font-weight:500;font-size:1rem;letter-spacing:.01em;color:var(--leaf)}
+@media (max-height:800px) and (min-width:768px){.section_hero .hero_image-wrapper{height:30%}.section_hero{padding-top:max(6.5rem,13vh)}.hero_content{gap:1rem}}
+.hero_actions{display:flex;flex-wrap:wrap;justify-content:center;gap:.75rem;margin-top:.25rem}
+.hero_image-wrapper{position:absolute;z-index:0;bottom:0;left:50%;transform:translateX(-50%);width:22%;height:40%;overflow:hidden}
+.hero_image{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero_mosaic{position:absolute;left:50%;bottom:0;width:100vw;height:100vh;height:100svh;min-height:32rem;transform:translateX(-50%);display:grid;grid-template-columns:repeat(5,minmax(0,1fr));grid-template-rows:repeat(3,minmax(0,1fr));gap:3px;background:var(--ink)}
+.hero_mosaic img{width:100%;height:100%;object-fit:cover;min-width:0;min-height:0}
+@media (max-width:767px){.hero_mosaic{grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:repeat(5,minmax(0,1fr));grid-auto-flow:dense}.hero_mosaic .hero_key{grid-column:2;grid-row:5}}
+.hero_image_overlay{position:absolute;inset:0;z-index:2;opacity:0;background:var(--shade)}
+
+.container{max-width:80rem;margin:0 auto}
+.pad{padding-left:var(--pad-l);padding-right:var(--pad-r)}
+
+.section_intro{padding-block:4rem}
+.intro_text-wrapper{max-width:55rem;display:flex;flex-direction:column;align-items:flex-start;gap:2rem}
+
+.section_images{padding-top:8rem;padding-bottom:6rem}
+.images_grid{display:grid;grid-template-columns:1fr 1fr;gap:1.25rem;padding-top:6rem}
+.images_image-container.is-raised{margin-top:-15rem}
+.images_image-wrapper{aspect-ratio:41/53;overflow:hidden}
+.images_image{width:100%;height:130%;object-fit:cover}
+
+.section_fullwidth{padding-block:3rem}
+.fw_content{position:relative}
+.fw_image-wrapper{position:relative;aspect-ratio:3/2;overflow:hidden}
+.fw_image{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.fw_overlay{position:absolute;inset:0;z-index:2;background:var(--shade)}
+.fw_text-wrapper{position:absolute;z-index:3;top:2rem;left:2rem;max-width:50rem;display:flex;flex-direction:column;align-items:flex-start;gap:2rem;color:var(--white);padding-right:2rem}
+
+.section_experts{padding-block:6rem}
+.experts_content{display:flex;flex-direction:column;align-items:center;text-align:center;gap:2rem;min-height:max(100vh,70rem)}
+.experts_heading{max-width:48rem}
+.experts_grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;width:100%;margin:auto 0;text-align:left}
+.experts_image{aspect-ratio:403/520;overflow:hidden}
+.experts_image img{width:100%;height:100%;object-fit:cover}
+.experts_caption{margin-top:.75rem;font-size:1rem;font-weight:400;color:var(--mist)}
+
+.section_cta{background:var(--fresh);padding-block:6rem}
+.cta_grid{display:grid;grid-template-columns:1.25fr .75fr;gap:2rem}
+.cta_text{display:flex;flex-direction:column;align-items:flex-start;gap:2rem}
+.button-group{display:flex;flex-wrap:wrap;gap:1rem;align-items:center}
+
+.section_footer{background:var(--bg)}
+.footer_top{position:relative;z-index:2;background:var(--leaf);color:var(--white);border-radius:0 0 2rem 2rem;padding:3rem var(--pad-r) 3rem var(--pad-l);display:flex;flex-direction:column;gap:18rem}
+.footer_nav{display:flex;justify-content:space-between;gap:2rem;flex-wrap:wrap}
+.footer_nav a{font-family:var(--display);font-weight:400;font-size:1.75rem;letter-spacing:-.01em;text-decoration:none;transition:color .2s}
+.footer_nav a:hover{color:var(--fresh)}
+.footer_content{display:grid;grid-template-columns:.75fr .5fr .5fr .25fr;gap:2rem;align-items:start}
+.footer_logo{text-decoration:none}
+.footer_logo .wm{font-size:clamp(2.6rem,5vw,4.6rem)}
+.footer_desc{font-size:1rem;line-height:1.3;color:var(--on-leaf);max-width:22rem}
+.footer_address{display:flex;flex-direction:column;gap:.4rem;font-size:1rem;line-height:1.3;font-style:normal}
+.footer_icon{justify-self:end;align-self:end;width:3.25rem;height:3.25rem;transition:transform .6s cubic-bezier(.65,.05,0,1)}
+.footer_icon:hover{transform:rotate(180deg)}
+.footer_bottom{position:relative;z-index:0;display:grid;grid-template-columns:1fr 1fr 1fr;gap:2rem;padding:1.5rem var(--pad-r) 1.5rem var(--pad-l);font-size:1rem;font-weight:400}
+.footer_bottom > :nth-child(2){justify-self:center}
+.footer_bottom > :nth-child(3){justify-self:end}
+
+/* Statement with rotating word */
+.section_statement{padding-block:9rem 5rem;text-align:center}
+.statement{max-width:52rem;margin:0 auto;font-family:var(--display);font-weight:400;font-size:clamp(1.9rem,3.4vw,3.2rem);line-height:1.2;letter-spacing:-.025em;text-wrap:balance}
+.rotator{color:var(--leaf);white-space:nowrap}
+.rotator__caret{display:inline-block;width:2px;height:.9em;background:var(--leaf);margin-left:3px;vertical-align:-.06em;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+
+/* Vendors and buyers split */
+.section_vb{padding-block:1rem 6rem}
+.vb_head{display:flex;flex-direction:column;align-items:flex-start;gap:1rem;margin-bottom:2.5rem;max-width:80rem}
+.vb{display:flex;gap:1.25rem;min-height:clamp(34rem,74vh,46rem)}
+.vb__side{position:relative;flex:1 1 50%;min-width:0;display:flex;flex-direction:column;overflow:hidden;padding:2.5rem;text-decoration:none;transition:flex-grow .8s cubic-bezier(.65,.01,.05,.99)}
+.vb:hover .vb__side:hover{flex-grow:1.3}
+.vb__side.is-vendor{background:var(--leaf);color:var(--white)}
+.vb__side.is-buyer{background:var(--white);color:var(--ink)}
+.vb__media{position:relative;flex:1 1 auto;min-height:15rem;margin:-2.5rem -2.5rem 2rem;overflow:hidden}
+.vb__media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.65,.01,.05,.99)}
+.vb__side:hover .vb__media img{transform:scale(1.05)}
+.is-vendor .vb__media img{object-position:30% 50%}
+.is-buyer .vb__media img{object-position:65% 40%}
+.vb__copy{position:relative;z-index:2;display:flex;flex-direction:column;align-items:flex-start;gap:1rem;max-width:30rem}
+.vb__eyebrow{font-weight:500;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;opacity:.8}
+.vb__title{font-family:var(--display);font-weight:400;font-size:clamp(2.4rem,4vw,3.8rem);line-height:1;letter-spacing:-.035em}
+.vb__text{font-size:1.125rem;line-height:1.35;opacity:.88}
+.vb__tags{display:flex;flex-wrap:wrap;gap:.5rem}
+.vb__tag{display:inline-flex;align-items:center;height:1.9rem;padding:0 .75rem;border-radius:999px;font-size:.85rem;font-weight:400}
+.is-vendor .vb__tag{background:var(--fresh);color:var(--ink)}
+.is-buyer .vb__tag{border:1px solid var(--leaf);color:var(--leaf)}
+.vb__link{display:inline-flex;align-items:center;gap:.5rem;margin-top:.5rem;font-size:1.25rem;font-weight:400;border-bottom:1px solid currentColor;padding-bottom:.1rem;transition:opacity .2s}
+.vb__link svg{width:1em;height:1em}
+@media (max-width:767px){
+  .section_statement{padding-block:6rem 3rem}
+  .vb{flex-direction:column}
+  .vb__side{flex:none;padding:1.75rem}
+  .vb:hover .vb__side:hover{flex-grow:0}
+  .vb__media{flex:none;aspect-ratio:4/3;min-height:0;margin:-1.75rem -1.75rem 1.5rem}
+}
+
+/* Product grid: meat and seafood */
+.section_products{padding-block:2rem 7rem}
+.products_head{display:flex;flex-direction:column;align-items:center;text-align:center;gap:1.5rem;max-width:52rem;margin:0 auto 4rem}
+.products_head .body-l{max-width:36rem;color:var(--mist)}
+.products_group + .products_group{margin-top:3.5rem}
+.products_label{display:flex;align-items:center;gap:1rem;font-weight:500;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:var(--leaf);margin-bottom:1.25rem}
+.products_label::after{content:"";flex:1;height:1px;background:rgba(20,35,27,.14)}
+.products_grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:1.25rem}
+.product{min-width:0}
+.product_img{aspect-ratio:4/5;overflow:hidden;background:var(--ink)}
+.product_img img{width:100%;height:100%;object-fit:cover;transition:transform 1s cubic-bezier(.65,.01,.05,.99)}
+.product:hover .product_img img{transform:scale(1.06)}
+.product_name{margin-top:.85rem;font-family:var(--display);font-size:1.15rem;font-weight:400;letter-spacing:-.01em}
+.product_note{margin-top:.15rem;font-size:.9rem;color:var(--mist)}
+@media (max-width:991px){.products_grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:479px){.products_grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}.section_products{padding-block:1rem 4.5rem}}
+
+
+/* Product cards and category photos link into the catalog */
+.product_link,.experts_link{display:block;text-decoration:none;color:inherit}
+.product_cta{display:inline-flex;align-items:center;gap:.35rem;margin-top:.55rem;font-size:.85rem;font-weight:400;color:var(--leaf);border-bottom:1px solid transparent;padding-bottom:.05rem;transition:border-color .2s}
+.product_cta svg{width:.9em;height:.9em}
+.product_link:hover .product_cta,.product_link:focus-visible .product_cta{border-color:currentColor}
+.experts_link:hover .experts_caption{color:var(--leaf)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* Catalog */
+.section_catalog{background:var(--white);padding-block:7rem}
+.catalog_head{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:1.5rem 4rem;align-items:end;margin-bottom:2.5rem}
+.catalog_title{display:flex;flex-direction:column;gap:1rem;align-items:flex-start}
+.catalog_head .body-l{color:var(--mist);max-width:30rem}
+.eyebrow{display:inline-flex;align-items:center;gap:.5rem;font-weight:500;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:var(--leaf)}
+.eyebrow::before{content:"";width:.5rem;height:.5rem;border-radius:50%;background:var(--fresh)}
+.catalog_tools{display:flex;flex-wrap:wrap;gap:1rem;align-items:center}
+.search{flex:1 1 26rem;min-width:0;display:flex;align-items:center;gap:.75rem;height:3.75rem;padding:0 .5rem 0 1.25rem;border:1px solid var(--ink);border-radius:.5rem;background:var(--white)}
+.search:focus-within{outline:2px solid var(--leaf);outline-offset:2px}
+.search > svg{flex:none;width:1.3rem;height:1.3rem}
+.search input{flex:1;min-width:0;height:100%;border:0;background:transparent;font:400 1.2rem/1 var(--text);color:var(--ink);outline:none}
+.search input::placeholder{color:var(--mist);opacity:.85}
+.search input::-webkit-search-cancel-button{-webkit-appearance:none;display:none}
+.search__clear{flex:none;width:2.6rem;height:2.6rem;display:grid;place-items:center;border:0;border-radius:.4rem;background:transparent;color:var(--mist);cursor:pointer}
+.search__clear:hover{background:var(--bg);color:var(--ink)}
+.search__clear svg{width:1.1rem;height:1.1rem}
+.role{display:inline-flex;flex:none;gap:.25rem;padding:.3rem;border-radius:.5rem;background:var(--bg)}
+.role button{height:3.15rem;padding:0 1.1rem;border:0;border-radius:.35rem;background:transparent;font:400 1rem/1 var(--text);color:var(--mist);cursor:pointer;transition:background .25s,color .25s}
+.role button:hover{color:var(--ink)}
+.role button[aria-pressed="true"]{background:var(--leaf);color:var(--white)}
+.chips{display:flex;gap:.5rem;margin-top:1.25rem;padding-bottom:.35rem;overflow-x:auto;scrollbar-width:thin}
+.chip{flex:none;display:inline-flex;align-items:center;gap:.45rem;height:2.5rem;padding:0 1rem;border:1px solid rgba(20,35,27,.2);border-radius:999px;background:transparent;font:400 .95rem/1 var(--text);color:var(--ink);cursor:pointer;white-space:nowrap;transition:background .2s,border-color .2s,color .2s}
+.chip:hover{border-color:var(--ink)}
+.chip[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--white)}
+.chip__n{font-size:.8rem;color:var(--mist);font-variant-numeric:tabular-nums}
+.chip[aria-pressed="true"] .chip__n{color:var(--fresh)}
+.chip__dot{width:.45rem;height:.45rem;border-radius:50%;background:var(--fresh)}
+.catalog_status{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.5rem 1rem;margin:1.75rem 0 .75rem;font-size:.95rem;color:var(--mist)}
+.linkbtn{border:0;background:none;padding:0;font:400 .95rem/1.3 var(--text);color:var(--leaf);text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.linkbtn:hover{color:var(--leaf-deep)}
+.catalog_list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:3rem;border-top:1px solid var(--line)}
+.item{display:grid;grid-template-columns:3.5rem minmax(0,1fr) auto;align-items:center;gap:.4rem 1rem;padding:.8rem 0;border-bottom:1px solid var(--line)}
+.thumb{width:3.5rem;height:3.5rem;flex:none;border-radius:.4rem;overflow:hidden;background:var(--tint);color:var(--leaf);display:grid;place-items:center}
+.thumb img{width:100%;height:100%;object-fit:cover}
+.thumb svg{width:1.55rem;height:1.55rem;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.item__info{min-width:0}
+.item__name{font-family:var(--display);font-weight:400;font-size:1.1rem;line-height:1.2;letter-spacing:-.01em}
+.item__meta{margin-top:.2rem;font-size:.85rem;color:var(--mist)}
+.item__act{display:flex;align-items:center;gap:.5rem}
+.item__hint{grid-column:2/-1;font-size:.85rem;color:var(--error)}
+.qty{display:flex;align-items:stretch;height:2.75rem;border:1px solid rgba(20,35,27,.25);border-radius:.4rem;background:var(--white);overflow:hidden}
+.qty:focus-within{border-color:var(--leaf);box-shadow:0 0 0 1px var(--leaf)}
+.qty.is-invalid{border-color:var(--error);box-shadow:0 0 0 1px var(--error)}
+.qty input{width:4.75rem;min-width:0;border:0;padding:0 .65rem;background:transparent;font:400 1rem/1 var(--text);color:var(--ink);outline:none;font-variant-numeric:tabular-nums;-moz-appearance:textfield;appearance:textfield}
+.qty input::-webkit-outer-spin-button,.qty input::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}
+.qty input::placeholder{color:var(--mist);opacity:.8}
+.qty__unit{display:flex;align-items:center;padding:0 .65rem;border-left:1px solid var(--line);background:var(--bg);font-size:.85rem;color:var(--mist);white-space:nowrap}
+.add{display:inline-flex;align-items:center;justify-content:center;gap:.35rem;height:2.75rem;min-width:5.75rem;padding:0 1rem;border:1px solid var(--leaf);border-radius:.4rem;background:var(--leaf);color:var(--white);font:400 .95rem/1 var(--text);cursor:pointer;transition:background .2s,color .2s,border-color .2s}
+.add:hover{background:var(--leaf-deep);border-color:var(--leaf-deep)}
+.add.is-added{background:var(--fresh);border-color:var(--fresh);color:var(--ink)}
+.add svg{width:1rem;height:1rem;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.catalog_more{display:flex;justify-content:center;margin-top:2.5rem}
+.catalog_empty{padding:3rem 0 1rem;display:flex;flex-direction:column;align-items:center;gap:1.25rem;text-align:center}
+.catalog_empty p{max-width:34rem;font-size:1.15rem;line-height:1.45}
+
+/* New request card */
+.newreq{margin-top:5rem;display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:2rem 4rem;padding:3rem;border-radius:1rem;background:var(--bg)}
+.newreq_intro{display:flex;flex-direction:column;gap:1rem;align-items:flex-start}
+.h3{font-family:var(--display);font-weight:400;font-size:clamp(1.7rem,2.4vw,2.3rem);line-height:1.15;letter-spacing:-.02em;text-wrap:balance}
+.newreq_intro p{color:var(--mist);font-size:1.05rem;line-height:1.45;max-width:26rem}
+.form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.1rem 1rem}
+.form .is-wide{grid-column:1/-1}
+.field{display:flex;flex-direction:column;gap:.45rem;min-width:0}
+.field > label,.field > .label{font-size:.85rem;font-weight:500;color:var(--ink)}
+.opt{font-weight:300;color:var(--mist)}
+.input{width:100%;height:3rem;padding:0 .9rem;border:1px solid rgba(20,35,27,.25);border-radius:.4rem;background:var(--white);font:400 1rem/1.2 var(--text);color:var(--ink)}
+textarea.input{height:auto;min-height:5.5rem;padding:.75rem .9rem;resize:vertical;line-height:1.4}
+select.input{-webkit-appearance:none;appearance:none;padding-right:2.4rem;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2314231B' stroke-width='1.5'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right .8rem center;background-size:1rem}
+.input:focus{outline:2px solid var(--leaf);outline-offset:1px;border-color:var(--leaf)}
+.input.is-invalid{border-color:var(--error);box-shadow:0 0 0 1px var(--error)}
+.pair{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,6.5rem);gap:.5rem}
+.drop{position:relative;display:flex;align-items:center;gap:1rem;min-height:5.5rem;padding:1rem;border:1px dashed rgba(20,35,27,.35);border-radius:.5rem;background:var(--white);cursor:pointer;transition:border-color .2s,background .2s}
+.drop:hover,.drop.is-over{border-color:var(--leaf);background:#F7FBF3}
+.drop:focus-within{outline:2px solid var(--leaf);outline-offset:2px}
+.drop input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer}
+.drop__icon{flex:none;width:3rem;height:3rem;border-radius:.4rem;background:var(--tint);color:var(--leaf);display:grid;place-items:center}
+.drop__icon svg{width:1.4rem;height:1.4rem;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.drop__text{display:flex;flex-direction:column;gap:.2rem;font-size:.95rem}
+.drop__text span{font-size:.8rem;color:var(--mist)}
+.preview{display:flex;align-items:center;gap:1rem}
+.preview img{width:5.5rem;height:5.5rem;object-fit:cover;border-radius:.5rem}
+.form_msg{font-size:.9rem;color:var(--error)}
+.form_actions{display:flex;flex-wrap:wrap;align-items:center;gap:1rem}
+button.button{font-family:var(--text)}
+
+/* Floating request button */
+.fab{position:fixed;z-index:105;right:max(16px,env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));display:inline-flex;align-items:center;gap:.75rem;height:3.5rem;padding:0 .6rem 0 1.25rem;border:0;border-radius:999px;background:var(--ink);color:var(--white);font:400 1rem/1 var(--text);cursor:pointer;box-shadow:0 10px 30px rgba(20,35,27,.25);transition:transform .3s cubic-bezier(.65,.01,.05,.99)}
+.fab:hover{transform:translateY(-2px)}
+.fab__n{min-width:2.3rem;height:2.3rem;padding:0 .5rem;border-radius:999px;background:var(--fresh);color:var(--ink);display:grid;place-items:center;font-weight:500;font-variant-numeric:tabular-nums}
+.fab.is-bump .fab__n{animation:bump .5s ease}
+@keyframes bump{40%{transform:scale(1.3)}}
+.nav[data-nav="open"] ~ .fab{visibility:hidden}
+
+/* Toast */
+.toast{position:fixed;z-index:140;left:50%;bottom:calc(5.5rem + env(safe-area-inset-bottom,0px));display:flex;align-items:center;gap:1rem;width:max-content;max-width:calc(100vw - 32px);padding:.75rem .75rem .75rem 1.25rem;border-radius:.6rem;background:var(--ink);color:var(--white);font-size:.95rem;line-height:1.35;box-shadow:0 10px 30px rgba(20,35,27,.25);opacity:0;transform:translate(-50%,1rem);pointer-events:none;transition:opacity .3s,transform .3s}
+.toast.is-on{opacity:1;transform:translate(-50%,0);pointer-events:auto}
+.toast button{flex:none;height:2.25rem;padding:0 .85rem;border:0;border-radius:.4rem;background:var(--fresh);color:var(--ink);font:500 .9rem/1 var(--text);cursor:pointer}
+
+/* Request drawer */
+.drawer{position:fixed;inset:0;z-index:130;visibility:hidden;transition:visibility 0s linear .6s}
+.drawer.is-open{visibility:visible;transition:visibility 0s}
+.drawer__scrim{position:absolute;inset:0;background:rgba(20,35,27,.45);opacity:0;touch-action:none;transition:opacity .45s ease}
+.drawer.is-open .drawer__scrim{opacity:1}
+.drawer__panel{position:absolute;top:0;right:0;bottom:0;width:min(34rem,100%);display:flex;flex-direction:column;background:var(--white);transform:translateX(102%);transition:transform .6s cubic-bezier(.65,.01,.05,.99)}
+.drawer.is-open .drawer__panel{transform:none}
+.drawer__head{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:calc(1.25rem + env(safe-area-inset-top,0px)) max(1.5rem,env(safe-area-inset-right,0px)) 1.25rem 1.5rem;border-bottom:1px solid var(--line)}
+.drawer__title{font-family:var(--display);font-weight:400;font-size:1.6rem;letter-spacing:-.02em;line-height:1.1}
+.drawer__count{display:block;margin-top:.3rem;font:300 .9rem/1 var(--text);letter-spacing:0;color:var(--mist)}
+.icon-btn{flex:none;width:2.75rem;height:2.75rem;display:grid;place-items:center;border:1px solid var(--line);border-radius:.5rem;background:transparent;color:var(--ink);cursor:pointer}
+.icon-btn:hover{background:var(--bg)}
+.icon-btn svg{width:1.15rem;height:1.15rem;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round}
+.drawer__body{flex:1;min-height:0;overflow:auto;overscroll-behavior:contain;padding:1.5rem max(1.5rem,env(safe-area-inset-right,0px)) 2rem 1.5rem}
+.stack{display:flex;flex-direction:column;gap:1.25rem}
+.drawer__foot{display:flex;flex-direction:column;gap:.6rem;padding:1rem max(1.5rem,env(safe-area-inset-right,0px)) calc(1rem + env(safe-area-inset-bottom,0px)) 1.5rem;border-top:1px solid var(--line)}
+.drawer__foot .button{justify-content:center}
+.drawer__foot .button[disabled]{opacity:.6;cursor:progress}
+.drawer .role{width:100%}
+.drawer .role button{flex:1;height:2.75rem}
+.rlist{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.ritem{display:grid;grid-template-columns:3rem minmax(0,1fr);gap:.6rem .85rem;align-items:center;padding:.85rem 0;border-bottom:1px solid var(--line)}
+.ritem .thumb{width:3rem;height:3rem;grid-row:span 2}
+.ritem__name{font-family:var(--display);font-size:1rem;line-height:1.2}
+.ritem__meta{margin-top:.15rem;font-size:.8rem;color:var(--mist);overflow-wrap:anywhere}
+.ritem__act{grid-column:2;display:flex;align-items:center;gap:.5rem}
+.ritem .qty{height:2.5rem}
+.ritem .qty input{width:5rem}
+.ritem__remove{margin-left:auto}
+.rempty{padding:1.25rem 1.5rem;border-radius:.75rem;background:var(--bg);color:var(--mist);line-height:1.45}
+.dsub{font-family:var(--display);font-weight:400;font-size:1.25rem;letter-spacing:-.01em;margin-top:.75rem}
+.state{display:flex;flex-direction:column;gap:1.1rem;align-items:flex-start}
+.state__icon{width:3.5rem;height:3.5rem;border-radius:50%;background:var(--fresh);color:var(--ink);display:grid;place-items:center}
+.state__icon svg{width:1.5rem;height:1.5rem;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.state h3{font-family:var(--display);font-weight:400;font-size:1.9rem;letter-spacing:-.02em;line-height:1.15}
+.state p{line-height:1.5;color:var(--mist)}
+.state strong{color:var(--ink);font-weight:500}
+.summary{min-height:13rem;font:400 .85rem/1.45 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;white-space:pre-wrap}
+
+@media (max-width:1180px){.catalog_list{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:991px){
+  .catalog_head{grid-template-columns:minmax(0,1fr);align-items:start}
+  .newreq{grid-template-columns:minmax(0,1fr);padding:2.25rem}
+}
+@media (max-width:767px){
+  .section_catalog{padding-block:4.5rem}
+  .role{width:100%}
+  .role button{flex:1;padding:0 .5rem}
+  .item{grid-template-columns:3.25rem minmax(0,1fr);gap:.6rem .9rem}
+  .item .thumb{width:3.25rem;height:3.25rem;grid-row:span 2;align-self:start}
+  .item__act{grid-column:2}
+  .item .qty{flex:1}
+  .item .qty input{flex:1;width:auto}
+  .fab{height:3.25rem}
+}
+@media (max-width:479px){
+  .newreq{margin-top:3.5rem;padding:1.5rem 1.25rem}
+  .form{grid-template-columns:minmax(0,1fr)}
+  .search{height:3.4rem;padding-left:1rem}
+  .search input{font-size:1.05rem}
+}
+@media (prefers-reduced-motion:reduce){
+  .drawer__panel,.drawer__scrim,.toast,.fab{transition:none}
+  .fab.is-bump .fab__n{animation:none}
+}
+
+/* Vendor and buyer actions */
+.vb__actions{display:flex;flex-wrap:wrap;align-items:center;gap:1rem 1.5rem;margin-top:.5rem}
+.vb__side a.vb__link{color:inherit;text-decoration:none;margin-top:0}
+.vb__side a.vb__link:hover{opacity:.6}
+.button.is-fresh{background:var(--fresh);color:var(--ink)}
+.button.is-fresh .button_orb{background:var(--white)}
+.button.is-fresh:hover{color:var(--ink)}
+
+/* Quotations */
+.section_quotes{background:var(--white);padding-block:7rem}
+.quotes_head{display:flex;flex-direction:column;gap:1.25rem;align-items:flex-start;max-width:54rem}
+.quotes_head .body-l{color:var(--mist);max-width:42rem}
+.steps{list-style:none;margin:3.5rem 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.25rem}
+.steps li{display:flex;flex-direction:column;gap:.6rem;padding-top:1.25rem;border-top:1px solid var(--ink)}
+.steps__n{font-family:var(--display);font-size:.95rem;color:var(--leaf);font-variant-numeric:tabular-nums}
+.steps h3{font-family:var(--display);font-weight:400;font-size:1.35rem;letter-spacing:-.015em}
+.steps p{font-size:1rem;line-height:1.45;color:var(--mist)}
+.compare{margin-top:4rem;padding:2rem;border-radius:1rem;background:var(--bg)}
+.compare__head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:.5rem 2rem;margin-bottom:1.5rem}
+.compare__title{font-family:var(--display);font-size:1.35rem;letter-spacing:-.015em}
+.compare__note{font-size:.85rem;color:var(--mist)}
+.compare__grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;align-items:stretch}
+.quote{position:relative;display:flex;flex-direction:column;gap:.9rem;padding:1.5rem;border:1px solid var(--line);border-radius:.75rem;background:var(--white)}
+.quote.is-pick{border-color:var(--leaf);box-shadow:0 0 0 1px var(--leaf)}
+.quote__badge{position:absolute;top:0;left:1.25rem;transform:translateY(-50%);padding:.35rem .7rem;border-radius:999px;background:var(--fresh);font-size:.8rem;font-weight:500;color:var(--ink)}
+.quote__label{font-size:.8rem;font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:var(--mist)}
+.quote__price{font-family:var(--display);font-size:2.4rem;letter-spacing:-.03em;line-height:1;font-variant-numeric:tabular-nums}
+.quote__price span{font-size:1rem;color:var(--mist);margin-right:.3rem;letter-spacing:0}
+.quote__price small{font-family:var(--text);font-size:.9rem;color:var(--mist);letter-spacing:0}
+.quote__rows{margin:0;display:flex;flex-direction:column}
+.quote__rows div{display:flex;justify-content:space-between;gap:1rem;padding:.6rem 0;border-top:1px solid var(--line);font-size:.92rem}
+.quote__rows dt{color:var(--mist)}
+.quote__rows dd{margin:0;text-align:right;color:var(--ink)}
+.quote__rows dd.is-save{color:var(--leaf);font-weight:500}
+.compare__foot{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1rem 2rem;margin-top:1.5rem}
+.compare__foot p{max-width:40rem;font-size:.95rem;line-height:1.45;color:var(--mist)}
+
+/* Category grid */
+.experts_content{min-height:0}
+.cats_lede{max-width:40rem;color:var(--mist)}
+.experts_content > .eyebrow,.products_head > .eyebrow{margin-bottom:-.75rem}
+.cat_grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:2rem 1rem;width:100%;margin-top:2rem;text-align:left}
+.cat-card{display:flex;flex-direction:column;gap:.35rem;min-width:0;text-decoration:none;color:inherit}
+.cat-card__img{display:block;aspect-ratio:4/5;overflow:hidden;margin-bottom:.5rem;background:var(--tint)}
+.cat-card__img img{width:100%;height:100%;object-fit:cover;transition:transform 1s cubic-bezier(.65,.01,.05,.99)}
+.cat-card:hover .cat-card__img img{transform:scale(1.06)}
+.cat-card__name{font-family:var(--display);font-size:1.1rem;line-height:1.2;letter-spacing:-.01em}
+.cat-card:hover .cat-card__name{color:var(--leaf)}
+.cat-card__meta{font-size:.88rem;color:var(--mist)}
+.cat-card.is-new .cat-card__img{display:grid;place-items:center;background:var(--leaf);color:var(--fresh)}
+.cat-card__plus{display:flex;flex-direction:column;align-items:center;gap:.75rem;font-family:var(--display);font-size:1.35rem;color:var(--white)}
+.cat-card__plus svg{width:3rem;height:3rem;color:var(--fresh);transition:transform .6s cubic-bezier(.65,.01,.05,.99)}
+.cat-card.is-new:hover .cat-card__plus svg{transform:rotate(90deg)}
+
+@media (max-width:991px){
+  .steps{grid-template-columns:repeat(2,minmax(0,1fr));gap:2rem 1.25rem}
+  .compare__grid{grid-template-columns:minmax(0,1fr)}
+  .cat_grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media (max-width:767px){
+  .section_quotes{padding-block:4.5rem}
+  .cat_grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:1.5rem 1rem}
+  .cat-card__name{font-size:1.05rem}
+}
+@media (max-width:479px){
+  .steps{grid-template-columns:minmax(0,1fr)}
+  .compare{padding:1.25rem}
+  .quote{padding:1.25rem}
+}
+
+/* Sourcing contracts */
+.section_contracts{background:var(--leaf);color:var(--white);padding-block:7rem;margin-bottom:5rem}
+.contracts_head{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:1.5rem 4rem;align-items:end}
+.contracts_title{display:flex;flex-direction:column;gap:1rem;align-items:flex-start}
+.section_contracts .eyebrow{color:var(--fresh)}
+.contracts_head .body-l{color:var(--on-leaf);max-width:34rem}
+.plans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.25rem;margin-top:4rem;align-items:stretch}
+.plan{position:relative;display:flex;flex-direction:column;align-items:flex-start;gap:1.1rem;padding:2.25rem 2rem 2rem;border-radius:1rem;background:var(--leaf-deep);border:1px solid rgba(255,255,255,.14);color:var(--white)}
+.plan.is-main{background:var(--white);border-color:var(--white);color:var(--ink)}
+.plan__badge{position:absolute;top:0;left:2rem;transform:translateY(-50%);padding:.35rem .75rem;border-radius:999px;background:var(--fresh);color:var(--ink);font-size:.8rem;font-weight:500}
+.plan__label{font-size:.8rem;font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:var(--fresh)}
+.plan.is-main .plan__label{color:var(--leaf)}
+.plan__name{font-family:var(--display);font-weight:400;font-size:1.9rem;line-height:1.1;letter-spacing:-.02em}
+.plan__text{font-size:1rem;line-height:1.45;color:var(--on-leaf)}
+.plan.is-main .plan__text{color:var(--mist)}
+.plan__list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.65rem;font-size:.95rem;line-height:1.35}
+.plan__list li{display:flex;gap:.65rem}
+.plan__list li::before{content:"";flex:none;width:1.1rem;height:1.1rem;margin-top:.1rem;border-radius:50%;background:var(--fresh) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2314231B' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E") center/.7rem no-repeat}
+.plan__fee{margin-top:auto;padding-top:1rem;width:100%;border-top:1px solid rgba(255,255,255,.18);font-size:.9rem;color:var(--on-leaf)}
+.plan.is-main .plan__fee{border-color:var(--line);color:var(--mist)}
+.versus_lead{margin-top:4.5rem;max-width:54rem;font-family:var(--display);font-weight:400;font-size:clamp(1.5rem,2.4vw,2.2rem);line-height:1.2;letter-spacing:-.02em;text-wrap:balance}
+.versus{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.25rem;margin-top:2rem}
+.versus__col{padding:1.75rem 2rem;border-radius:1rem;border:1px solid rgba(255,255,255,.18)}
+.versus__col.is-us{background:var(--fresh);border-color:var(--fresh);color:var(--ink)}
+.versus__title{font-family:var(--display);font-size:1.3rem;letter-spacing:-.01em;margin-bottom:1rem}
+.versus ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.6rem;font-size:1rem;line-height:1.35}
+.versus li{display:flex;gap:.65rem}
+.versus li::before{content:"";flex:none;width:.5rem;height:1px;margin-top:.7rem;background:currentColor;opacity:.6}
+.care{margin-top:4.5rem}
+.care__lead{font-family:var(--display);font-weight:400;font-size:clamp(1.5rem,2.4vw,2.2rem);line-height:1.2;letter-spacing:-.02em;margin-bottom:2rem}
+.care__grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2rem 1.5rem}
+.care__item{display:flex;flex-direction:column;gap:.6rem;padding-top:1.25rem;border-top:1px solid rgba(255,255,255,.3);min-width:0}
+.care__n{font-size:.8rem;font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:var(--fresh)}
+.care__item h3{font-family:var(--display);font-weight:400;font-size:1.3rem;letter-spacing:-.01em;line-height:1.2}
+.care__item p{font-size:1rem;line-height:1.45;color:var(--on-leaf)}
+@media (max-width:991px){.care__grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:479px){.care__grid{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:991px){.contracts_head{grid-template-columns:minmax(0,1fr)}.plans{grid-template-columns:minmax(0,1fr);gap:2rem}}
+@media (max-width:767px){.section_contracts{padding-block:4.5rem;margin-bottom:3rem}.versus{grid-template-columns:minmax(0,1fr)}.plan{padding:2rem 1.5rem 1.5rem}.versus__col{padding:1.5rem}}
+
+/* Tablet */
+@media (max-width:991px){
+  .bg-panel.third{flex-direction:column;justify-content:flex-end}
+  .bg-panel_image{width:100%;height:40%;margin-left:0}
+  .menu-inner{width:100%;height:60%}
+  .fw_content{min-height:35rem;padding:var(--pad-l)}
+  .fw_image-wrapper{position:absolute;inset:0;aspect-ratio:auto}
+  .fw_text-wrapper{position:relative;top:0;left:0;max-width:90%;padding-right:0}
+  .fw_text-wrapper .lede{font-size:1.5rem}
+  .cta_grid{grid-template-columns:.75fr .75fr}
+  .footer_bottom{grid-template-columns:.5fr 1fr 1fr}
+  .footer_nav a{font-size:1.5rem}
+  .footer_content{grid-template-columns:.5fr .75fr .5fr .25fr}
+}
+/* Phone landscape and small tablet */
+@media (max-width:767px){
+  .nav-wrapper{display:flex;flex-direction:row-reverse;justify-content:space-between;gap:1rem}
+  .bg-panel_image{display:none}
+  .menu-inner{height:100%}
+  .menu-list-item{height:5em}
+  .menu-link-heading{font-size:3rem}
+  .lede{font-size:2rem}
+  .images_image-container.is-raised{margin-top:-10rem}
+  .fw_text-wrapper .lede{font-size:1.4rem}
+  .cta_grid{grid-template-columns:1fr}
+  .footer_bottom{grid-template-columns:1fr;justify-items:start}
+  .footer_bottom > :nth-child(2),.footer_bottom > :nth-child(3){justify-self:start}
+  .footer_nav a{font-size:1.2rem}
+  .footer_content{grid-template-columns:.75fr .75fr}
+  .footer_icon{justify-self:start}
+}
+/* Phone portrait */
+@media (max-width:479px){
+  .hide-mobile-portrait{display:none}
+  .nav-logo .wm{font-size:1.75rem}
+  .lede{font-size:1.5rem}
+  .hero_sub{font-size:1.05rem}
+  .hero_content{gap:1rem}
+  .fw_content{padding-block:2.5rem}
+  .experts_content{min-height:0}
+  .experts_grid{grid-template-columns:1fr;gap:2rem}
+  .footer_top{gap:10rem}
+  .footer_nav{display:grid;grid-template-columns:1fr 1fr;gap:2rem}
+  .footer_content{grid-template-columns:1fr}
+  .section_intro{padding-block:3rem}
+  .section_images{padding-top:4.5rem;padding-bottom:4rem}
+  .section_experts,.section_cta{padding-block:4rem}
+}
+@media (prefers-reduced-motion:reduce){
+  .hero_image-wrapper{width:40%}
+  .button_orb,.menu-link-heading,.menu-link-bg,.footer_icon,.vb__side,.vb__media,.product_img img{transition:none}
+  .rotator__caret{animation:none}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#intro">Skip to content</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="gLeaf" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2A7F4B"/><stop offset="1" stop-color="#164F2C"/></linearGradient>
+    <linearGradient id="gVeg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9ED65C"/><stop offset="1" stop-color="#7DB53A"/></linearGradient>
+    <linearGradient id="gSheen" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0.2"/><stop offset="0.55" stop-color="#FFFFFF" stop-opacity="0"/></linearGradient>
+    <g id="mono">
+      <rect x="0" y="0" width="100" height="100" rx="24" fill="url(#gLeaf)"/>
+      <rect x="0" y="0" width="100" height="100" rx="24" fill="url(#gSheen)"/>
+      <rect x="0.75" y="0.75" width="98.5" height="98.5" rx="23.3" fill="none" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="1.5"/>
+      <path d="M70 30 C70 16 30 14 30 34 C30 52 70 48 70 68 C70 86 30 84 30 70" fill="none" stroke="#06210F" stroke-opacity="0.4" stroke-width="13" stroke-linecap="round" transform="translate(0 3)"/>
+      <path d="M70 30 C70 16 30 14 30 34 C30 52 70 48 70 68 C70 86 30 84 30 70" fill="none" stroke="url(#gVeg)" stroke-width="13" stroke-linecap="round"/>
+      <path d="M70 30 C70 16 30 14 30 34 C30 52 70 48 70 68 C70 86 30 84 30 70" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="2.5" stroke-linecap="round" transform="translate(-2 -2)"/>
+      <circle cx="70" cy="30" r="7.5" fill="#FFFFFF"/><circle cx="70" cy="30" r="3.5" fill="#1E6B3A"/>
+      <circle cx="30" cy="70" r="7.5" fill="#FFFFFF"/><circle cx="30" cy="70" r="3.5" fill="#1E6B3A"/>
+    </g>
+  </defs>
+</svg>
+
+<header class="header">
+  <nav class="nav-wrapper" aria-label="Main">
+    <div class="nav-left">
+      <button class="menu-button" type="button" data-menu-toggle aria-controls="site-menu" aria-expanded="false">
+        <span class="menu-button-text" aria-hidden="true"><p>Menu</p><p>Close</p></span>
+        <span class="sr-label" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Open menu</span>
+      </button>
+    </div>
+    <a class="nav-logo" href="#top" aria-label="Sourceaze, back to top">
+      <span class="wm">Sourc<span class="split"><span class="e-l" aria-hidden="true">e</span>e</span><span class="aze">aze</span></span>
+    </a>
+    <div class="nav-right hide-mobile-portrait">
+      <a class="button" href="#contact"><span class="button_orb"></span><span class="button_text">Get in touch</span></a>
+    </div>
+  </nav>
+</header>
+
+<div class="nav" id="site-menu" data-nav="closed" aria-hidden="true">
+  <div class="overlay" data-menu-toggle></div>
+  <nav class="menu" aria-label="Menu">
+    <div class="menu-bg">
+      <div class="bg-panel first"></div>
+      <div class="bg-panel second"></div>
+      <div class="bg-panel third"><img class="bg-panel_image" src="images/market.jpg" alt=""></div>
+    </div>
+    <div class="menu-inner">
+      <ul class="menu-list">
+        <li class="menu-list-item"><a class="menu-link" href="#contracts"><p class="menu-link-heading">Contracts</p><div class="menu-link-bg"></div></a></li>
+        <li class="menu-list-item"><a class="menu-link" href="#vb"><p class="menu-link-heading">Vendors and buyers</p><div class="menu-link-bg"></div></a></li>
+        <li class="menu-list-item"><a class="menu-link" href="#quotes"><p class="menu-link-heading">Quotations</p><div class="menu-link-bg"></div></a></li>
+        <li class="menu-list-item"><a class="menu-link" href="#categories"><p class="menu-link-heading">Categories</p><div class="menu-link-bg"></div></a></li>
+        <li class="menu-list-item"><a class="menu-link" href="#catalog"><p class="menu-link-heading">Search products</p><div class="menu-link-bg"></div></a></li>
+        <li class="menu-list-item"><a class="menu-link" href="#contact"><p class="menu-link-heading">Contact</p><div class="menu-link-bg"></div></a></li>
+      </ul>
+      <address class="menu-details" data-menu-fade>
+        <span>[PHONE]</span>
+        <span>hello@sourceaze.com</span>
+        <span>[ADDRESS], UAE</span>
+      </address>
+    </div>
+  </nav>
+</div>
+
+<div id="smooth-wrapper">
+  <div id="smooth-content">
+    <main id="top">
+
+      <section class="section_hero" aria-label="Introduction">
+        <div class="hero_content">
+          <p class="hero_eyebrow">We know rising food costs hurt.</p>
+          <h1 class="h1 hero_title" data-split>We cut your food costs. Not your quality.</h1>
+          <p class="hero_sub"><span class="hero_line">Your purchasing team, with you every day.</span><span class="hero_line">Our track record: at least 10% lower costs.</span></p>
+          <div class="hero_actions">
+            <button class="button" type="button" data-role="buyer" data-plan="monthly" data-open-drawer><span class="button_orb"></span><span class="button_text">Start a sourcing contract</span></button>
+            <a class="button is-fresh hide-mobile-portrait" href="#contracts"><span class="button_orb"></span><span class="button_text">How contracts work</span></a>
+          </div>
+        </div>
+        <div class="hero_image-wrapper">
+          <div class="hero_image_overlay"></div>
+          <div class="hero_mosaic" role="img" aria-label="Real photos of what Sourceaze sources: vegetables, fruit, beef, lamb, chicken, fish, salmon, shrimps, dairy, frozen food, rice and grains, a meat cold store, kitchen equipment and restaurant fit-out"><img src="images/cats/veg.jpg" alt="" data-tile="veg"><img src="images/cats/dairy.jpg" alt="" data-tile="dairy"><img src="images/cats/fish.jpg" alt="" data-tile="fish"><img src="images/cats/dry.jpg" alt="" data-tile="dry"><img src="images/cats/fruit.jpg" alt="" data-tile="fruit"><img src="images/cats/poultry.jpg" alt="" data-tile="poultry"><img src="images/cats/m-coldstore.jpg" alt="" data-tile="coldstore"><img src="images/cats/shellfish.jpg" alt="" data-tile="shellfish"><img src="images/cats/frozen.jpg" alt="" data-tile="frozen"><img src="images/cats/m-spread.jpg" alt="" data-tile="spread"><img src="images/cats/equip.jpg" alt="" data-tile="equip"><img src="images/cats/lamb.jpg" alt="" data-tile="lamb"><img class="hero_key" src="images/cats/beef.jpg" alt="" data-tile="beef"><img src="images/products/salmon.jpg" alt="" data-tile="salmon"><img src="images/cats/capex.jpg" alt="" data-tile="capex"></div>
+        </div>
+      </section>
+
+      <section class="section_statement pad" id="about" aria-label="What we do">
+        <p class="statement" data-reveal>We connect <span class="rotator"><span class="rotator__word">restaurants</span><span class="rotator__caret" aria-hidden="true"></span></span> with trusted vendors for the best quality at the best price.</p>
+      </section>
+
+      <section class="section_contracts pad" id="contracts" aria-label="Sourcing contracts">
+        <div class="container">
+          <div class="contracts_head">
+            <div class="contracts_title">
+              <p class="eyebrow">Sourcing contracts for buyers</p>
+              <h2 class="h2" data-split>Your purchasing team, without hiring one.</h2>
+            </div>
+            <p class="body-l">We do everything a purchaser does: sourcing, quotes, quality checks and daily delivery. One contract, monthly or yearly.</p>
+          </div>
+          <div class="plans">
+            <article class="plan is-main">
+              <p class="plan__badge">Main service</p>
+              <p class="plan__label">Monthly contract</p>
+              <h3 class="plan__name">Sourcing, every day</h3>
+              <p class="plan__text">For restaurants, cafés and cloud kitchens. One fixed monthly fee.</p>
+              <ul class="plan__list">
+                <li>With you every day, as your own staff</li>
+                <li>Suppliers chosen, prices negotiated</li>
+                <li>Payment terms of 30 or 60 days</li>
+                <li>Weekly and monthly purchase reports</li>
+              </ul>
+              <p class="plan__fee">Fee agreed on your monthly volume.</p>
+              <button class="button" type="button" data-role="buyer" data-plan="monthly" data-open-drawer><span class="button_orb"></span><span class="button_text">Start a monthly contract</span></button>
+            </article>
+            <article class="plan">
+              <p class="plan__label">Yearly contract</p>
+              <h3 class="plan__name">Sourcing for the whole year</h3>
+              <p class="plan__text">For caterers, hotels and groups. Planned for 12 months.</p>
+              <ul class="plan__list">
+                <li>Everything in monthly</li>
+                <li>Agreed prices on key items</li>
+                <li>Priority for events and Ramadan</li>
+              </ul>
+              <p class="plan__fee">Fee agreed with you for 12 months.</p>
+              <button class="button is-fresh" type="button" data-role="buyer" data-plan="yearly" data-open-drawer><span class="button_orb"></span><span class="button_text">Start a yearly contract</span></button>
+            </article>
+            <article class="plan">
+              <p class="plan__label">On request</p>
+              <h3 class="plan__name">One-off requests</h3>
+              <p class="plan__text">Any item, any time. No contract needed.</p>
+              <ul class="plan__list">
+                <li>3 to 5 quotes to compare</li>
+                <li>Photo upload for unlisted items</li>
+              </ul>
+              <p class="plan__fee">Quoted per request.</p>
+              <a class="button is-fresh" href="#catalog" data-role="buyer"><span class="button_orb"></span><span class="button_text">Request a quote</span></a>
+            </article>
+          </div>
+          <p class="versus_lead">Struggling with costs, or can't afford a purchaser? We'll work as your team.</p>
+          <div class="care">
+            <p class="care__lead">The hard parts, taken care of.</p>
+            <div class="care__grid">
+              <div class="care__item"><span class="care__n">Suppliers</span><h3>We choose your suppliers</h3><p>Trusted and checked, in every category.</p></div>
+              <div class="care__item"><span class="care__n">Prices</span><h3>We negotiate your prices</h3><p>Same quality, lower cost.</p></div>
+              <div class="care__item"><span class="care__n">Payment terms</span><h3>Monthly, 30 or 60 days</h3><p>Terms that suit your cash flow.</p></div>
+              <div class="care__item"><span class="care__n">Reports</span><h3>Purchase reports your way</h3><p>Weekly or monthly, by category or location.</p></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section_vb pad" id="vb" aria-label="Vendors and buyers">
+        <div class="container vb_head">
+          <p class="eyebrow">Vendors and buyers</p>
+          <h2 class="h2" data-split>Have it? Sell it through us. Need it? Tell us.</h2>
+        </div>
+        <div class="container vb" data-reveal>
+          <div class="vb__side is-vendor">
+            <div class="vb__media"><img src="images/vendor.jpg" alt="A food supplier checking stock on a tablet in a produce warehouse" loading="lazy"></div>
+            <div class="vb__copy">
+              <p class="vb__eyebrow">For vendors</p>
+              <h2 class="vb__title">Vendors</h2>
+              <p class="vb__text">List your products and supply restaurants, caterers and hotels across the UAE.</p>
+              <div class="vb__actions">
+                <button class="button is-fresh" type="button" data-role="vendor" data-open-drawer><span class="button_orb"></span><span class="button_text">Become a supplier</span></button>
+                <a class="vb__link" href="#catalog" data-role="vendor">List your products <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+              </div>
+            </div>
+          </div>
+          <div class="vb__side is-buyer">
+            <div class="vb__media"><img src="images/buyer.jpg" alt="A restaurant buyer checking fresh ingredients against an order list" loading="lazy"></div>
+            <div class="vb__copy">
+              <p class="vb__eyebrow">For buyers</p>
+              <h2 class="vb__title">Buyers</h2>
+              <p class="vb__text">Get a purchasing team on contract. Same quality, best price.</p>
+              <div class="vb__actions">
+                <button class="button" type="button" data-role="buyer" data-plan="monthly" data-open-drawer><span class="button_orb"></span><span class="button_text">Start a contract</span></button>
+                <a class="vb__link" href="#catalog" data-role="buyer">Browse products <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section_intro pad" id="intro">
+        <div class="container">
+          <div class="intro_text-wrapper">
+            <p class="lede" data-split>The bridge between food vendors and the businesses that buy from them. One team, more than 25 years in UAE food purchasing.</p>
+            <a class="text-link" href="#promise" data-reveal>Quality and price <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section_images pad" aria-label="Kitchen and warehouse">
+        <div class="container images_grid">
+          <div class="images_image-container is-raised" data-speed="1" data-lag="0.08">
+            <div class="images_image-wrapper"><img class="images_image" src="images/chef.jpg" alt="A chef slicing cabbage in a restaurant kitchen" loading="lazy"></div>
+          </div>
+          <div class="images_image-container" data-speed="1" data-lag="0.15">
+            <div class="images_image-wrapper"><img class="images_image" src="images/warehouse.jpg" alt="A worker packing tomatoes into boxes in a warehouse" loading="lazy"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section_fullwidth pad" id="promise" aria-label="Vendors and buyers">
+        <div class="container fw_content">
+          <div class="fw_image-wrapper">
+            <img class="fw_image" src="images/truck.jpg" alt="A delivery truck loaded with crates of fresh produce" loading="lazy">
+            <div class="fw_overlay"></div>
+          </div>
+          <div class="fw_text-wrapper">
+            <p class="lede" data-split>No compromise on quality. The same item you buy today, at the best price in the market.</p>
+            <a class="text-link" href="#contact" data-reveal>Tell us what you need <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section_quotes pad" id="quotes" aria-label="Quotations">
+        <div class="container">
+          <div class="quotes_head">
+            <p class="eyebrow">Quotations</p>
+            <h2 class="h2" data-split>3 to 5 quotes, compared for you.</h2>
+            <p class="body-l" data-reveal>Price, brand, origin and quality, side by side. You choose.</p>
+          </div>
+          <ol class="steps">
+            <li><span class="steps__n">1</span><h3>Send your request</h3><p>Items, MOQ and brands.</p></li>
+            <li><span class="steps__n">2</span><h3>We collect quotes</h3><p>From 3 to 5 trusted vendors.</p></li>
+            <li><span class="steps__n">3</span><h3>Compare side by side</h3><p>Price, brand and quality.</p></li>
+            <li><span class="steps__n">4</span><h3>Approve and receive</h3><p>Our team delivers.</p></li>
+          </ol>
+          <div class="compare" role="group" aria-labelledby="compare-title">
+            <div class="compare__head">
+              <p class="compare__title" id="compare-title">Beef topside, chilled · 200 kg a week</p>
+              <p class="compare__note">Example comparison. Prices are for illustration only.</p>
+            </div>
+            <div class="compare__grid">
+              <article class="quote">
+                <p class="quote__label">Quote A</p>
+                <p class="quote__price"><span>AED</span>36.40<small> per kg</small></p>
+                <dl class="quote__rows">
+                  <div><dt>Origin</dt><dd>Australia, grass-fed</dd></div>
+                  <div><dt>Quality</dt><dd>Chilled, same spec as today</dd></div>
+                  <div><dt>Payment</dt><dd>Cash on delivery</dd></div>
+                  <div><dt>Against your price</dt><dd>2% lower</dd></div>
+                </dl>
+              </article>
+              <article class="quote is-pick">
+                <p class="quote__badge">Same quality, best price</p>
+                <p class="quote__label">Quote B</p>
+                <p class="quote__price"><span>AED</span>33.60<small> per kg</small></p>
+                <dl class="quote__rows">
+                  <div><dt>Origin</dt><dd>Australia, grass-fed</dd></div>
+                  <div><dt>Quality</dt><dd>Chilled, same spec as today</dd></div>
+                  <div><dt>Payment</dt><dd>30 days</dd></div>
+                  <div><dt>Against your price</dt><dd class="is-save">10% lower</dd></div>
+                </dl>
+              </article>
+              <article class="quote">
+                <p class="quote__label">Quote C</p>
+                <p class="quote__price"><span>AED</span>27.90<small> per kg</small></p>
+                <dl class="quote__rows">
+                  <div><dt>Origin</dt><dd>Brazil, grain-fed</dd></div>
+                  <div><dt>Quality</dt><dd>Frozen, different spec</dd></div>
+                  <div><dt>Payment</dt><dd>15 days</dd></div>
+                  <div><dt>Against your price</dt><dd>25% lower, lower grade</dd></div>
+                </dl>
+              </article>
+            </div>
+            <div class="compare__foot">
+              <p>We recommend the same quality at the lowest price.</p>
+              <button class="button" type="button" data-role="buyer" data-plan="monthly" data-open-drawer><span class="button_orb"></span><span class="button_text">Start a sourcing contract</span></button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section_experts pad" id="categories" aria-label="Categories">
+        <div class="container experts_content">
+          <p class="eyebrow">Categories</p>
+          <h2 class="h2 experts_heading" data-split>Every category your business buys, from one team.</h2>
+          <p class="body-l cats_lede" data-reveal><span id="cat-total">400</span> products, from fresh food to custom branding.</p>
+          <div class="cat_grid">
+            <a class="cat-card" href="#catalog" data-cat="veg"><span class="cat-card__img"><img src="images/cats/veg.jpg" alt="Crates of vegetables at a market: beans, tomatoes, aubergines and cucumbers" loading="lazy"></span><span class="cat-card__name">Vegetables and herbs</span><span class="cat-card__meta">Fresh · <span data-cat-count="veg"></span></span></a>
+            <a class="cat-card" href="#catalog" data-cat="fruit"><span class="cat-card__img"><img src="images/cats/fruit.jpg" alt="Rows of fresh fruit in crates at a market" loading="lazy"></span><span class="cat-card__name">Fruits</span><span class="cat-card__meta">Fresh · <span data-cat-count="fruit"></span></span></a>
+            <a class="cat-card" href="#catalog" data-cat="beef"><span class="cat-card__img"><img src="images/cats/beef.jpg" alt="Raw beef striploin steaks" loading="lazy"></span><span class="cat-card__name">Beef, veal and camel</span><span class="cat-card__meta">Meat · <span data-cat-count="beef"></span></span></a>
+            <a class="cat-card" href="#catalog" data-cat="lamb"><span class="cat-card__img"><img src="images/cats/lamb.jpg" alt="A raw rack of lamb with rosemary" loading="lazy"></span><span class="cat-card__name">Lamb, mutton and goat</span><span class="cat-card__meta">Meat · <span data-cat-count="lamb"></span></span></a>
+            <a class="cat-card" href="#catalog" data-cat="poultry"><span class="cat-card__img"><img src="images/cats/poultry.jpg" alt="Raw chicken breast fillets on a butcher's board" loading="lazy"></span><span class="cat-card__name">Chicken and poultry</span><span class="cat-card__meta">Meat · <span data-cat-count="poultry"></span></span></a>
+            <a class="cat-card" href="#catalog" data-cat="fish"><span class="cat-card__img"><img src="images/cats/fish.jpg" alt="A fishmonger arranging fresh fish on ice" loading="lazy"></span><span class="cat-card__name">Fish</span><span class="cat-card__meta">Seafood · <span data-cat-count="fish"></span></span></a>
+            <a class="cat-card" href="#catalog" data-cat="shellfish"><span class="cat-card__img"><img src="images/cats/shellfish.jpg" alt="Fresh shrimps, squid and octopus on crushed ice" loading="lazy"></span><span class="cat-card__name">Shrimps and shellfish</span><span class="cat-card__meta">Seafood · <span data-cat-count="shellfish"></span></span></a>
+            <a class="cat-card" href="#catalog" data-cat="dairy"><span class="cat-card__img"><img src="images/cats/dairy.jpg" alt="Eggs, butter, mozzarella and cottage cheese" loading="lazy"></span><span class="cat-card__name">Dairy and eggs</span><span class="cat-card__meta">Grocery · <span data-cat-count="dairy"></span></span></a>
+            <a class="cat-card" href="#catalog" data-cat="frozen"><span class="cat-card__img"><img src="images/cats/frozen.jpg" alt="Shelves of frozen vegetables and fruit in a cold room" loading="lazy"></span><span class="cat-card__name">Frozen food</span><span class="cat-card__meta">Grocery · <span data-cat-count="frozen"></span></span></a>
+            <a class="cat-card" href="#catalog" data-cat="dry"><span class="cat-card__img"><img src="images/cats/dry.jpg" alt="Open sacks of rice, lentils, beans and grains" loading="lazy"></span><span class="cat-card__name">Dry food, rice and spices</span><span class="cat-card__meta">Grocery · <span data-cat-count="dry"></span></span></a>
+            <a class="cat-card" href="#catalog" data-cat="bev"><span class="cat-card__img"><img src="images/cats/bev.jpg" alt="Coffee, tea and roasted coffee beans on a dark tray" loading="lazy"></span><span class="cat-card__name">Beverages</span><span class="cat-card__meta">Grocery · <span data-cat-count="bev"></span></span></a>
+            <a class="cat-card" href="#catalog" data-cat="pack"><span class="cat-card__img"><img src="images/cats/pack.jpg" alt="Kraft takeaway cups, bowls and paper bags" loading="lazy"></span><span class="cat-card__name">Packaging and disposables</span><span class="cat-card__meta">OPEX · <span data-cat-count="pack"></span></span></a>
+            <a class="cat-card" href="#catalog" data-cat="equip"><span class="cat-card__img"><img src="images/cats/equip.jpg" alt="A stainless steel commercial kitchen with ranges and ovens" loading="lazy"></span><span class="cat-card__name">Kitchen equipment</span><span class="cat-card__meta">CAPEX · <span data-cat-count="equip"></span></span></a>
+            <a class="cat-card" href="#catalog" data-cat="clean"><span class="cat-card__img"><img src="images/cats/clean.jpg" alt="A gloved hand cleaning a stainless steel kitchen counter" loading="lazy"></span><span class="cat-card__name">Cleaning and hygiene</span><span class="cat-card__meta">OPEX · <span data-cat-count="clean"></span></span></a>
+            <a class="cat-card" href="#catalog" data-cat="capex"><span class="cat-card__img"><img src="images/cats/capex.jpg" alt="A restaurant dining area with wooden tables and pendant lights" loading="lazy"></span><span class="cat-card__name">Fit-out and services</span><span class="cat-card__meta">CAPEX and OPEX · <span data-cat-count="capex"></span></span></a>
+            <a class="cat-card" href="#catalog" data-cat="custom"><span class="cat-card__img"><img src="images/cats/custom.jpg" alt="Black and red takeaway boxes, paper cups and bags ready for a restaurant's logo" loading="lazy"></span><span class="cat-card__name">Custom branding</span><span class="cat-card__meta">Your name and logo · <span data-cat-count="custom"></span></span></a>
+            <a class="cat-card is-new" href="#newreq" id="nr-new-link"><span class="cat-card__img"><span class="cat-card__plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg><span>Can't find it?</span></span></span><span class="cat-card__name">Create a new request</span><span class="cat-card__meta">Any item, with a photo</span></a>
+          </div>
+        </div>
+      </section>
+
+
+      <section class="section_products pad" id="products" aria-label="Meat and seafood">
+        <div class="container">
+          <div class="products_head">
+            <p class="eyebrow">Meat and seafood</p>
+            <h2 class="h2" data-split>Premium cuts, the way you need them.</h2>
+          </div>
+          <div class="products_group" data-group="meat">
+            <p class="products_label">Meat</p>
+            <ul class="products_grid">
+          <li class="product"><a class="product_link" href="#catalog" data-find="Beef topside"><div class="product_img"><img src="images/products/beef-topside.jpg" alt="Beef topside" loading="lazy"></div><p class="product_name">Beef topside</p><p class="product_note">Lean, for roasting and slicing</p></a></li>
+          <li class="product"><a class="product_link" href="#catalog" data-find="Beef tenderloin"><div class="product_img"><img src="images/products/beef-tenderloin.jpg" alt="Beef tenderloin" loading="lazy"></div><p class="product_name">Beef tenderloin</p><p class="product_note">Whole fillet or steaks</p></a></li>
+          <li class="product"><a class="product_link" href="#catalog" data-find="Beef striploin"><div class="product_img"><img src="images/products/beef-striploin.jpg" alt="Beef striploin" loading="lazy"></div><p class="product_name">Beef striploin</p><p class="product_note">New York steaks</p></a></li>
+          <li class="product"><a class="product_link" href="#catalog" data-find="Lamb chops"><div class="product_img"><img src="images/products/lamb-chops.jpg" alt="Lamb chops" loading="lazy"></div><p class="product_name">Lamb chops</p><p class="product_note">Loin and rib chops</p></a></li>
+          <li class="product"><a class="product_link" href="#catalog" data-find="Lamb leg"><div class="product_img"><img src="images/products/lamb-leg.jpg" alt="Lamb leg" loading="lazy"></div><p class="product_name">Lamb leg</p><p class="product_note">Bone-in or boneless</p></a></li>
+          <li class="product"><a class="product_link" href="#catalog" data-find="Lamb rack"><div class="product_img"><img src="images/products/lamb-rack.jpg" alt="Lamb rack" loading="lazy"></div><p class="product_name">Lamb rack</p><p class="product_note">Frenched racks</p></a></li>
+            </ul>
+          </div>
+          <div class="products_group" data-group="seafood">
+            <p class="products_label">Seafood</p>
+            <ul class="products_grid">
+          <li class="product"><a class="product_link" href="#catalog" data-find="Salmon fillet"><div class="product_img"><img src="images/products/salmon.jpg" alt="Salmon fillet" loading="lazy"></div><p class="product_name">Salmon fillet</p><p class="product_note">Skin-on fillets</p></a></li>
+          <li class="product"><a class="product_link" href="#catalog" data-find="Barramundi fillet"><div class="product_img"><img src="images/products/barramundi.jpg" alt="Barramundi fillet" loading="lazy"></div><p class="product_name">Barramundi fillet</p><p class="product_note">Fresh and frozen</p></a></li>
+          <li class="product"><a class="product_link" href="#catalog" data-find="Sea bass"><div class="product_img"><img src="images/products/sea-bass.jpg" alt="Sea bass" loading="lazy"></div><p class="product_name">Sea bass</p><p class="product_note">Whole or filleted</p></a></li>
+          <li class="product"><a class="product_link" href="#catalog" data-find="Sea bream"><div class="product_img"><img src="images/products/sea-bream.jpg" alt="Sea bream" loading="lazy"></div><p class="product_name">Sea bream</p><p class="product_note">Whole, on ice</p></a></li>
+          <li class="product"><a class="product_link" href="#catalog" data-find="Tiger prawns"><div class="product_img"><img src="images/products/prawns.jpg" alt="Tiger prawns" loading="lazy"></div><p class="product_name">Tiger prawns</p><p class="product_note">Shell-on and peeled</p></a></li>
+          <li class="product"><a class="product_link" href="#catalog" data-find="Tuna loin"><div class="product_img"><img src="images/products/tuna.jpg" alt="Tuna loin" loading="lazy"></div><p class="product_name">Tuna loin</p><p class="product_note">Steaks and blocks</p></a></li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="section_catalog pad" id="catalog" aria-label="Search products">
+        <div class="container">
+          <div class="catalog_head">
+            <div class="catalog_title">
+              <p class="eyebrow" id="cat-pick" hidden>Picked for you</p>
+              <h2 class="h2" data-split>Search everything we source in Dubai.</h2>
+            </div>
+            <p class="body-l" id="cat-lede" data-b="Find it, set your MOQ, add it to your request." data-v="Find your products, set your MOQ, add them to your list.">Find it, set your MOQ, add it to your request.</p>
+          </div>
+
+          <div class="catalog_tools">
+            <div class="search">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5 16 16"/></svg>
+              <label class="sr" for="cat-q">Search products</label>
+              <input id="cat-q" type="search" autocomplete="off" spellcheck="false" enterkeyhint="search" placeholder="Search beef topside, hammour, mozzarella…">
+              <button class="search__clear" type="button" id="cat-clear" aria-label="Clear search" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+            </div>
+            <div class="role" role="group" aria-label="What do you want to do?">
+              <button type="button" data-set-role="buyer" aria-pressed="true">I want to buy</button>
+              <button type="button" data-set-role="vendor" aria-pressed="false">I want to supply</button>
+            </div>
+          </div>
+          <div class="chips" id="cat-chips" role="group" aria-label="Categories"></div>
+
+          <div class="catalog_status">
+            <p id="cat-count" aria-live="polite"></p>
+            <button class="linkbtn" type="button" id="cat-open" hidden></button>
+          </div>
+          <ul class="catalog_list" id="cat-list"></ul>
+          <div class="catalog_empty" id="cat-empty" hidden>
+            <p id="cat-empty-text"></p>
+            <button class="button" type="button" id="cat-empty-btn"><span class="button_orb"></span><span class="button_text">Create a new request</span></button>
+            <button class="linkbtn" type="button" id="cat-empty-all" hidden></button>
+          </div>
+          <div class="catalog_more" id="cat-more-wrap"><button class="button is-secondary" type="button" id="cat-more"><span class="button_text">Show more</span></button></div>
+
+          <div class="newreq" id="newreq">
+            <div class="newreq_intro">
+              <p class="eyebrow">New request</p>
+              <h3 class="h3" data-b="Can't find it? Create a new request." data-v="Not on the list? Add your product.">Can't find it? Create a new request.</h3>
+              <p data-b="Tell us the item, spec and quantity. Add a photo if you have one." data-v="Tell us the product, spec and MOQ. Add a photo.">Tell us the item, spec and quantity. Add a photo if you have one.</p>
+            </div>
+            <form class="form" id="nr-form" novalidate>
+              <div class="field is-wide">
+                <label for="nr-name">Product name</label>
+                <input class="input" id="nr-name" type="text" autocomplete="off" placeholder="For example: Wagyu striploin MB 6-7, Australian">
+              </div>
+              <div class="field">
+                <label for="nr-cat">Category <span class="opt">(optional)</span></label>
+                <select class="input" id="nr-cat"></select>
+              </div>
+              <div class="field">
+                <label for="nr-qty" data-b="Quantity you need (MOQ)" data-v="Your MOQ">Quantity you need (MOQ)</label>
+                <div class="pair">
+                  <input class="input" id="nr-qty" type="number" min="0" step="any" inputmode="decimal" placeholder="e.g. 50">
+                  <select class="input" id="nr-unit" aria-label="Unit">
+                    <option value="kg">kg</option><option value="g">g</option><option value="piece">pcs</option><option value="litre">L</option><option value="carton">carton</option><option value="box">box</option><option value="pack">pack</option><option value="tray">tray</option><option value="bag">bag</option><option value="bunch">bunch</option><option value="roll">roll</option><option value="set">set</option>
+                  </select>
+                </div>
+              </div>
+              <div class="field is-wide">
+                <label for="nr-notes">Details <span class="opt">(brand, size, origin, packing)</span></label>
+                <textarea class="input" id="nr-notes" rows="3" placeholder="For example: chilled, 2 to 3 kg pieces, vacuum packed, weekly delivery to Al Quoz"></textarea>
+              </div>
+              <div class="field is-wide">
+                <span class="label" id="nr-photo-label">Photo <span class="opt">(optional)</span></span>
+                <label class="drop" id="nr-drop">
+                  <input id="nr-photo" type="file" accept="image/*" aria-labelledby="nr-photo-label nr-drop-text">
+                  <span class="drop__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg></span>
+                  <span class="drop__text" id="nr-drop-text">Add a photo of the product<span>Tap to choose one, or drop it here. JPG, PNG or WebP.</span></span>
+                </label>
+                <div class="preview" id="nr-preview" hidden>
+                  <img id="nr-img" alt="The photo you added">
+                  <button class="linkbtn" type="button" id="nr-remove">Remove photo</button>
+                </div>
+              </div>
+              <p class="form_msg is-wide" id="nr-msg" role="alert" hidden></p>
+              <div class="form_actions is-wide">
+                <button class="button" type="submit"><span class="button_orb"></span><span class="button_text" data-b="Add to my request" data-v="Add to my list">Add to my request</span></button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <section class="section_cta pad" id="contact" aria-label="Contact">
+        <div class="container cta_grid">
+          <h2 class="h2" data-split>Vendor or buyer?<br>Let's talk.</h2>
+          <div class="cta_text">
+            <p class="body-l" data-reveal>Restaurants: get a purchasing team on contract. Vendors: list your products.</p>
+            <div class="button-group" data-reveal>
+              <button class="button" type="button" data-role="buyer" data-plan="monthly" data-open-drawer><span class="button_orb"></span><span class="button_text">Start a sourcing contract</span></button>
+              <button class="button is-secondary" type="button" data-role="vendor" data-open-drawer><span class="button_text">Become a supplier</span></button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="section_footer" id="footer">
+      <div class="footer_top">
+        <nav class="footer_nav" aria-label="Footer">
+          <a href="#contracts">Contracts</a>
+          <a href="#vb">Vendors and buyers</a>
+          <a href="#quotes">Quotations</a>
+          <a href="#categories">Categories</a>
+          <a href="#catalog">Search products</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <div class="footer_content">
+          <a class="footer_logo" href="#top" aria-label="Sourceaze, back to top"><span class="wm rev">Sourc<span class="split"><span class="e-l" aria-hidden="true">e</span>e</span><span class="aze">aze</span></span></a>
+          <p class="footer_desc">Food and FMCG sourcing for restaurants, caterers and hotels across the UAE.</p>
+          <address class="footer_address">
+            <span>[PHONE]</span>
+            <span>hello@sourceaze.com</span>
+            <span>[ADDRESS], UAE</span>
+          </address>
+          <svg class="footer_icon" viewBox="0 0 100 100" aria-hidden="true"><use href="#mono"/></svg>
+        </div>
+      </div>
+      <div class="footer_bottom">
+        <div>© Sourceaze. <span id="copyright-year">2026</span></div>
+        <div>Sourcing, made easy.</div>
+        <div>F&amp;B · FMCG sourcing · UAE</div>
+      </div>
+    </footer>
+  </div>
+</div>
+
+<button class="fab" type="button" id="fab" hidden><span data-b="Your request" data-v="Your list">Your request</span><span class="fab__n" id="fab-n">0</span></button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"><span id="toast-text"></span><button type="button" id="toast-btn" hidden>View</button></div>
+
+<div class="drawer" id="drawer" aria-hidden="true">
+  <div class="drawer__scrim" data-drawer-close></div>
+  <section class="drawer__panel" role="dialog" aria-modal="true" aria-labelledby="dr-title">
+    <div class="drawer__head">
+      <h2 class="drawer__title" id="dr-title"><span id="dr-heading">Your request</span><span class="drawer__count" id="dr-count">0 items</span></h2>
+      <button class="icon-btn" type="button" id="dr-close" data-drawer-close aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    </div>
+    <div class="drawer__body">
+      <div class="stack" id="dr-main">
+        <div class="role" role="group" aria-label="What do you want to do?">
+          <button type="button" data-set-role="buyer" aria-pressed="true">I want to buy</button>
+          <button type="button" data-set-role="vendor" aria-pressed="false">I want to supply</button>
+        </div>
+        <div class="field" data-only="buyer">
+          <label for="dr-plan">What do you need?</label>
+          <select class="input" id="dr-plan"><option value="monthly">Monthly sourcing contract</option><option value="yearly">Yearly sourcing contract</option><option value="request">One-off request for quotes</option></select>
+        </div>
+        <ul class="rlist" id="dr-list"></ul>
+        <p class="rempty" id="dr-empty" data-b="No items yet. For a contract, just send your details and we start by reviewing what you buy today. You can also add items with their MOQ from the catalog." data-v="No products yet. You can register as a supplier now, or search the catalog and add the products you supply with your MOQ.">No items yet. For a contract, just send your details and we start by reviewing what you buy today. You can also add items with their MOQ from the catalog.</p>
+        <div><button class="linkbtn" type="button" id="dr-more">Add more items</button></div>
+        <h3 class="dsub">Your details</h3>
+        <form class="form" id="dr-form" novalidate>
+          <div class="field"><label for="dr-biz">Business name</label><input class="input" id="dr-biz" type="text" autocomplete="organization"></div>
+          <div class="field"><label for="dr-type">Type of business</label><select class="input" id="dr-type"></select></div>
+          <div class="field" data-only="buyer"><label for="dr-spend">Monthly spend on food and supplies</label><select class="input" id="dr-spend"><option>Not sure</option><option>Under AED 20,000</option><option>AED 20,000 to 50,000</option><option>AED 50,000 to 150,000</option><option>Over AED 150,000</option></select></div>
+          <div class="field" data-only="buyer"><label for="dr-outlets">Number of outlets</label><input class="input" id="dr-outlets" type="number" min="1" step="1" inputmode="numeric" value="1"></div>
+          <div class="field"><label for="dr-name">Your name</label><input class="input" id="dr-name" type="text" autocomplete="name"></div>
+          <div class="field"><label for="dr-phone">Phone or WhatsApp</label><input class="input" id="dr-phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="+971"></div>
+          <div class="field is-wide"><label for="dr-email">Email <span class="opt">(optional)</span></label><input class="input" id="dr-email" type="email" autocomplete="email"></div>
+          <div class="field">
+            <label for="dr-emirate" data-b="Delivery to" data-v="You supply from">Delivery to</label>
+            <select class="input" id="dr-emirate"><option>Dubai</option><option>Abu Dhabi</option><option>Sharjah</option><option>Ajman</option><option>Ras Al Khaimah</option><option>Fujairah</option><option>Umm Al Quwain</option><option>All emirates</option></select>
+          </div>
+          <div class="field">
+            <label for="dr-freq" data-b="Deliveries needed" data-v="How often you can supply">Deliveries needed</label>
+            <select class="input" id="dr-freq"><option>Daily</option><option>Twice a week</option><option selected>Weekly</option><option>Monthly</option></select>
+          </div>
+          <div class="field" data-only="buyer"><label for="dr-quotes">Quotations to compare</label><select class="input" id="dr-quotes"><option>3 quotations</option><option>5 quotations</option></select></div>
+          <div class="field" data-only="buyer"><label for="dr-priority">What matters most</label><select class="input" id="dr-priority"><option>Same quality, best price</option><option>A specific brand</option><option>Premium quality</option><option>Lowest price</option></select></div>
+          <div class="field is-wide"><label for="dr-brands"><span data-b="Preferred brands" data-v="Brands you carry">Preferred brands</span> <span class="opt">(optional)</span></label><input class="input" id="dr-brands" type="text" placeholder="Brand names"></div>
+          <div class="field is-wide"><label for="dr-notes">Notes <span class="opt">(optional)</span></label><textarea class="input" id="dr-notes" rows="3"></textarea></div>
+        </form>
+      </div>
+
+      <div class="state" id="dr-done" hidden tabindex="-1">
+        <span class="state__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
+        <h3>Request sent</h3>
+        <p>Your reference is <strong id="dr-ref"></strong>. <span id="dr-done-text">We will send you 3 to 5 quotations to compare.</span></p>
+        <p id="dr-photo-note" hidden>Your photos could not be attached from this page. Send them to us on WhatsApp with your reference.</p>
+        <button class="button is-secondary" type="button" id="dr-new"><span class="button_text">Start a new request</span></button>
+      </div>
+
+      <div class="state" id="dr-fallback" hidden tabindex="-1">
+        <h3>Send it on WhatsApp</h3>
+        <p>This page can't send your request on its own. It is ready below: open WhatsApp to send it, or copy it and email it to <strong>hello@sourceaze.com</strong>. Add your product photos in the same chat.</p>
+        <label class="sr" for="dr-summary">Your request</label>
+        <textarea class="input summary" id="dr-summary" readonly rows="12"></textarea>
+        <div class="form_actions">
+          <a class="button" id="dr-wa" href="https://wa.me/" target="_blank" rel="noopener"><span class="button_orb"></span><span class="button_text">Open WhatsApp</span></a>
+          <button class="button is-secondary" type="button" id="dr-copy"><span class="button_text">Copy request</span></button>
+        </div>
+        <button class="linkbtn" type="button" id="dr-back">Back to edit</button>
+      </div>
+    </div>
+    <div class="drawer__foot" id="dr-foot">
+      <p class="form_msg" id="dr-msg" role="alert" hidden></p>
+      <button class="button" type="submit" form="dr-form" id="dr-submit"><span class="button_orb"></span><span class="button_text">Send request</span></button>
+    </div>
+  </section>
+</div>
+
+<script>
+/* Personalisation. Reads how the visitor arrived (#hash, ?for= ?cat= ?q= and utm_* on a real host),
+   this browser's earlier visits and clicks, then adapts the hero, the statement, the order of the
+   vendor and buyer panels and the catalog. Nothing leaves the visitor's browser. */
+(function () {
+  var CAT_WORDS = {
+    meat: ["meat", "butcher", "butchery"],
+    seafood: ["seafood", "fishmonger"],
+    produce: ["produce", "greengrocer"],
+    veg: ["vegetable", "vegetables", "veg", "veggies", "herbs", "tomato", "tomatoes", "onion", "onions", "potato", "potatoes"],
+    fruit: ["fruit", "fruits", "citrus", "berries", "mango", "mangoes", "banana", "bananas"],
+    beef: ["beef", "veal", "wagyu", "steak", "steaks", "camel", "topside", "striploin", "tenderloin", "ribeye"],
+    lamb: ["lamb", "mutton", "goat"],
+    poultry: ["chicken", "poultry", "turkey", "duck"],
+    fish: ["fish", "salmon", "hammour", "hamour", "seabass", "barramundi", "tuna", "kingfish", "kanad"],
+    shellfish: ["shrimp", "shrimps", "prawn", "prawns", "squid", "calamari", "octopus", "crab", "lobster", "shellfish", "oysters"],
+    dairy: ["dairy", "cheese", "milk", "butter", "eggs", "yoghurt", "yogurt", "cream", "labneh"],
+    frozen: ["frozen", "fries", "nuggets"],
+    dry: ["dry", "grocery", "groceries", "rice", "flour", "spices", "oil", "pulses", "lentils", "sugar", "canned"],
+    bev: ["beverage", "beverages", "drinks", "coffee", "tea", "water", "juice"],
+    pack: ["packaging", "disposables", "containers", "cups", "takeaway"],
+    equip: ["equipment", "oven", "ovens", "fryer", "shawarma", "chiller", "freezer"],
+    clean: ["cleaning", "hygiene", "chemicals", "detergent", "sanitizer"],
+    capex: ["capex", "opex", "fitout", "fit", "furniture", "uniforms", "maintenance"],
+    custom: ["custom", "customised", "customized", "branding", "branded", "printing", "printed", "logo"]
+  };
+  var BUYER = ["buyer", "buyers", "buy", "buying", "restaurant", "restaurants", "caterer", "caterers", "catering", "hotel", "hotels", "kitchen", "kitchens", "account", "quote", "quotes"];
+  var VENDOR = ["vendor", "vendors", "supplier", "suppliers", "supply", "sell", "seller", "sellers", "partner", "list"];
+  var HERO = {
+    meat: ["We cut your meat costs. Not your quality.", "images/heroes/meat.jpg", "Boxed meat moved on a pallet truck in a cold meat plant"],
+    beef: ["We cut your beef costs. Not your quality.", "images/heroes/meat.jpg", "Boxed meat moved on a pallet truck in a cold meat plant"],
+    lamb: ["We cut your lamb costs. Not your quality.", "images/heroes/meat.jpg", "Boxed meat moved on a pallet truck in a cold meat plant"],
+    poultry: ["We cut your chicken costs. Not your quality.", "images/heroes/meat.jpg", "Boxed meat moved on a pallet truck in a cold meat plant"],
+    seafood: ["We cut your seafood costs. Not your quality.", "images/seafood.jpg", "A fishmonger arranging fresh fish on ice"],
+    fish: ["We cut your fish costs. Not your quality.", "images/seafood.jpg", "A fishmonger arranging fresh fish on ice"],
+    shellfish: ["We cut your seafood costs. Not your quality.", "images/seafood.jpg", "A fishmonger arranging fresh fish on ice"],
+    produce: ["We cut your produce costs. Not your quality.", "images/hero.jpg", "Crates of fresh pears stacked in a cold store, ready for shipping"],
+    veg: ["We cut your vegetable costs. Not your quality.", "images/hero.jpg", "Crates of fresh pears stacked in a cold store, ready for shipping"],
+    fruit: ["We cut your fruit costs. Not your quality.", "images/hero.jpg", "Crates of fresh pears stacked in a cold store, ready for shipping"],
+    dairy: ["We cut your dairy costs. Not your quality."],
+    frozen: ["We cut your frozen food costs. Not your quality.", "images/heroes/frozen.jpg", "Shelves of frozen vegetables and fruit in a cold room"],
+    dry: ["We cut your grocery costs. Not your quality."],
+    bev: ["We cut your beverage costs. Not your quality."],
+    pack: ["We cut your packaging costs. Not your quality."],
+    equip: ["We cut your equipment costs. Not your quality.", "images/heroes/kitchen.jpg", "A stainless steel commercial kitchen"],
+    clean: ["We cut your cleaning costs. Not your quality."],
+    capex: ["We cut your fit-out costs. Not your quality.", "images/heroes/kitchen.jpg", "A stainless steel commercial kitchen"]
+  };
+  function ls() { try { return window.localStorage; } catch (e) { return null; } }
+  function read() { try { var s = ls(); var v = s && JSON.parse(s.getItem("sz_profile") || "null"); return v && typeof v === "object" ? v : {}; } catch (e) { return {}; } }
+  function write(p) { try { var s = ls(); if (s) s.setItem("sz_profile", JSON.stringify(p)); } catch (e) {} }
+
+  var p = read();
+  if (!p.cats || typeof p.cats !== "object") p.cats = {};
+  var newSession = true;
+  try { if (sessionStorage.getItem("sz_seen")) newSession = false; else sessionStorage.setItem("sz_seen", "1"); } catch (e) {}
+  if (newSession) p.visits = (p.visits || 0) + 1;
+
+  var hash = "";
+  try { hash = decodeURIComponent((location.hash || "").slice(1)).toLowerCase(); } catch (e) {}
+  var params = {};
+  try { new URLSearchParams(location.search).forEach(function (v, k) { params[k.toLowerCase()] = String(v).toLowerCase(); }); } catch (e) {}
+  function words(s) { return String(s || "").split(/[^a-z]+/).filter(Boolean); }
+  var linkWords = words([hash, params["for"], params.role, params.cat, params.category, params.q].join(" "));
+  var adWords = words([params.utm_term, params.utm_campaign, params.utm_content].join(" "));
+  var allWords = linkWords.concat(adWords);
+  function has(list, ws) { for (var i = 0; i < list.length; i++) if (ws.indexOf(list[i]) > -1) return true; return false; }
+
+  var role = null;
+  if (has(VENDOR, linkWords) || has(["vendor", "vendors", "sell", "seller"], adWords)) role = "vendor";
+  else if (has(BUYER, allWords)) role = "buyer";
+  var interest = null;
+  for (var k in CAT_WORDS) { if (has(CAT_WORDS[k], allWords)) { interest = k; break; } }
+
+  var find = "";
+  if (hash.indexOf("find-") === 0) find = hash.slice(5).replace(/[-_]+/g, " ").trim();
+  else if (params.q) find = params.q.trim();
+  else if (params.utm_term) find = params.utm_term.replace(/\b(supplier|suppliers|supply|wholesale|wholesaler|price|prices|buy|best|in|dubai|uae|abu|dhabi|sharjah|near|me|for|restaurant|restaurants|bulk|online)\b/g, " ").replace(/\s+/g, " ").trim();
+  if (find.length < 3) find = "";
+
+  if (role) p.role = role;
+  if (interest) p.cats[interest] = (p.cats[interest] || 0) + 3;
+  var top = null, topN = 0;
+  for (var c in p.cats) { if (p.cats[c] > topN) { top = c; topN = p.cats[c]; } }
+  var chosen = interest || (topN >= 3 ? top : null);
+  p.last = Date.now();
+  write(p);
+
+  var sz = window.SZP = {
+    role: role || p.role || null,
+    interest: chosen,
+    interestFromLink: !!interest,
+    find: find,
+    visits: p.visits || 1,
+    returning: (p.visits || 1) > 1,
+    bump: function (cat, n) { var q = read(); if (!q.cats || typeof q.cats !== "object") q.cats = {}; q.cats[cat] = (q.cats[cat] || 0) + (n || 1); write(q); },
+    setRole: function (r) { var q = read(); q.role = r; write(q); }
+  };
+
+  var h1 = document.querySelector(".hero_title"), heroImg = document.querySelector(".hero_key");
+  var KEY = { meat: "beef", seafood: "fish", produce: "veg" };
+  var h = sz.interest && HERO[sz.interest];
+  if (h && heroImg) { var kc = KEY[sz.interest] || sz.interest, other = document.querySelector('.hero_mosaic [data-tile="' + kc + '"]'); if (other && other !== heroImg) { other.src = heroImg.src; other.setAttribute("data-tile", "beef"); heroImg.src = "images/cats/" + kc + ".jpg"; heroImg.setAttribute("data-tile", kc); } }
+  if (h1) {
+    if (sz.role === "vendor") {
+      h1.textContent = "Selling to the UAE, made easy.";
+      var sub = document.querySelector(".hero_sub"), hb = document.querySelector(".hero_actions [data-plan]"), eb = document.querySelector(".hero_eyebrow");
+      if (eb) eb.textContent = "UAE restaurants need trusted vendors.";
+      if (sub) sub.textContent = "List your products and supply restaurants, caterers and hotels across the UAE.";
+      if (hb) { hb.setAttribute("data-role", "vendor"); hb.removeAttribute("data-plan"); hb.querySelector(".button_text").textContent = "Become a supplier"; }
+    }
+    else if (h) h1.textContent = h[0];
+  }
+  var st = document.querySelector(".statement");
+  if (st && sz.role === "vendor") {
+    st.innerHTML = 'We bring your products to <span class="rotator"><span class="rotator__word">restaurants</span><span class="rotator__caret" aria-hidden="true"></span></span> across the UAE, with steady orders and one team handling delivery.';
+  }
+  var vb = document.querySelector(".vb"), buyerSide = document.querySelector(".vb__side.is-buyer");
+  if (vb && buyerSide && sz.role !== "vendor") vb.insertBefore(buyerSide, vb.firstChild);
+  if (sz.interest === "seafood" || sz.interest === "fish" || sz.interest === "shellfish") {
+    var g = document.querySelector('[data-group="seafood"]');
+    if (g) g.parentNode.insertBefore(g, g.parentNode.querySelector(".products_group"));
+  }
+})();
+</script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollSmoother.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/CustomEase.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/split-type@0.3.3/umd/index.min.js"></script>
+<script>
+(function () {
+  var yearEl = document.getElementById("copyright-year");
+  if (yearEl) yearEl.textContent = new Date().getFullYear();
+  if (typeof gsap === "undefined" || typeof ScrollTrigger === "undefined") return;
+
+  var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  gsap.registerPlugin(ScrollTrigger);
+  if (typeof ScrollSmoother !== "undefined") gsap.registerPlugin(ScrollSmoother);
+  if (typeof CustomEase !== "undefined") {
+    gsap.registerPlugin(CustomEase);
+    CustomEase.create("main", "0.65, 0.01, 0.05, 0.99");
+    gsap.defaults({ ease: "main", duration: 0.7 });
+  }
+
+  /* Parallax speeds come off on phone portrait, as on the reference */
+  if (window.matchMedia("(max-width: 479px)").matches) {
+    document.querySelectorAll(".experts_image-container").forEach(function (el) { el.removeAttribute("data-speed"); });
+  }
+
+  /* Smooth scrolling */
+  var smoother = null;
+  if (!reduce && typeof ScrollSmoother !== "undefined") {
+    smoother = ScrollSmoother.create({ wrapper: "#smooth-wrapper", content: "#smooth-content", smooth: 0.5, effects: true });
+  }
+
+  /* Header blur once the page moves */
+  var root = document.documentElement;
+  root.style.setProperty("--header-blur", "0px");
+  gsap.to(root, {
+    "--header-blur": "20px",
+    ease: "power1.inOut",
+    scrollTrigger: { trigger: document.body, start: "top 0%", toggleActions: "play none play none" }
+  });
+
+  /* Menu */
+  var navWrap = document.querySelector(".nav");
+  var header = document.querySelector(".header");
+  var overlay = navWrap.querySelector(".overlay");
+  var menu = navWrap.querySelector(".menu");
+  var bgPanels = navWrap.querySelectorAll(".bg-panel");
+  var menuLinks = navWrap.querySelectorAll(".menu-link");
+  var fadeTargets = navWrap.querySelectorAll("[data-menu-fade]");
+  var menuButton = document.querySelector(".menu-button");
+  var menuButtonTexts = menuButton.querySelectorAll(".menu-button-text p");
+  var srLabel = menuButton.querySelector(".sr-label");
+  var tl = gsap.timeline();
+  var firstFocusable, lastFocusable;
+
+  function trapFocus(e) {
+    if (e.key !== "Tab") return;
+    if (e.shiftKey && document.activeElement === firstFocusable) { e.preventDefault(); lastFocusable.focus(); }
+    else if (!e.shiftKey && document.activeElement === lastFocusable) { e.preventDefault(); firstFocusable.focus(); }
+  }
+  function openNav() {
+    navWrap.setAttribute("data-nav", "open");
+    navWrap.setAttribute("aria-hidden", "false");
+    header.setAttribute("data-nav-open", "");
+    menuButton.setAttribute("aria-expanded", "true");
+    srLabel.textContent = "Close menu";
+    var f = [menuButton].concat(Array.prototype.slice.call(navWrap.querySelectorAll("a")));
+    firstFocusable = f[0]; lastFocusable = f[f.length - 1];
+    tl.clear()
+      .set(navWrap, { display: "block" })
+      .add(function () {
+        if (window.matchMedia("(max-width: 991px)").matches) {
+          setTimeout(function () { if (navWrap.getAttribute("data-nav") === "open") gsap.set(header, { backgroundColor: "#9ED65C" }); }, 1000);
+        }
+      })
+      .set(menu, { xPercent: 0 }, "<")
+      .fromTo(menuButtonTexts, { yPercent: 0 }, { yPercent: -100, stagger: 0.2 })
+      .fromTo(overlay, { autoAlpha: 0 }, { autoAlpha: 1 }, "<")
+      .fromTo(bgPanels, { xPercent: 101 }, { xPercent: 0, stagger: 0.12, duration: 0.575 }, "<")
+      .fromTo(menuLinks, { yPercent: 140, rotate: 10, autoAlpha: 0 }, { yPercent: 0, rotate: 0, autoAlpha: 1, stagger: 0.05 }, "<+=0.35")
+      .fromTo(fadeTargets, { autoAlpha: 0, yPercent: 50 }, { autoAlpha: 1, yPercent: 0, stagger: 0.04 }, "<+=0.2");
+    document.addEventListener("keydown", trapFocus);
+    if (smoother) smoother.paused(true);
+  }
+  function closeNav(focusButton) {
+    navWrap.setAttribute("data-nav", "closed");
+    navWrap.setAttribute("aria-hidden", "true");
+    header.removeAttribute("data-nav-open");
+    menuButton.setAttribute("aria-expanded", "false");
+    srLabel.textContent = "Open menu";
+    tl.clear()
+      .set(header, { backgroundColor: "" })
+      .to(overlay, { autoAlpha: 0 })
+      .to(menu, { xPercent: 120 }, "<")
+      .to(menuButtonTexts, { yPercent: 0 }, "<")
+      .set(navWrap, { display: "none" });
+    document.removeEventListener("keydown", trapFocus);
+    if (smoother) smoother.paused(false);
+    if (focusButton !== false) menuButton.focus();
+  }
+  document.querySelectorAll("[data-menu-toggle]").forEach(function (t) {
+    t.addEventListener("click", function () {
+      if (navWrap.getAttribute("data-nav") === "open") closeNav(); else openNav();
+    });
+  });
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape" && navWrap.getAttribute("data-nav") === "open") closeNav();
+  });
+
+  /* Anchor links scroll through the smoother */
+  function goTo(id) {
+    var el = document.querySelector(id);
+    if (!el) return;
+    if (smoother) smoother.scrollTo(el, true, "top top");
+    else el.scrollIntoView({ behavior: reduce ? "auto" : "smooth" });
+  }
+  window.SZ = { smoother: smoother, goTo: goTo };
+  document.querySelectorAll('a[href^="#"]').forEach(function (a) {
+    a.addEventListener("click", function (e) {
+      var id = a.getAttribute("href");
+      if (!id || id.length < 2) return;
+      e.preventDefault();
+      if (navWrap.getAttribute("data-nav") === "open") { closeNav(false); setTimeout(function () { goTo(id); }, 650); }
+      else goTo(id);
+    });
+  });
+
+  /* Rotating word in the statement */
+  var rWord = document.querySelector(".rotator__word");
+  var rWords = ["restaurants", "caterers", "hotels", "FMCG brands", "cloud kitchens"];
+  if (rWord && !reduce) {
+    var ri = 0;
+    (function cycle() {
+      setTimeout(function () {
+        var cur = rWord.textContent, n = cur.length;
+        (function del() {
+          if (n > 0) { rWord.textContent = cur.slice(0, --n); setTimeout(del, 45); return; }
+          ri = (ri + 1) % rWords.length; var next = rWords[ri], m = 0;
+          (function add() { rWord.textContent = next.slice(0, ++m); if (m < next.length) setTimeout(add, 70); else cycle(); })();
+        })();
+      }, 2200);
+    })();
+  }
+
+  if (reduce) return;
+
+  /* Hero: pinned, the photo grows to fill the screen and the title turns white */
+  var mm = gsap.matchMedia();
+  mm.add({ wide: "(min-width: 768px)", narrow: "(max-width: 767px)" }, function (ctx) {
+    var start = ctx.conditions.wide ? "22%" : "40%";
+    var mid = ctx.conditions.wide ? "44%" : "64%";
+    gsap.timeline({
+      scrollTrigger: { trigger: ".section_hero", start: "top top", end: "bottom top", scrub: true, pin: true, anticipatePin: 1 }
+    })
+      .set(".hero_image-wrapper", { visibility: "visible", width: start })
+      .fromTo(".hero_image-wrapper", { width: start }, { width: mid, duration: 1, ease: "power2.out" })
+      .to(".hero_image-wrapper", { width: "100%", height: "100%", ease: "sine.in", duration: 4 })
+      .to(".hero_title, .hero_sub, .hero_eyebrow", { color: "#FFFFFF", ease: "sine.in", duration: 4 }, "<")
+      .to(".hero_image_overlay", { opacity: 1, ease: "sine.in", duration: 4 }, "<");
+  });
+
+  /* Headings and large text: letters rise into place */
+  if (typeof SplitType !== "undefined") {
+    document.querySelectorAll("[data-split]").forEach(function (el) {
+      el.setAttribute("aria-label", el.textContent.replace(/\s+/g, " ").trim());
+      var split = new SplitType(el, { types: "chars, words" });
+      (split.words || []).forEach(function (w) { w.setAttribute("aria-hidden", "true"); });
+      gsap.from(el.querySelectorAll(".char"), {
+        scrollTrigger: { trigger: el, start: "top 85%" },
+        y: "100%", autoAlpha: 0, transformOrigin: "bottom", stagger: 0.005, ease: "power2.out", duration: 1
+      });
+    });
+  }
+
+  /* Links, paragraphs and buttons slide in */
+  gsap.utils.toArray("[data-reveal]").forEach(function (el) {
+    gsap.from(el, { y: 32, autoAlpha: 0, duration: 1, ease: "power2.out", scrollTrigger: { trigger: el, start: "top 92%" } });
+  });
+
+  /* Product cards rise in, one after another */
+  gsap.utils.toArray(".products_grid").forEach(function (g) {
+    gsap.from(g.children, { y: 40, autoAlpha: 0, stagger: 0.06, duration: 1, ease: "power2.out", scrollTrigger: { trigger: g, start: "top 85%" } });
+  });
+
+  /* Footer bottom bar slides in from under the footer */
+  gsap.from(".footer_bottom", { yPercent: -100, autoAlpha: 0, duration: 0.9, ease: "power2.out", scrollTrigger: { trigger: ".footer_bottom", start: "top bottom" } });
+
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(function () { ScrollTrigger.refresh(); });
+  window.addEventListener("load", function () { ScrollTrigger.refresh(); });
+})();
+</script>
+<script>
+/* Catalog search, MOQ, new requests with a photo, the request drawer and how it is sent. */
+(function () {
+  "use strict";
+  var WHATSAPP = "";          /* Sourceaze WhatsApp number, digits with country code, for example 9715XXXXXXXX */
+  var PAGE = 24;
+  var SZP = window.SZP || {};
+  function SZ() { return window.SZ || {}; }
+  function $(s) { return document.querySelector(s); }
+  function $$(s) { return Array.prototype.slice.call(document.querySelectorAll(s)); }
+  function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
+
+  var CATS = [
+    ["veg", "Vegetables and herbs", "Vegetables", "Fresh"],
+    ["fruit", "Fruits", "Fruits", "Fresh"],
+    ["beef", "Beef, veal and camel", "Beef", "Meat"],
+    ["lamb", "Lamb, mutton and goat", "Lamb and mutton", "Meat"],
+    ["poultry", "Chicken and poultry", "Chicken", "Meat"],
+    ["fish", "Fish", "Fish", "Seafood"],
+    ["shellfish", "Shrimps and shellfish", "Shrimps and shellfish", "Seafood"],
+    ["dairy", "Dairy and eggs", "Dairy and eggs", "Grocery"],
+    ["frozen", "Frozen food", "Frozen", "Grocery"],
+    ["dry", "Dry food, rice and spices", "Dry food", "Grocery"],
+    ["bev", "Beverages", "Beverages", "Grocery"],
+    ["pack", "Packaging and disposables", "Packaging", "OPEX"],
+    ["equip", "Kitchen equipment", "Kitchen equipment", "CAPEX"],
+    ["clean", "Cleaning and hygiene", "Cleaning", "OPEX"],
+    ["capex", "Fit-out and services", "Fit-out and services", "CAPEX and OPEX"],
+    ["custom", "Custom branding and printing", "Custom branding", "Branding"]
+  ];
+  var GROUPS = { meat: ["Meat and poultry", ["beef", "lamb", "poultry"]], seafood: ["Seafood", ["fish", "shellfish"]], produce: ["Fruits and vegetables", ["veg", "fruit"]] };
+  var CAT = {}; CATS.forEach(function (c) { CAT[c[0]] = c[1]; }); CAT.other = "Other";
+  var UNIT = { kg: "kg", g: "g", piece: "pcs", litre: "L", carton: "ctn", tray: "tray", bunch: "bunch", pack: "pack", box: "box", roll: "roll", set: "set", bag: "bag", bottle: "btl", service: "job" };
+  var UNITW = { kg: "kg", g: "gram", piece: "piece", litre: "litre", carton: "carton", tray: "tray", bunch: "bunch", pack: "pack", box: "box", roll: "roll", set: "set", bag: "bag", bottle: "bottle", service: "job" };
+  var PHOTO = {
+    "Beef topside": "beef-topside", "Beef tenderloin": "beef-tenderloin", "Beef striploin": "beef-striploin",
+    "Lamb chops": "lamb-chops", "Lamb leg": "lamb-leg", "Lamb rack": "lamb-rack",
+    "Salmon fillet": "salmon", "Barramundi fillet": "barramundi", "Sea bass, whole": "sea-bass",
+    "Sea bream (dorado)": "sea-bream", "Tiger prawns": "prawns", "Tuna loin": "tuna"
+  };
+  /* [category, unit, "Name~extra search words|Name|..."] */
+  var DATA = [
+    ["beef", "kg", "Beef topside|Beef silverside|Beef knuckle|Beef rump|Beef tenderloin~fillet|Beef striploin~sirloin|Beef ribeye (cube roll)|Beef brisket|Beef chuck roll|Beef short ribs|Beef shank|Beef mince~minced ground|Beef cubes|Wagyu striploin|Veal escalope|Veal shank (osso buco)|Camel meat|Camel mince|Beef bacon~halal|Beef pepperoni|Beef salami|Beef mortadella|Beef sausages"],
+    ["beef", "carton", "Beef burger patties"],
+    ["lamb", "kg", "Lamb chops|Lamb leg|Lamb rack|Lamb shoulder|Lamb shank|Lamb ribs|Lamb mince~minced|Lamb cubes|Lamb liver|Mutton leg~goat|Mutton cubes~goat|Goat meat~mutton"],
+    ["lamb", "piece", "Whole lamb carcass~mutton|Whole goat carcass~mutton"],
+    ["poultry", "kg", "Chicken breast, boneless~fillet|Chicken thigh, boneless|Chicken leg quarters|Chicken drumsticks|Chicken wings|Chicken mince|Chicken liver|Chicken shawarma, marinated|Turkey breast|Turkey ham|Chicken franks~hot dog sausages|Smoked turkey slices"],
+    ["poultry", "piece", "Whole chicken, fresh|Whole chicken, frozen|Baby chicken (poussin)|Whole turkey|Whole duck|Quail"],
+    ["poultry", "carton", "Chicken burger patties"],
+    ["fish", "kg", "Salmon fillet|Whole salmon|Smoked salmon|Barramundi fillet|Whole barramundi|Sea bass, whole~seabass|Sea bass fillet~seabass|Sea bream (dorado)~seabream|Hammour, whole (grouper)~hamour|Hammour fillet (grouper)~hamour|Kingfish steaks (kanad)~king mackerel|Shaari (spangled emperor)|Safi (rabbitfish)|Sultan Ibrahim (red mullet)|Zubaidi (silver pomfret)|Black pomfret|Jesh (trevally)|Tilapia fillet|Basa fillet (pangasius)|Tuna loin|Yellowfin tuna saku~sashimi|Cod fillet|Sole fillet|Mackerel|Sardines|Fish roe~caviar"],
+    ["shellfish", "kg", "Tiger prawns~shrimp|Vannamei shrimp, peeled~prawns|Jumbo prawns~shrimp|Squid rings (calamari)|Whole squid~calamari|Baby octopus|Octopus|Mussels, half shell|Clams|Oysters|Scallops|Lobster tails|Blue crab|King crab legs|Crab meat"],
+    ["veg", "kg", "Tomatoes|Cherry tomatoes|Red onions|White onions|Potatoes|Sweet potatoes|Garlic|Ginger|Carrots|Cucumbers|Iceberg lettuce|Romaine lettuce|Rocket leaves~arugula|Baby spinach|Spinach|White cabbage|Red cabbage|Cauliflower|Broccoli|Zucchini (courgette)|Eggplant (aubergine)~brinjal|Bell peppers (capsicum)|Green chilli|Okra (bhindi)~lady finger|Green beans|Mushrooms|Leeks|Celery|Beetroot|Radish|Sweet corn|Asparagus|Kale"],
+    ["veg", "bunch", "Coriander~cilantro|Parsley|Mint|Basil|Dill|Spring onions|Curry leaves"],
+    ["fruit", "kg", "Lemons|Limes|Avocados|Bananas|Apples|Oranges|Mandarins|Grapes|Strawberries|Blueberries|Watermelon|Melon|Mangoes|Pineapples|Pomegranates|Kiwi|Papaya|Fresh dates|Pears|Figs|Passion fruit"],
+    ["dairy", "litre", "Fresh milk, full cream|Fresh milk, low fat|Long-life milk (UHT)|Laban|Cooking cream|Whipping cream|Oat milk~plant"],
+    ["dairy", "kg", "Plain yoghurt~yogurt|Greek yoghurt~yogurt|Labneh|Butter, unsalted|Butter, salted|Ghee|Cream cheese|Mozzarella block~cheese|Shredded mozzarella~cheese pizza|Cheddar~cheese|Parmesan~cheese|Feta~cheese|Halloumi~cheese|Akkawi cheese|Processed cheese slices"],
+    ["dairy", "tray", "Eggs, 30 per tray|Quail eggs"],
+    ["frozen", "carton", "French fries, shoestring~chips|Potato wedges|Hash browns|Chicken nuggets|Chicken strips|Breaded shrimp|Fish fingers|Samosas|Spring rolls|Puff pastry sheets|Frozen paratha|Pizza dough balls|Croissants, bake-off|Falafel|Kibbeh"],
+    ["frozen", "kg", "Mixed vegetables|Green peas|Sweet corn kernels|Spinach, frozen|Okra, frozen|Mixed berries|Mango pulp"],
+    ["frozen", "litre", "Ice cream"],
+    ["dry", "kg", "Basmati rice|Sella basmati rice|Calrose rice|Jasmine rice|Egyptian rice|Spaghetti~pasta|Penne~pasta|Fusilli~pasta|Egg noodles|All-purpose flour~maida|Bread flour|Semolina|Corn starch|White sugar|Brown sugar|Salt|Black pepper~spice|Cumin~spice|Turmeric~spice|Paprika~spice|Red chilli powder~spice|Biryani masala~spice|Za'atar~zaatar spice|Sumac~spice|Cardamom~spice|Cinnamon~spice|Cloves~spice|Chickpeas|Red lentils|Yellow lentils (moong dal)|Toor dal|Kidney beans|Fava beans (foul)|Bulgur|Freekeh|Quinoa|Rolled oats|Medjool dates|Khalas dates|Almonds~nuts|Cashews~nuts|Pistachios~nuts|Walnuts~nuts|Raisins|Desiccated coconut|Cocoa powder|Dark chocolate couverture|Breadcrumbs|Panko breadcrumbs|Honey|Tahini|Peanut butter|Hazelnut spread|Jam"],
+    ["dry", "g", "Saffron"],
+    ["dry", "litre", "Extra virgin olive oil|Pomace olive oil|Sunflower oil|Corn oil|Canola frying oil|White vinegar|Soy sauce"],
+    ["dry", "carton", "Canned tomatoes|Tomato paste|Canned chickpeas|Coconut milk|Evaporated milk|Sweetened condensed milk|Canned tuna|Ketchup~sauce|Mayonnaise~sauce|Mustard~sauce|Hot sauce|Baking powder|Instant yeast|Vanilla essence"],
+    ["dry", "pack", "Arabic bread (khubz)~bakery|Burger buns~bakery|Sliced bread~bakery|Tortilla wraps~bakery|Pita bread~bakery"],
+    ["bev", "carton", "Mineral water, 500 ml|Mineral water, 1.5 L|Sparkling water|Soft drinks, cans~soda|Long-life juice|Coconut water|Energy drinks|Iced tea"],
+    ["bev", "litre", "Fresh orange juice|Fresh lemon mint juice"],
+    ["bev", "kg", "Espresso coffee beans|Ground coffee|Instant coffee|Arabic coffee (gahwa)|Black tea, loose|Green tea|Hot chocolate powder|Frappe base"],
+    ["bev", "box", "Tea bags"],
+    ["bev", "bottle", "Coffee syrups"],
+    ["bev", "bag", "Ice cubes"],
+    ["pack", "carton", "Aluminium takeaway containers|Microwave containers, round|Bagasse containers~biodegradable|Kraft paper bags|Paper carry bags|Paper cups, 8 oz|Paper cups, 12 oz|Cold cups with lids|Cup lids|Cup sleeves|Paper straws|Wooden cutlery|Cutlery sets, wrapped|Napkins|Pizza boxes|Burger boxes, kraft|Sandwich wedges|Sauce cups with lids|Nitrile gloves|Vinyl gloves|Hairnets|Food labels~stickers|Vacuum pouches"],
+    ["pack", "roll", "Cling film|Aluminium foil|Baking paper"],
+    ["equip", "piece", "Shawarma machine|Combi oven|Convection oven|Pizza oven|Deep fryer|Griddle|Charcoal grill|Salamander|Gas cooking range|Induction cooker|Upright chiller~fridge refrigerator|Upright freezer|Chest freezer|Undercounter chiller~fridge|Display chiller~fridge|Ice machine|Dishwasher|Planetary mixer|Dough mixer|Meat slicer|Meat mincer~grinder|Vegetable cutter|Commercial blender|Juicer|Espresso machine~coffee|Coffee grinder|Bain-marie~food warmer|Stainless steel work table|Stainless steel sink|Exhaust hood|Rice cooker|Tandoor oven|Walk-in cold room"],
+    ["equip", "set", "Kitchen knives|Cutting boards|Pots and pans|Gastronorm pans|Chafing dishes|Crockery~plates|Glassware|Cutlery, stainless"],
+    ["clean", "litre", "Dishwashing liquid|Dishwasher detergent|Rinse aid|Degreaser|Oven cleaner|Floor cleaner|Food-safe sanitizer|Hand soap|Hand sanitizer|Glass cleaner|Bleach|Disinfectant|Drain cleaner|Descaler|Laundry detergent"],
+    ["clean", "pack", "Scouring pads|Sponges|Microfiber cloths"],
+    ["clean", "piece", "Mops and buckets|Brooms"],
+    ["clean", "carton", "Paper towel rolls|Toilet rolls|Heavy-duty garbage bags"],
+    ["capex", "piece", "Restaurant tables|Restaurant chairs|POS system|Kitchen display screen|Signage|Water filtration system|Grease trap|Storage racks~shelving|Insulated delivery bags"],
+    ["capex", "set", "Chef uniforms|Aprons|Table linen"],
+    ["capex", "service", "Kitchen fit-out|Cold room installation|LPG gas supply|Pest control contract|Kitchen hood cleaning|Equipment maintenance contract|Menu printing"],
+    ["custom", "carton", "Printed takeaway boxes with your logo~custom branded|Printed paper cups with your logo~custom branded coffee|Printed paper bags with your logo~custom branded|Printed napkins with your logo~custom branded|Printed pizza boxes~custom branded|Branded stickers and labels~custom printed|Printed food wrapping paper~custom branded|Printed sauce cups and lids~custom branded"],
+    ["custom", "piece", "Menu boards and signage with your name~custom branded|Branded delivery bags~custom|Branded uniforms and aprons~custom embroidered"]
+  ];
+
+  function norm(s) { return String(s || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]+/g, " ").trim(); }
+  var ITEMS = [], BY_ID = {}, COUNT = {};
+  DATA.forEach(function (row) {
+    row[2].split("|").forEach(function (entry) {
+      var parts = entry.split("~"), name = parts[0], id = norm(name).replace(/ /g, "-");
+      if (BY_ID[id]) id += "-" + row[0];
+      var it = { id: id, name: name, cat: row[0], unit: row[1], photo: "images/thumbs/" + (PHOTO[name] || "cat-" + row[0]) + ".jpg" };
+      it.n = " " + norm(name) + " ";
+      it.s = " " + norm(name + " " + (parts[1] || "") + " " + CAT[row[0]]) + " ";
+      ITEMS.push(it); BY_ID[id] = it; COUNT[row[0]] = (COUNT[row[0]] || 0) + 1;
+    });
+  });
+  $$("[data-cat-count]").forEach(function (e) { var n = COUNT[e.getAttribute("data-cat-count")] || 0; e.textContent = n + " items"; });
+  var totalEl = $("#cat-total"); if (totalEl) totalEl.textContent = ITEMS.length;
+
+  /* Browser storage: a draft request and details, per visitor only */
+  var store = (function () { try { return window.localStorage; } catch (e) { return null; } })();
+  function load(k, d) { try { var v = store && store.getItem(k); return v ? JSON.parse(v) : d; } catch (e) { return d; } }
+  function save(k, v) { try { if (store) store.setItem(k, JSON.stringify(v)); return true; } catch (e) { return false; } }
+  var basket = load("sz_basket", []);
+  if (!Array.isArray(basket)) basket = [];
+  basket = basket.filter(function (b) { return b && typeof b.name === "string" && b.qty > 0; });
+  function persist() {
+    if (!save("sz_basket", basket)) save("sz_basket", basket.map(function (b) { var c = {}; for (var k in b) if (k !== "photo") c[k] = b[k]; return c; }));
+  }
+  function inBasket(id) { for (var i = 0; i < basket.length; i++) if (basket[i].id === id) return basket[i]; return null; }
+  function fmt(v) { return String(Math.round(v * 1000) / 1000); }
+
+  /* Role: buyer or vendor */
+  var role = SZP.role === "vendor" ? "vendor" : "buyer";
+  var BIZ = {
+    buyer: ["Restaurant", "Catering company", "Hotel", "Cloud kitchen", "Café or bakery", "FMCG business", "School, hospital or camp", "Trader or wholesaler", "Other"],
+    vendor: ["Farm or producer", "Importer", "Manufacturer", "Wholesaler or distributor", "Equipment supplier", "Service company", "Other"]
+  };
+  function applyRole(r, remember) {
+    role = r === "vendor" ? "vendor" : "buyer";
+    $$("[data-set-role]").forEach(function (b) { b.setAttribute("aria-pressed", String(b.getAttribute("data-set-role") === role)); });
+    $$("[data-b]").forEach(function (e) { e.textContent = e.getAttribute(role === "vendor" ? "data-v" : "data-b"); });
+    $$("[data-only]").forEach(function (e) { e.hidden = e.getAttribute("data-only") !== role; });
+    var biz = $("#dr-type");
+    if (biz) {
+      var cur = biz.value; biz.innerHTML = "";
+      BIZ[role].forEach(function (o) { var op = el("option", null, o); biz.appendChild(op); });
+      if (BIZ[role].indexOf(cur) > -1) biz.value = cur;
+    }
+    $$(".item__hint").forEach(function (h) { h.hidden = true; });
+    if (remember && SZP.setRole) SZP.setRole(role);
+    updateCounts();
+  }
+
+  /* Catalog list */
+  var listEl = $("#cat-list"), countEl = $("#cat-count"), moreWrap = $("#cat-more-wrap"), moreBtn = $("#cat-more");
+  var emptyEl = $("#cat-empty"), emptyText = $("#cat-empty-text"), emptyAll = $("#cat-empty-all");
+  var qEl = $("#cat-q"), clearEl = $("#cat-clear"), chipsEl = $("#cat-chips"), pickEl = $("#cat-pick");
+  if (!listEl) return;
+  var view = { q: "", cat: "all", shown: PAGE };
+  var rows = {};
+  var CHECK = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
+  var OTHER_ICON = '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M12 8v8M8 12h8"/></svg>';
+
+  function thumb(src) {
+    var t = el("span", "thumb");
+    if (src) { var im = document.createElement("img"); im.src = src; im.alt = ""; im.loading = "lazy"; im.decoding = "async"; t.appendChild(im); }
+    else t.innerHTML = OTHER_ICON;
+    return t;
+  }
+  function catMatch(it, cat) {
+    if (cat === "all") return true;
+    if (GROUPS[cat]) return GROUPS[cat][1].indexOf(it.cat) > -1;
+    return it.cat === cat;
+  }
+  function catLabel(cat) { return GROUPS[cat] ? GROUPS[cat][0] : CAT[cat]; }
+  function results(cat) {
+    var c = cat || view.cat, q = norm(view.q), toks = q ? q.split(" ") : [];
+    function test(it, strict) { return toks.every(function (t) { return strict ? it.s.indexOf(" " + t) > -1 : it.s.indexOf(t) > -1; }); }
+    var list = ITEMS.filter(function (it) { return catMatch(it, c) && test(it, true); });
+    if (!list.length && toks.length) list = ITEMS.filter(function (it) { return catMatch(it, c) && test(it, false); });
+    if (toks.length) {
+      var score = function (it) { return it.n.indexOf(" " + q) === 0 ? 0 : it.n.indexOf(" " + q) > -1 ? 1 : it.n.indexOf(" " + toks[0]) > -1 ? 2 : 3; };
+      list = list.map(function (it, i) { return [score(it), i, it]; }).sort(function (a, b) { return a[0] - b[0] || a[1] - b[1]; }).map(function (x) { return x[2]; });
+    }
+    return list;
+  }
+  function row(it) {
+    if (rows[it.id]) return rows[it.id];
+    var li = el("li", "item"); li.setAttribute("data-id", it.id);
+    li.appendChild(thumb(it.photo));
+    var info = el("div", "item__info");
+    info.appendChild(el("p", "item__name", it.name));
+    info.appendChild(el("p", "item__meta", CAT[it.cat] + " · per " + UNITW[it.unit]));
+    var act = el("div", "item__act"), q = el("div", "qty"), inp = document.createElement("input");
+    inp.type = "number"; inp.min = "0"; inp.step = "any"; inp.inputMode = "decimal"; inp.id = "qty-" + it.id; inp.placeholder = "MOQ";
+    inp.setAttribute("aria-label", "MOQ for " + it.name + ", in " + UNITW[it.unit]);
+    q.appendChild(inp); q.appendChild(el("span", "qty__unit", UNIT[it.unit]));
+    var btn = el("button", "add"); btn.type = "button";
+    act.appendChild(q); act.appendChild(btn);
+    var hint = el("p", "item__hint"); hint.hidden = true; hint.setAttribute("aria-live", "polite");
+    li.appendChild(info); li.appendChild(act); li.appendChild(hint);
+    rows[it.id] = li; syncRow(it.id);
+    return li;
+  }
+  function syncRow(id) {
+    var li = rows[id]; if (!li) return;
+    var b = inBasket(id), btn = li.querySelector(".add"), inp = li.querySelector("input"), it = BY_ID[id];
+    if (b) {
+      btn.classList.add("is-added"); btn.innerHTML = CHECK + "<span>Added</span>";
+      btn.setAttribute("aria-label", it.name + " added. Press to update the quantity");
+      if (document.activeElement !== inp) inp.value = b.qty;
+    } else {
+      btn.classList.remove("is-added"); btn.textContent = "Add"; btn.setAttribute("aria-label", "Add " + it.name);
+    }
+  }
+  var stT;
+  function refreshST() { clearTimeout(stT); stT = setTimeout(function () { if (window.ScrollTrigger && SZ().smoother) window.ScrollTrigger.refresh(); }, 300); }
+  function render() {
+    var res = results(), total = res.length, frag = document.createDocumentFragment();
+    res.slice(0, view.shown).forEach(function (it) { frag.appendChild(row(it)); });
+    listEl.innerHTML = ""; listEl.appendChild(frag);
+    var where = view.cat !== "all" ? " in " + catLabel(view.cat) : "";
+    if (view.q) countEl.textContent = total ? total + (total === 1 ? " item matches “" : " items match “") + view.q + "”" + where : "";
+    else countEl.textContent = "Showing " + Math.min(view.shown, total) + " of " + total + " items" + (where || " we source in the Dubai market");
+    listEl.hidden = !total;
+    moreWrap.hidden = total <= view.shown;
+    moreBtn.querySelector(".button_text").textContent = "Show more (" + Math.max(0, total - view.shown) + " left)";
+    emptyEl.hidden = total > 0;
+    if (!total) {
+      emptyText.textContent = "No match for “" + view.q + "”" + where + ". We source far more than this list. Send it as a new request and our team finds it for you.";
+      var inAll = view.cat !== "all" ? results("all").length : 0;
+      emptyAll.hidden = !inAll;
+      if (inAll) emptyAll.textContent = "Show " + inAll + (inAll === 1 ? " match" : " matches") + " in all categories";
+    }
+    clearEl.hidden = !view.q;
+    $$("#cat-chips .chip").forEach(function (c) { c.setAttribute("aria-pressed", String(c.getAttribute("data-chip") === view.cat)); });
+    pickEl.hidden = !(SZP.interest && view.cat === SZP.interest);
+    refreshST();
+  }
+  function buildChips() {
+    var list = [["all", "All", ITEMS.length]].concat(CATS.map(function (c) { return [c[0], c[2], COUNT[c[0]] || 0]; }));
+    list.forEach(function (c) {
+      var b = el("button", "chip"); b.type = "button"; b.setAttribute("data-chip", c[0]); b.setAttribute("aria-pressed", "false");
+      if (c[0] === SZP.interest) { var d = el("span", "chip__dot"); b.appendChild(d); b.appendChild(el("span", "sr", "Picked for you: ")); }
+      b.appendChild(document.createTextNode(c[1]));
+      b.appendChild(el("span", "chip__n", String(c[2])));
+      chipsEl.appendChild(b);
+    });
+  }
+  function setCat(cat) { view.cat = cat; view.shown = PAGE; render(); }
+
+  chipsEl.addEventListener("click", function (e) {
+    var b = e.target.closest(".chip"); if (!b) return;
+    var cat = b.getAttribute("data-chip");
+    setCat(cat);
+    if (cat !== "all" && SZP.bump) SZP.bump(cat, 1);
+  });
+  var qT;
+  qEl.addEventListener("input", function () {
+    clearTimeout(qT);
+    qT = setTimeout(function () { view.q = qEl.value.trim(); view.shown = PAGE; render(); }, 140);
+  });
+  qEl.addEventListener("keydown", function (e) { if (e.key === "Enter") { e.preventDefault(); clearTimeout(qT); view.q = qEl.value.trim(); view.shown = PAGE; render(); } });
+  clearEl.addEventListener("click", function () { qEl.value = ""; view.q = ""; view.shown = PAGE; render(); qEl.focus(); });
+  moreBtn.addEventListener("click", function () {
+    var first = view.shown; view.shown += PAGE; render();
+    var next = listEl.children[first]; if (next) { var i = next.querySelector("input"); if (i) i.focus({ preventScroll: true }); }
+  });
+  emptyAll.addEventListener("click", function () { setCat("all"); });
+  $("#cat-empty-btn").addEventListener("click", function () {
+    $("#nr-name").value = view.q;
+    go("#newreq", function () { $("#nr-qty").focus({ preventScroll: true }); });
+  });
+
+  function addItem(id) {
+    var it = BY_ID[id], li = rows[id]; if (!it || !li) return;
+    var inp = li.querySelector("input"), q = li.querySelector(".qty"), hint = li.querySelector(".item__hint");
+    var v = parseFloat(inp.value);
+    if (!(v > 0)) {
+      q.classList.add("is-invalid");
+      hint.textContent = role === "vendor" ? "Enter your MOQ in " + UNITW[it.unit] + " first." : "Enter the quantity you need (MOQ) in " + UNITW[it.unit] + " first.";
+      hint.hidden = false; inp.focus(); return;
+    }
+    q.classList.remove("is-invalid"); hint.hidden = true;
+    var b = inBasket(id), label = fmt(v) + " " + UNIT[it.unit];
+    if (b) { b.qty = v; toast("Updated " + it.name + " to " + label + ".", true); }
+    else {
+      basket.push({ id: id, name: it.name, cat: it.cat, unit: it.unit, qty: v });
+      toast("Added " + it.name + ", " + label + ".", true); bumpFab();
+      if (SZP.bump) SZP.bump(it.cat, 1);
+    }
+    persist(); syncRow(id); updateCounts();
+  }
+  listEl.addEventListener("click", function (e) {
+    var btn = e.target.closest(".add"); if (!btn) return;
+    addItem(btn.closest(".item").getAttribute("data-id"));
+  });
+  listEl.addEventListener("keydown", function (e) {
+    if (e.key === "Enter" && e.target.matches(".qty input")) { e.preventDefault(); addItem(e.target.closest(".item").getAttribute("data-id")); }
+  });
+  listEl.addEventListener("input", function (e) {
+    if (!e.target.matches(".qty input")) return;
+    var li = e.target.closest(".item"); li.querySelector(".qty").classList.remove("is-invalid"); li.querySelector(".item__hint").hidden = true;
+  });
+  listEl.addEventListener("change", function (e) {
+    if (!e.target.matches(".qty input")) return;
+    var id = e.target.closest(".item").getAttribute("data-id"), b = inBasket(id), v = parseFloat(e.target.value);
+    if (b && v > 0) { b.qty = v; persist(); }
+  });
+
+  /* Scrolling that works with or without the smooth scroller */
+  function go(sel, then) {
+    var t = typeof sel === "string" ? document.querySelector(sel) : sel; if (!t) return;
+    var sm = SZ().smoother;
+    if (sm) sm.scrollTo(t, true, "top 110px");
+    else t.scrollIntoView({ behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" });
+    if (then) setTimeout(then, sm ? 1100 : 700);
+  }
+
+  /* New request with photo */
+  var nrForm = $("#nr-form"), nrName = $("#nr-name"), nrQty = $("#nr-qty"), nrUnit = $("#nr-unit"), nrCat = $("#nr-cat"), nrNotes = $("#nr-notes");
+  var nrMsgEl = $("#nr-msg"), nrPhoto = $("#nr-photo"), nrDrop = $("#nr-drop"), nrPrev = $("#nr-preview"), nrImg = $("#nr-img");
+  var photoData = null;
+  nrCat.appendChild(el("option", null, "Not sure")).value = "other";
+  CATS.forEach(function (c) { var o = el("option", null, c[1]); o.value = c[0]; nrCat.appendChild(o); });
+  function nrMsg(t) { nrMsgEl.textContent = t || ""; nrMsgEl.hidden = !t; }
+  function clearPhoto() { photoData = null; nrImg.removeAttribute("src"); nrPrev.hidden = true; nrDrop.hidden = false; nrPhoto.value = ""; }
+  function readPhoto(file) {
+    if (!file) return;
+    if (!/^image\//.test(file.type)) { nrMsg("That file is not a photo. Choose a JPG, PNG or WebP image."); return; }
+    if (file.size > 25 * 1024 * 1024) { nrMsg("That photo is over 25 MB. Choose a smaller one."); return; }
+    var url = URL.createObjectURL(file), img = new Image();
+    img.onload = function () {
+      var max = 1200, w = img.naturalWidth, h = img.naturalHeight, s = Math.min(1, max / Math.max(w, h));
+      var c = document.createElement("canvas"); c.width = Math.max(1, Math.round(w * s)); c.height = Math.max(1, Math.round(h * s));
+      var ctx = c.getContext("2d"); ctx.fillStyle = "#fff"; ctx.fillRect(0, 0, c.width, c.height); ctx.drawImage(img, 0, 0, c.width, c.height);
+      URL.revokeObjectURL(url);
+      try { photoData = c.toDataURL("image/jpeg", 0.82); } catch (e) { photoData = null; nrMsg("This photo can't be read here. Save it as JPG or PNG and try again."); return; }
+      nrImg.src = photoData; nrPrev.hidden = false; nrDrop.hidden = true; nrMsg("");
+    };
+    img.onerror = function () { URL.revokeObjectURL(url); nrMsg("This photo can't be opened here. Save it as JPG or PNG and try again."); };
+    img.src = url;
+  }
+  nrPhoto.addEventListener("change", function () { readPhoto(nrPhoto.files && nrPhoto.files[0]); });
+  ["dragenter", "dragover"].forEach(function (ev) { nrDrop.addEventListener(ev, function (e) { e.preventDefault(); nrDrop.classList.add("is-over"); }); });
+  ["dragleave", "drop"].forEach(function (ev) { nrDrop.addEventListener(ev, function () { nrDrop.classList.remove("is-over"); }); });
+  nrDrop.addEventListener("drop", function (e) { e.preventDefault(); var f = e.dataTransfer && e.dataTransfer.files && e.dataTransfer.files[0]; readPhoto(f); });
+  $("#nr-remove").addEventListener("click", function () { clearPhoto(); nrPhoto.focus(); });
+  [nrName, nrQty].forEach(function (i) { i.addEventListener("input", function () { i.classList.remove("is-invalid"); }); });
+  nrForm.addEventListener("submit", function (e) {
+    e.preventDefault();
+    var name = nrName.value.trim(), qty = parseFloat(nrQty.value);
+    if (!name) { nrName.classList.add("is-invalid"); nrMsg("Add the product name."); nrName.focus(); return; }
+    if (!(qty > 0)) { nrQty.classList.add("is-invalid"); nrMsg(role === "vendor" ? "Add your MOQ." : "Add the quantity you need (MOQ)."); nrQty.focus(); return; }
+    var item = { id: "custom-" + Date.now().toString(36), name: name, cat: nrCat.value || "other", unit: nrUnit.value, qty: qty, custom: true, details: nrNotes.value.trim() };
+    if (photoData) item.photo = photoData;
+    basket.push(item); persist(); updateCounts(); bumpFab();
+    nrForm.reset(); clearPhoto(); nrMsg("");
+    toast("Added " + name + " to your " + (role === "vendor" ? "list." : "request."), true);
+  });
+
+  /* Floating button, toast */
+  var fab = $("#fab"), fabN = $("#fab-n"), toastEl = $("#toast"), toastText = $("#toast-text"), toastBtn = $("#toast-btn"), toastT;
+  function bumpFab() { fab.classList.remove("is-bump"); void fab.offsetWidth; fab.classList.add("is-bump"); }
+  function toast(msg, withView) {
+    toastText.textContent = msg; toastBtn.hidden = !withView;
+    toastEl.classList.add("is-on"); clearTimeout(toastT);
+    toastT = setTimeout(function () { toastEl.classList.remove("is-on"); }, 4200);
+  }
+  toastBtn.addEventListener("click", function () { toastEl.classList.remove("is-on"); openDrawer(); });
+  fab.addEventListener("click", function () { openDrawer(); });
+  $("#cat-open").addEventListener("click", function () { openDrawer(); });
+
+  function itemsWord(n) { return n + (n === 1 ? " item" : " items"); }
+  var planSel = document.getElementById("dr-plan"), planChosen = false;
+  function plan() { return role === "buyer" && planSel ? planSel.value : ""; }
+  function isContract() { var p = plan(); return p === "monthly" || p === "yearly"; }
+  function updateCounts() {
+    var n = basket.length, contract = isContract();
+    fab.hidden = n === 0; fabN.textContent = n;
+    var open = $("#cat-open"); open.hidden = n === 0;
+    open.textContent = (role === "vendor" ? "Review your list (" : "Review your request (") + n + ")";
+    if (role === "vendor") {
+      $("#dr-count").textContent = n ? itemsWord(n) : "Register your company";
+      $("#dr-heading").textContent = n ? "Your supply list" : "Become a supplier";
+      $("#dr-submit .button_text").textContent = n ? "Send product list" : "Become a supplier";
+    } else if (contract) {
+      $("#dr-count").textContent = "Your purchasing team on contract" + (n ? " · " + itemsWord(n) + " to start with" : "");
+      $("#dr-heading").textContent = plan() === "yearly" ? "Yearly sourcing contract" : "Monthly sourcing contract";
+      $("#dr-submit .button_text").textContent = "Start my contract";
+    } else {
+      $("#dr-count").textContent = n ? itemsWord(n) : "Add items from the catalog";
+      $("#dr-heading").textContent = n ? "Your request" : "Request quotes";
+      $("#dr-submit .button_text").textContent = n ? "Send for 3 to 5 quotes" : "Request an account";
+    }
+  }
+
+  /* Drawer */
+  var drawer = $("#drawer"), panel = drawer.querySelector(".drawer__panel"), lastFocus = null;
+  var drList = $("#dr-list"), drEmpty = $("#dr-empty"), drForm = $("#dr-form"), drMsgEl = $("#dr-msg"), drSubmit = $("#dr-submit");
+  function show(which) {
+    $("#dr-main").hidden = which !== "main"; $("#dr-done").hidden = which !== "done"; $("#dr-fallback").hidden = which !== "fallback";
+    $("#dr-foot").hidden = which !== "main";
+  }
+  function renderDrawer() {
+    drList.innerHTML = "";
+    basket.forEach(function (b) {
+      var li = el("li", "ritem"); li.setAttribute("data-id", b.id);
+      li.appendChild(thumb(b.photo || (BY_ID[b.id] && BY_ID[b.id].photo) || null));
+      var info = el("div");
+      info.appendChild(el("p", "ritem__name", b.name));
+      info.appendChild(el("p", "ritem__meta", (b.custom ? "New request · " : "") + (CAT[b.cat] || "Other") + (b.details ? " · " + b.details : "")));
+      var act = el("div", "ritem__act"), q = el("div", "qty"), inp = document.createElement("input");
+      inp.type = "number"; inp.min = "0"; inp.step = "any"; inp.inputMode = "decimal"; inp.id = "dq-" + b.id; inp.value = b.qty;
+      inp.setAttribute("aria-label", "MOQ for " + b.name + ", in " + (UNITW[b.unit] || b.unit));
+      q.appendChild(inp); q.appendChild(el("span", "qty__unit", UNIT[b.unit] || b.unit));
+      var rm = el("button", "icon-btn ritem__remove"); rm.type = "button"; rm.setAttribute("aria-label", "Remove " + b.name);
+      rm.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 7h14M10 7V5h4v2M7 7l1 12h8l1-12"/></svg>';
+      act.appendChild(q); act.appendChild(rm);
+      li.appendChild(info); li.appendChild(act);
+      drList.appendChild(li);
+    });
+    drList.hidden = !basket.length; drEmpty.hidden = !!basket.length;
+    updateCounts();
+  }
+  drList.addEventListener("input", function (e) {
+    if (!e.target.matches("input")) return;
+    var id = e.target.closest(".ritem").getAttribute("data-id"), b = inBasket(id), v = parseFloat(e.target.value);
+    e.target.closest(".qty").classList.remove("is-invalid");
+    if (b && v > 0) { b.qty = v; persist(); syncRow(id); }
+  });
+  drList.addEventListener("click", function (e) {
+    var rm = e.target.closest(".ritem__remove"); if (!rm) return;
+    var li = rm.closest(".ritem"), id = li.getAttribute("data-id"), next = li.nextElementSibling || li.previousElementSibling;
+    basket = basket.filter(function (b) { return b.id !== id; }); persist(); renderDrawer(); syncRow(id);
+    var f = next && drList.querySelector('[data-id="' + next.getAttribute("data-id") + '"] .ritem__remove');
+    (f || $("#dr-close")).focus();
+  });
+  function trap(e) {
+    if (e.key === "Escape") { e.preventDefault(); closeDrawer(); return; }
+    if (e.key !== "Tab") return;
+    var f = $$("#drawer button, #drawer input, #drawer select, #drawer textarea, #drawer a[href]").filter(function (x) { return !x.disabled && x.offsetParent !== null; });
+    if (!f.length) return;
+    if (e.shiftKey && document.activeElement === f[0]) { e.preventDefault(); f[f.length - 1].focus(); }
+    else if (!e.shiftKey && document.activeElement === f[f.length - 1]) { e.preventDefault(); f[0].focus(); }
+  }
+  if (planSel) planSel.addEventListener("change", function () { planChosen = true; updateCounts(); });
+  function openDrawer() {
+    lastFocus = document.activeElement;
+    if (planSel && !planChosen) planSel.value = basket.length ? "request" : "monthly";
+    toastEl.classList.remove("is-on");
+    renderDrawer(); show("main"); drMsg("");
+    drawer.classList.add("is-open"); drawer.setAttribute("aria-hidden", "false");
+    if (SZ().smoother) SZ().smoother.paused(true);
+    document.addEventListener("keydown", trap);
+    setTimeout(function () { $("#dr-close").focus({ preventScroll: true }); }, 60);
+  }
+  function closeDrawer() {
+    drawer.classList.remove("is-open"); drawer.setAttribute("aria-hidden", "true");
+    if (SZ().smoother) SZ().smoother.paused(false);
+    document.removeEventListener("keydown", trap);
+    if (lastFocus && lastFocus.focus && document.body.contains(lastFocus)) lastFocus.focus({ preventScroll: true });
+  }
+  $$("[data-drawer-close]").forEach(function (b) { b.addEventListener("click", closeDrawer); });
+  $("#dr-more").addEventListener("click", function () { closeDrawer(); setTimeout(function () { go("#catalog", function () { qEl.focus({ preventScroll: true }); }); }, 350); });
+  $("#dr-back").addEventListener("click", function () { show("main"); });
+  $("#dr-new").addEventListener("click", function () { show("main"); renderDrawer(); });
+
+  /* Contact details draft */
+  var FIELDS = ["dr-biz", "dr-name", "dr-phone", "dr-email", "dr-emirate", "dr-freq", "dr-type", "dr-spend", "dr-outlets", "dr-quotes", "dr-brands", "dr-priority", "dr-notes"];
+  var draft = load("sz_details", {}) || {};
+  function restoreDraft() { FIELDS.forEach(function (id) { var f = document.getElementById(id); if (f && typeof draft[id] === "string" && draft[id]) f.value = draft[id]; }); }
+  drForm.addEventListener("input", function (e) { if (e.target.id) { draft[e.target.id] = e.target.value; save("sz_details", draft); e.target.classList.remove("is-invalid"); } });
+  drForm.addEventListener("change", function (e) { if (e.target.id) { draft[e.target.id] = e.target.value; save("sz_details", draft); } });
+  function val(id) { var f = document.getElementById(id); return f ? f.value.trim() : ""; }
+  function drMsg(t) { drMsgEl.textContent = t || ""; drMsgEl.hidden = !t; }
+
+  /* Sending */
+  function cap(name) {
+    try { return (window.claude && typeof window.claude.use === "function") ? Promise.resolve(window.claude.use(name)).catch(function () { return null; }) : Promise.resolve(null); }
+    catch (e) { return Promise.resolve(null); }
+  }
+  var dbP = cap("db"), assetsP = cap("assets");
+  function within(p, ms) { return Promise.race([p, new Promise(function (r) { setTimeout(function () { r(null); }, ms); })]).catch(function () { return null; }); }
+  function wait(ms) { return new Promise(function (r) { setTimeout(r, ms); }); }
+  function toBlob(dataUrl) {
+    var parts = dataUrl.split(","), bin = atob(parts[1]), arr = new Uint8Array(bin.length);
+    for (var i = 0; i < bin.length; i++) arr[i] = bin.charCodeAt(i);
+    return new Blob([arr], { type: "image/jpeg" });
+  }
+  function makeRef() { return "SZ-" + (Date.now().toString(36).slice(-4) + Math.random().toString(36).slice(2, 4)).toUpperCase(); }
+  function summary(ref, d) {
+    var L = [];
+    var title = { account: "account request", supplier: "supplier registration", supply: "supply list", quote: "quote request", "contract-monthly": "monthly sourcing contract request", "contract-yearly": "yearly sourcing contract request" }[d.kind] || "request";
+    L.push("Sourceaze " + title + " " + ref);
+    L.push(role === "vendor" ? "I want to supply" : "I want to buy");
+    L.push("");
+    L.push("Business: " + d.business + " (" + d.businessType + ")");
+    L.push("Name: " + d.contact);
+    L.push("Phone or WhatsApp: " + d.phone);
+    if (d.email) L.push("Email: " + d.email);
+    L.push((role === "vendor" ? "Supplies from: " : "Delivery to: ") + d.emirate);
+    L.push((role === "vendor" ? "Can supply: " : "Deliveries: ") + d.frequency);
+    if (d.plan) L.push("Plan: " + ({ monthly: "Monthly sourcing contract", yearly: "Yearly sourcing contract", request: "One-off request for quotes" }[d.plan] || d.plan));
+    if (role === "buyer") { L.push("Monthly spend: " + d.monthlySpend); L.push("Outlets: " + d.outlets); L.push("Quotations wanted: " + d.quotes); L.push("Priority: " + d.priority); }
+    if (d.brands) L.push((role === "vendor" ? "Brands carried: " : "Preferred brands: ") + d.brands);
+    if (d.items.length) {
+      L.push(""); L.push(role === "vendor" ? "Products and MOQ:" : "Items and MOQ:");
+      d.items.forEach(function (it, i) {
+        L.push((i + 1) + ". " + it.name + ": " + it.qty + " " + it.unit + (it.custom ? " (new request" + (it.details ? ", " + it.details : "") + (it.hasPhoto ? ", photo to follow" : "") + ")" : ""));
+      });
+    }
+    if (d.notes) { L.push(""); L.push("Notes: " + d.notes); }
+    return L.join("\n");
+  }
+  function showFallback(ref, d) {
+    var text = summary(ref, d);
+    $("#dr-summary").value = text;
+    $("#dr-wa").href = "https://wa.me/" + WHATSAPP + "?text=" + encodeURIComponent(text);
+    show("fallback"); $("#dr-fallback").focus({ preventScroll: true });
+  }
+  $("#dr-copy").addEventListener("click", function () {
+    var t = $("#dr-summary"), btn = $("#dr-copy .button_text");
+    function done(ok) { btn.textContent = ok ? "Copied" : "Selected, press copy"; setTimeout(function () { btn.textContent = "Copy request"; }, 2500); }
+    try {
+      navigator.clipboard.writeText(t.value).then(function () { done(true); }, function () { t.focus(); t.select(); done(false); });
+    } catch (e) { t.focus(); t.select(); done(false); }
+  });
+
+  var sending = false;
+  drForm.addEventListener("submit", async function (e) {
+    e.preventDefault();
+    if (sending) return;
+    drMsg("");
+    var bad = [];
+    $$("#dr-list .ritem").forEach(function (li) {
+      var b = inBasket(li.getAttribute("data-id"));
+      if (!b || !(b.qty > 0)) { li.querySelector(".qty").classList.add("is-invalid"); bad.push(li); }
+    });
+    if (bad.length) { drMsg("Add a quantity (MOQ) for " + itemsWord(bad.length) + "."); bad[0].querySelector("input").focus(); return; }
+    var need = [["dr-biz", "your business name"], ["dr-name", "your name"], ["dr-phone", "a phone or WhatsApp number"]];
+    for (var i = 0; i < need.length; i++) {
+      if (!val(need[i][0])) { var f = document.getElementById(need[i][0]); f.classList.add("is-invalid"); drMsg("Add " + need[i][1] + "."); f.focus(); return; }
+    }
+    if ((val("dr-phone").match(/\d/g) || []).length < 7) { $("#dr-phone").classList.add("is-invalid"); drMsg("Check the phone number. It needs at least 7 digits."); $("#dr-phone").focus(); return; }
+    if (val("dr-email") && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val("dr-email"))) { $("#dr-email").classList.add("is-invalid"); drMsg("Check the email address."); $("#dr-email").focus(); return; }
+
+    var ref = makeRef();
+    var kind = role === "vendor" ? (basket.length ? "supply" : "supplier") : isContract() ? "contract-" + plan() : (basket.length ? "quote" : "account");
+    var d = {
+      ref: ref, kind: kind, role: role,
+      business: val("dr-biz"), businessType: val("dr-type"), contact: val("dr-name"), phone: val("dr-phone"), email: val("dr-email"),
+      emirate: val("dr-emirate"), frequency: val("dr-freq"),
+      plan: role === "buyer" ? plan() : "", monthlySpend: role === "buyer" ? val("dr-spend") : "", outlets: role === "buyer" ? val("dr-outlets") : "",
+      quotes: role === "buyer" ? val("dr-quotes") : "", priority: role === "buyer" ? val("dr-priority") : "", brands: val("dr-brands"),
+      notes: val("dr-notes"),
+      items: basket.map(function (b) { return { name: b.name, category: CAT[b.cat] || "Other", qty: b.qty, unit: UNIT[b.unit] || b.unit, custom: !!b.custom, details: b.details || "", hasPhoto: !!b.photo }; }),
+      itemCount: basket.length,
+      foundUs: (SZP.interestFromLink ? "link interest: " + SZP.interest : "") || "",
+      status: "new",
+      createdAt: new Date().toISOString()
+    };
+    sending = true; drSubmit.disabled = true;
+    var label = drSubmit.querySelector(".button_text"), before = label.textContent; label.textContent = "Sending…";
+    try {
+      var db = await within(dbP, 8000);
+      if (!db) { showFallback(ref, d); return; }
+      var photoMissed = false, withPhoto = basket.filter(function (b) { return b.photo; });
+      if (withPhoto.length) {
+        var assets = await within(assetsP, 4000);
+        for (var j = 0; j < basket.length; j++) {
+          if (!basket[j].photo) continue;
+          if (!assets) { photoMissed = true; continue; }
+          try { var r = await assets.upload(toBlob(basket[j].photo), { type: "image/jpeg" }); d.items[j].photoAssetId = r.id; }
+          catch (err) { photoMissed = true; }
+        }
+      }
+      try { await db.collection("requests").add(d); }
+      catch (err) {
+        if (err && err.code === "unavailable") { await wait(700 + Math.random() * 800); await db.collection("requests").add(d); }
+        else throw err;
+      }
+      $("#dr-ref").textContent = ref;
+      $("#dr-done-text").textContent = kind.indexOf("contract") === 0 ? "Our team will call you to review what you buy today and set up your contract." : kind === "quote" ? "We will send you 3 to 5 quotations to compare on price, brand and quality." : kind === "account" ? "Our team will call you to open your account." : "Our team will call you to go through your products and prices.";
+      $("#dr-photo-note").hidden = !photoMissed;
+      basket = []; persist(); Object.keys(rows).forEach(syncRow); updateCounts();
+      show("done"); $("#dr-done").focus({ preventScroll: true });
+    } catch (err) {
+      showFallback(ref, d);
+    } finally {
+      sending = false; drSubmit.disabled = false; label.textContent = before; updateCounts();
+    }
+  });
+
+  /* Links across the page */
+  $$("[data-set-role]").forEach(function (b) { b.addEventListener("click", function () { applyRole(b.getAttribute("data-set-role"), true); renderDrawer(); }); });
+  $$("[data-role]").forEach(function (a) { a.addEventListener("click", function () { applyRole(a.getAttribute("data-role"), true); }); });
+  $$("[data-plan]").forEach(function (b) { b.addEventListener("click", function () { if (planSel) { planSel.value = b.getAttribute("data-plan"); planChosen = true; } }); });
+  $$("[data-open-drawer]").forEach(function (b) { b.addEventListener("click", function () { openDrawer(); }); });
+  $$("a[data-cat]").forEach(function (a) {
+    a.addEventListener("click", function () {
+      var c = a.getAttribute("data-cat"); qEl.value = ""; view.q = ""; setCat(c);
+      if (c !== "all" && SZP.bump) SZP.bump(c, 1);
+    });
+  });
+  $$("a[data-find]").forEach(function (a) {
+    a.addEventListener("click", function () {
+      view.q = a.getAttribute("data-find"); qEl.value = view.q; view.cat = "all"; view.shown = PAGE; render();
+      var it = results()[0]; if (it && SZP.bump) SZP.bump(it.cat, 1);
+      if (window.matchMedia("(hover: hover)").matches) setTimeout(function () { var i = listEl.querySelector(".item input"); if (i) i.focus({ preventScroll: true }); }, 1200);
+    });
+  });
+  $("#nr-new-link") && $("#nr-new-link").addEventListener("click", function () { setTimeout(function () { nrName.focus({ preventScroll: true }); }, 1100); });
+
+  /* Start */
+  buildChips();
+  if (SZP.interest && (CAT[SZP.interest] || GROUPS[SZP.interest])) {
+    view.cat = SZP.interest;
+    pickEl.textContent = "Picked for you · " + catLabel(SZP.interest);
+  }
+  if (SZP.find) { view.q = SZP.find; qEl.value = SZP.find; }
+  restoreDraft();
+  applyRole(role, false);
+  render(); renderDrawer();
+  if (SZP.returning && basket.length) setTimeout(function () { toast("Welcome back. Your " + (role === "vendor" ? "list" : "request") + " still has " + itemsWord(basket.length) + ".", true); }, 1800);
+  var target = null;
+  try { var h = decodeURIComponent(location.hash.slice(1)); if (/^[a-z][a-z0-9-]*$/i.test(h) && document.getElementById(h)) target = "#" + h; } catch (e) {}
+  if (!target && SZP.find) target = "#catalog";
+  if (target) window.addEventListener("load", function () { setTimeout(function () { go(target); }, 500); });
+})();
+</script>
+<script>
+/* Switch the header to its light version whenever the logo sits over a dark area */
+(function () {
+  var header = document.querySelector(".header"), logo = document.querySelector(".nav-logo");
+  if (!header || !logo) return;
+  var els = Array.prototype.slice.call(document.querySelectorAll(".hero_image-wrapper, .section_contracts, .fw_image-wrapper, .footer_top, .vb__side.is-vendor"));
+  var last = null;
+  function check() {
+    var r = logo.getBoundingClientRect(), x = r.left + r.width / 2, y = r.top + r.height / 2, dark = false;
+    if (!header.hasAttribute("data-nav-open")) {
+      for (var i = 0; i < els.length; i++) {
+        var b = els[i].getBoundingClientRect();
+        if (b.width && x >= b.left && x <= b.right && y >= b.top && y <= b.bottom) { dark = true; break; }
+      }
+    }
+    if (dark !== last) { header.classList.toggle("is-dark", dark); last = dark; }
+  }
+  if (window.gsap && gsap.ticker) gsap.ticker.add(check);
+  else { window.addEventListener("scroll", check, { passive: true }); window.addEventListener("resize", check); }
+  check();
+})();
+</script>
+</body>
+</html>
