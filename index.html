@@ -23,7 +23,16 @@
 <link rel="canonical" href="https://sourceaze.com/">
 <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%231E6B3A'/%3E%3Cpath d='M70 30 C70 16 30 14 30 34 C30 52 70 48 70 68 C70 86 30 84 30 70' fill='none' stroke='%239ED65C' stroke-width='13' stroke-linecap='round'/%3E%3C/svg%3E">
-<style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
+<style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0}img{max-width:100%}[hidden]{display:none!important}
+/* Watch the film */
+.film{position:fixed;inset:0;z-index:200;display:flex;align-items:center;justify-content:center;padding:max(16px,env(safe-area-inset-left,0px));background:rgba(8,24,15,.88)}
+.film[hidden]{display:none}
+.film__scrim{position:absolute;inset:0}
+.film__panel{position:relative;width:min(960px,100%);aspect-ratio:16/9;background:#000;border-radius:12px;overflow:hidden;max-height:100%}
+.film__video{width:100%;height:100%;display:block;background:#000;object-fit:contain}
+.film__close{position:absolute;top:.6rem;right:.6rem;z-index:2;font:inherit;font-size:.85rem;padding:.4rem .9rem;border-radius:999px;border:1px solid rgba(255,255,255,.5);background:rgba(8,24,15,.7);color:#fff;cursor:pointer}
+.film__close:focus-visible{outline:2px solid var(--fresh);outline-offset:2px}
+</style>
 <title>Sourceaze | Food sourcing for restaurants, caterers and hotels in the UAE</title>
 <meta name="description" content="Sourceaze cuts your food costs, not your quality. Your purchasing team, with you every day: monthly and yearly sourcing contracts for restaurants, caterers and hotels in the UAE, with 3 to 5 quotes on every item.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500&family=Inter:wght@300;400;500&display=swap">
@@ -678,6 +687,7 @@ button.button{font-family:var(--text)}
         <li class="menu-list-item"><a class="menu-link" href="#categories"><p class="menu-link-heading">Categories</p><div class="menu-link-bg"></div></a></li>
         <li class="menu-list-item"><a class="menu-link" href="#catalog"><p class="menu-link-heading">Search products</p><div class="menu-link-bg"></div></a></li>
         <li class="menu-list-item"><a class="menu-link" href="#contact"><p class="menu-link-heading">Contact</p><div class="menu-link-bg"></div></a></li>
+        <li class="menu-list-item"><a class="menu-link" href="#film" data-watch-film><p class="menu-link-heading">Watch the film</p><div class="menu-link-bg"></div></a></li>
       </ul>
       <address class="menu-details" data-menu-fade>
         <span>+971 50 535 5703</span>
@@ -701,6 +711,7 @@ button.button{font-family:var(--text)}
           <p class="hero_sub"><span class="hero_line">Your purchasing team, with you every day.</span><span class="hero_line">Our track record: at least 10% lower costs.</span></p>
           <div class="hero_actions">
             <a class="button is-fresh hide-mobile-portrait" href="#contracts"><span class="button_orb"></span><span class="button_text">How contracts work</span></a>
+            <a class="button" href="#film" data-watch-film><span class="button_orb"></span><span class="button_text">Watch the film</span></a>
           </div>
         </div>
         <div class="hero_image-wrapper">
@@ -1038,6 +1049,7 @@ button.button{font-family:var(--text)}
           <a href="#categories">Categories</a>
           <a href="#catalog">Search products</a>
           <a href="#contact">Contact</a>
+          <a href="#film" data-watch-film>Watch the film</a>
         </nav>
         <div class="footer_content">
           <a class="footer_logo" href="#top" aria-label="Sourceaze, back to top"><span class="wm rev">Sourc<span class="split"><span class="e-l" aria-hidden="true">e</span>e</span><span class="aze">aze</span></span></a>
@@ -2106,6 +2118,36 @@ button.button{font-family:var(--text)}
   if (window.gsap && gsap.ticker) gsap.ticker.add(check);
   else { window.addEventListener("scroll", check, { passive: true }); window.addEventListener("resize", check); }
   check();
+})();
+</script>
+<div class="film" id="film" role="dialog" aria-modal="true" aria-label="Sourceaze film" hidden>
+  <div class="film__scrim" data-film-close></div>
+  <div class="film__panel">
+    <button class="film__close" type="button" data-film-close>Close</button>
+    <video class="film__video" id="film-video" controls playsinline preload="metadata" poster="media/watch-film.jpg">
+      <source src="media/watch-film.webm" type="video/webm">
+      <source src="media/watch-film.mp4" type="video/mp4">
+    </video>
+  </div>
+</div>
+<script>
+(function () {
+  var film = document.getElementById("film"), v = document.getElementById("film-video");
+  if (!film || !v) return;
+  function open(e) {
+    if (e) e.preventDefault();
+    film.hidden = false;
+    document.documentElement.style.overflow = "hidden";
+    try { v.currentTime = 0; var p = v.play(); if (p && p.catch) p.catch(function () {}); } catch (err) {}
+  }
+  function close() {
+    try { v.pause(); } catch (err) {}
+    film.hidden = true;
+    document.documentElement.style.overflow = "";
+  }
+  document.querySelectorAll("[data-watch-film]").forEach(function (a) { a.addEventListener("click", open); });
+  film.querySelectorAll("[data-film-close]").forEach(function (el) { el.addEventListener("click", close); });
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape" && !film.hidden) close(); });
 })();
 </script>
 </body>
