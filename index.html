@@ -130,8 +130,6 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--leaf);outline-offse
 /* Smooth scroll content */
 #smooth-wrapper{overflow:hidden}
 .is-touch #smooth-wrapper{overflow:visible;overflow-x:clip}
-.is-touch .hero_track{height:calc(2 * max(100vh,36rem));height:calc(2 * max(100svh,36rem))}
-.is-touch .section_hero{position:sticky;top:0}
 html.is-locked{overflow:hidden}
 .section_hero{position:relative;z-index:2;height:100vh;height:100svh;min-height:36rem;display:flex;flex-direction:column;justify-content:flex-start;align-items:center;padding-top:max(7.5rem,15vh);overflow:hidden;background:var(--bg)}
 .hero_title{position:relative;z-index:3;max-width:64rem;text-align:center;color:var(--ink)}
@@ -149,6 +147,15 @@ html.is-locked{overflow:hidden}
 .hero_image_overlay{position:absolute;inset:0;z-index:2;opacity:0;background:radial-gradient(ellipse 75% 60% at 50% 50%,rgba(10,28,18,.72) 0%,rgba(10,28,18,.5) 60%,rgba(10,28,18,.35) 100%)}
 .hero_scene{position:absolute;inset:0;width:100%;height:100%;display:block;background:#174F2D}
 .hero_image-wrapper.has-scene .hero_mosaic{display:none}
+/* Hero: a full-screen background (photos now, the brand film later) with the words over it */
+.section_hero{justify-content:center;padding-top:5.5rem;padding-bottom:3rem;background:#10281A}
+.section_hero .hero_image-wrapper{--hx:0%;--hy:0%;-webkit-clip-path:none;clip-path:none;will-change:transform;transform:none}
+.hero_mosaic{left:0;top:0;bottom:auto;width:100%;height:100%;min-height:0;transform:none}
+.hero_video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;background:#10281A}
+.section_hero .hero_image_overlay{opacity:1;background:linear-gradient(180deg,rgba(8,24,15,.62) 0%,rgba(8,24,15,.38) 32%,rgba(8,24,15,.42) 62%,rgba(8,24,15,.82) 100%),radial-gradient(ellipse 72% 56% at 50% 50%,rgba(8,24,15,.5) 0%,rgba(8,24,15,0) 100%)}
+.section_hero .hero_title{color:var(--white)}
+.section_hero .hero_sub{color:rgba(255,255,255,.88)}
+.section_hero .hero_eyebrow{color:var(--fresh)}
 
 .container{max-width:80rem;margin:0 auto}
 .pad{padding-left:var(--pad-l);padding-right:var(--pad-r)}
@@ -608,7 +615,6 @@ button.button{font-family:var(--text)}
   .section_experts,.section_cta{padding-block:4rem}
 }
 @media (prefers-reduced-motion:reduce){
-  .hero_image-wrapper{--hx:30%}
   .button_orb,.menu-link-heading,.menu-link-bg,.footer_icon,.vb__side,.vb__media,.product_img img{transition:none}
   .rotator__caret{animation:none}
 }
@@ -1380,36 +1386,6 @@ button.button{font-family:var(--text)}
 
   if (reduce) return;
 
-  /* Hero: the photo opens out to fill the screen and the title turns white.
-     Desktop pins the hero; phones use CSS sticky, which the browser scrolls natively. */
-  var mm = gsap.matchMedia();
-  var heroW = document.querySelector(".hero_image-wrapper");
-  mm.add({ wide: "(min-width: 768px)", narrow: "(max-width: 767px)" }, function (ctx) {
-    if (!heroW) return;
-    var cs = getComputedStyle(heroW);
-    var hx = parseFloat(cs.getPropertyValue("--hx")) || (ctx.conditions.wide ? 39 : 30);
-    var hy = parseFloat(cs.getPropertyValue("--hy")) || 60;
-    var mx = ctx.conditions.wide ? 28 : 18;
-    var st = touch
-      ? { trigger: ".hero_track", start: "top top", end: "bottom bottom", scrub: true }
-      : { trigger: ".section_hero", start: "top top", end: "bottom top", scrub: true, pin: true, anticipatePin: 1 };
-    st.invalidateOnRefresh = true;
-    /* how far the hero text must travel to sit in the middle of the screen */
-    function heroShift() {
-      var sec = document.querySelector(".section_hero"), c = document.querySelector(".hero_content");
-      if (!sec || !c) return 0;
-      return Math.max(0, (sec.offsetHeight - c.offsetHeight) / 2 - c.offsetTop);
-    }
-    var scn = window.SZScene = window.SZScene || { p: 0 };
-    gsap.timeline({ scrollTrigger: st })
-      .fromTo(scn, { p: 0 }, { p: 1, ease: "sine.inOut", duration: 5 }, 0)
-      .fromTo(heroW, { "--hx": hx + "%", "--hy": hy + "%" }, { "--hx": mx + "%", duration: 1, ease: "power2.out" })
-      .to(heroW, { "--hx": "0%", "--hy": "0%", ease: "sine.in", duration: 4 })
-      .to(".hero_title, .hero_sub, .hero_eyebrow", { color: "#FFFFFF", ease: "sine.in", duration: 4 }, "<")
-      .to(".hero_image_overlay", { opacity: 1, ease: "sine.in", duration: 4 }, "<")
-      .fromTo(".hero_content", { y: 0 }, { y: heroShift, ease: "sine.inOut", duration: 4 }, "<");
-  });
-
   /* Headings and large text: letters rise into place */
   if (typeof SplitType !== "undefined") {
     document.querySelectorAll("[data-split]").forEach(function (el) {
@@ -1422,6 +1398,19 @@ button.button{font-family:var(--text)}
       });
     });
   }
+
+  /* Hero: the lines rise in on load; on scroll the words drift up at different speeds and fade,
+     while the background moves slower behind them */
+  (function () {
+    var sec = document.querySelector(".section_hero");
+    if (!sec) return;
+    gsap.from(".hero_eyebrow, .hero_sub .hero_line, .hero_actions .button", { y: 26, autoAlpha: 0, duration: 1.1, stagger: 0.12, ease: "power3.out", delay: 0.35 });
+    var words = sec.querySelectorAll(".hero_title .word");
+    var tl = gsap.timeline({ scrollTrigger: { trigger: sec, start: "top top", end: "bottom top", scrub: true } });
+    tl.to(".hero_image-wrapper", { yPercent: 16, scale: 1.06, ease: "none" }, 0)
+      .to(".hero_content", { y: function () { return -sec.offsetHeight * 0.18; }, autoAlpha: 0, ease: "power1.in" }, 0);
+    if (words.length) tl.to(words, { y: function (i) { return -18 - i * 10; }, ease: "none" }, 0);
+  })();
 
   /* Links, paragraphs and buttons slide in */
   gsap.utils.toArray("[data-reveal]").forEach(function (el) {
