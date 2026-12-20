@@ -225,8 +225,10 @@ html.is-locked{overflow:hidden}
 /* Statement with rotating word */
 .section_statement{padding-block:9rem 5rem;text-align:center}
 .statement{max-width:52rem;margin:0 auto;font-family:var(--display);font-weight:400;font-size:clamp(1.9rem,3.4vw,3.2rem);line-height:1.2;letter-spacing:-.025em;text-wrap:balance}
-.rotator{color:var(--leaf);white-space:nowrap}
-.rotator__caret{display:inline-block;width:2px;height:.9em;background:var(--leaf);margin-left:3px;vertical-align:-.06em;animation:blink 1s steps(1) infinite}
+.rotator{color:var(--leaf);white-space:nowrap;display:inline-block;min-width:14ch;text-align:left}
+.rotator__word{display:inline-block;transition:opacity .4s ease}
+.rotator__word.is-out{opacity:0}
+.rotator__caret{display:none}
 @keyframes blink{50%{opacity:0}}
 
 /* Vendors and buyers split */
@@ -747,7 +749,7 @@ button.button{font-family:var(--text)}
       </div>
 
       <section class="section_statement pad" id="about" aria-label="What we do">
-        <p class="statement" data-reveal>We connect <span class="rotator"><span class="rotator__word">restaurants</span><span class="rotator__caret" aria-hidden="true"></span></span> with trusted vendors for the best quality at the best price.</p>
+        <p class="statement" data-reveal>We connect <span class="rotator"><span class="rotator__word">restaurants</span></span> with trusted vendors.</p>
       </section>
 
       <section class="film-about pad" id="about-film" aria-label="About Sourceaze">
@@ -1276,7 +1278,7 @@ button.button{font-family:var(--text)}
   }
   var st = document.querySelector(".statement");
   if (st && sz.role === "vendor") {
-    st.innerHTML = 'We bring your products to <span class="rotator"><span class="rotator__word">restaurants</span><span class="rotator__caret" aria-hidden="true"></span></span> across the UAE, with steady orders and one team handling delivery.';
+    st.innerHTML = 'We bring your products to <span class="rotator"><span class="rotator__word">restaurants</span></span> across the UAE.';
   }
   var vb = document.querySelector(".vb"), buyerSide = document.querySelector(".vb__side.is-buyer");
   if (vb && buyerSide && sz.role !== "vendor") vb.insertBefore(buyerSide, vb.firstChild);
@@ -1414,21 +1416,19 @@ button.button{font-family:var(--text)}
     });
   });
 
-  /* Rotating word in the statement */
+  /* Rotating word in the statement: a slow, calm fade */
   var rWord = document.querySelector(".rotator__word");
   var rWords = ["restaurants", "caterers", "hotels", "FMCG brands", "cloud kitchens"];
   if (rWord && !reduce) {
     var ri = 0;
-    (function cycle() {
+    setInterval(function () {
+      rWord.classList.add("is-out");
       setTimeout(function () {
-        var cur = rWord.textContent, n = cur.length;
-        (function del() {
-          if (n > 0) { rWord.textContent = cur.slice(0, --n); setTimeout(del, 45); return; }
-          ri = (ri + 1) % rWords.length; var next = rWords[ri], m = 0;
-          (function add() { rWord.textContent = next.slice(0, ++m); if (m < next.length) setTimeout(add, 70); else cycle(); })();
-        })();
-      }, 2200);
-    })();
+        ri = (ri + 1) % rWords.length;
+        rWord.textContent = rWords[ri];
+        rWord.classList.remove("is-out");
+      }, 400);
+    }, 3400);
   }
 
   if (reduce) return;
