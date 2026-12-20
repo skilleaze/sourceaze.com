@@ -32,6 +32,14 @@
 .film__video{width:100%;height:100%;display:block;background:#000;object-fit:contain}
 .film__close{position:absolute;top:.6rem;right:.6rem;z-index:2;font:inherit;font-size:.85rem;padding:.4rem .9rem;border-radius:999px;border:1px solid rgba(255,255,255,.5);background:rgba(8,24,15,.7);color:#fff;cursor:pointer}
 .film__close:focus-visible{outline:2px solid var(--fresh);outline-offset:2px}
+/* About us film, mid-page */
+.film-about{padding-block:5rem}
+.film-about__inner{max-width:60rem;margin-inline:auto;display:flex;flex-direction:column;gap:1rem}
+.film-about__title{margin:0;font-size:clamp(2rem,4vw,3rem);line-height:1.05}
+.film-about__text{margin:0;max-width:36rem;opacity:.85}
+.film-about__video{width:100%;aspect-ratio:16/9;height:auto;display:block;background:#000;border-radius:12px;object-fit:contain}
+@media (max-width:767px){.film-about{padding-block:3rem}}
+
 </style>
 <title>Sourceaze | Food sourcing for restaurants, caterers and hotels in the UAE</title>
 <meta name="description" content="Sourceaze cuts your food costs, not your quality. Your purchasing team, with you every day: monthly and yearly sourcing contracts for restaurants, caterers and hotels in the UAE, with 3 to 5 quotes on every item.">
@@ -742,7 +750,18 @@ button.button{font-family:var(--text)}
         <p class="statement" data-reveal>We connect <span class="rotator"><span class="rotator__word">restaurants</span><span class="rotator__caret" aria-hidden="true"></span></span> with trusted vendors for the best quality at the best price.</p>
       </section>
 
-      <section class="section_contracts pad" id="contracts" aria-label="Sourcing contracts">
+      <section class="film-about pad" id="about-film" aria-label="About Sourceaze">
+  <div class="film-about__inner">
+    <p class="eyebrow">About us</p>
+    <h2 class="film-about__title">Watch about us</h2>
+    <p class="film-about__text">See how Sourceaze works, from the first quote to daily delivery.</p>
+    <video class="film-about__video" id="about-video" controls playsinline preload="metadata" poster="media/watch-film.jpg">
+      <source src="media/watch-film.webm" type="video/webm">
+      <source src="media/watch-film.mp4" type="video/mp4">
+    </video>
+  </div>
+</section>
+<section class="section_contracts pad" id="contracts" aria-label="Sourcing contracts">
         <div class="container">
           <div class="contracts_head">
             <div class="contracts_title">
@@ -2144,6 +2163,36 @@ button.button{font-family:var(--text)}
   document.querySelectorAll("[data-watch-film]").forEach(function (a) { a.addEventListener("click", open); });
   film.querySelectorAll("[data-film-close]").forEach(function (el) { el.addEventListener("click", close); });
   document.addEventListener("keydown", function (e) { if (e.key === "Escape" && !film.hidden) close(); });
+})();
+</script>
+<script>
+(function () {
+  var phone = window.matchMedia("(max-width: 900px)");
+  function goFull(v) {
+    try {
+      var req = v.requestFullscreen || v.webkitRequestFullscreen;
+      if (req) {
+        var p = req.call(v);
+        if (p && p.then) p.then(function () {
+          if (screen.orientation && screen.orientation.lock) screen.orientation.lock("landscape").catch(function () {});
+        }).catch(function () {});
+      } else if (v.webkitEnterFullscreen) {
+        v.webkitEnterFullscreen();
+      }
+    } catch (err) {}
+  }
+  function onFsChange() {
+    if (!document.fullscreenElement && !document.webkitFullscreenElement && screen.orientation && screen.orientation.unlock) {
+      try { screen.orientation.unlock(); } catch (err) {}
+    }
+  }
+  document.addEventListener("fullscreenchange", onFsChange);
+  document.addEventListener("webkitfullscreenchange", onFsChange);
+  ["film-video", "about-video"].forEach(function (id) {
+    var v = document.getElementById(id);
+    if (!v) return;
+    v.addEventListener("play", function () { if (phone.matches) goFull(v); });
+  });
 })();
 </script>
 </body>
