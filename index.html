@@ -225,8 +225,7 @@ html.is-locked{overflow:hidden}
 /* Statement with rotating word */
 .section_statement{padding-block:9rem 5rem;text-align:center}
 .statement{max-width:52rem;margin:0 auto;font-family:var(--display);font-weight:400;font-size:clamp(1.9rem,3.4vw,3.2rem);line-height:1.2;letter-spacing:-.025em;text-wrap:balance}
-.rotator{color:var(--leaf);white-space:nowrap;display:inline-block;min-width:14ch;text-align:center}
-.statement{text-align:center}
+.rotator{color:var(--leaf);white-space:nowrap;display:inline-block;min-width:14ch}
 .rotator__word{display:inline-block;transition:opacity .4s ease}
 .rotator__word.is-out{opacity:0}
 .rotator__caret{display:none}
@@ -257,6 +256,7 @@ html.is-locked{overflow:hidden}
 .vb__link svg{width:1em;height:1em}
 @media (max-width:767px){
   .section_statement{padding-block:6rem 3rem}
+  .statement,.rotator{text-align:center}
   .vb{flex-direction:column}
   .vb__side{flex:none;padding:1.75rem}
   .vb:hover .vb__side:hover{flex-grow:0}
