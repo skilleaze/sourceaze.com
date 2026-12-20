@@ -132,7 +132,7 @@ button.ghost{background:none;border:1px solid var(--line);padding:6px 10px;borde
   $("send-link").onclick = async function () {
     var email = $("email").value.trim();
     if (!email) { $("login-msg").textContent = "Enter your email."; return; }
-    var r = await db.auth.signInWithOtp({ email: email, options: { emailRedirectTo: location.origin + location.pathname, shouldCreateUser: false } });
+    var r = await db.auth.signInWithOtp({ email: email, options: { emailRedirectTo: location.origin + location.pathname } });
     $("login-msg").textContent = r.error ? r.error.message : "Check your email for the sign-in link.";
     $("login-msg").className = r.error ? "err" : "muted";
   };
