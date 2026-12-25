@@ -1,0 +1,28 @@
+# Sourceaze SEO autopilot log
+
+Each daily run reads seo/AUTOPILOT.md and this log, then adds three lines at the bottom.
+
+## Needs Muneez
+
+- Search Console and Bing Webmaster: sign in with the owner Google account in Chrome, then add sourceaze.com, verify, submit the three sitemaps (sitemap.xml, sitemap-cities.xml, sitemap-guides.xml) and request indexing for the main pages.
+- Business listings: approve the list and the text (step 5 of the setup), then fill them in through the browser.
+- Social autopilot: review the first week of posts before anything is posted (step 6 of the setup).
+- Confirm the seven emirates delivery for Hatta, Kalba, Dibba, Khor Fakkan, Ruwais, Madinat Zayed and Al Dhaid before those cities open.
+- Confirm the proof of the 10% saving before it is used in ads.
+
+## Needs browser
+
+- Search Console: add the URL property https://sourceaze.com/, verify (HTML file), submit sitemaps, request indexing for the main pages.
+- Bing Webmaster Tools: import from Search Console, check sitemaps, then send changed addresses with IndexNow after each publish.
+- Business listings: check each site, then create or claim it in the browser when Muneez is at the computer.
+
+## Setup record, 26 Dec 2026
+
+- Checked: the zip is for Sourceaze (sourceaze.com). Brand matches this project.
+- Code: patch sourceaze-seo-ready.patch applied on branch seo-ready (commit 0fc2004), based on 9181aad. Build: node seo/build.mjs, 171 pages (8 cities, 18 services, hubs, locations, About).
+- Added: robots.txt (search and AI crawlers allowed, /admin/ closed), llms.txt, About page (/about), sitemap.xml, Organization data on the homepage, BreadcrumbList on the four First guides.
+- Left out on purpose: the three held guides (forex, study abroad, recruitment), held until their websites open. Later guides wait in seo/guides-later/.
+- IndexNow key file created in the site root (its name is the key, public by design; not written here).
+- Not done yet: Search Console, Bing, listings, social first week, daily schedule run.
+- Website shows the company contact number on the homepage (already there). Rule: no phone or WhatsApp numbers in posts or ads.
+- Facts page lists no social profile links, because none exist on the site yet. Add sameAs when profiles are confirmed.

@@ -71,5 +71,26 @@ export const B = {
  cityLead: (c) => fill("Your purchasing team for restaurants, caterers and hotels in {c}, with 3 to 5 quotes on every item.", c),
  cityLine: (c) => fill("Wherever people work, stay or study, somebody has to buy food and packing every day.", c),
  lang: (c, l) => fill("You can send your list in English or Arabic. A photo of the item also works.", c, l),
- local: (s, c) => [fill("Do you deliver in {c}?", c), ({})[c.slug] || fill("Yes, {c} is part of our UAE delivery area. The delivery days and minimum order depend on the vendor and are shown with your quote.", c)],
+ local: (s, c) => [fill("Do you deliver in {c}?", c), fill("Yes, {c} is part of our delivery area in the UAE.", c)],
+ pages: [
+  {
+   url: "/about",
+   title: "About Sourceaze: food sourcing in the UAE | Sourceaze",
+   desc: "Sourceaze is a food and FMCG sourcing service for restaurants, caterers and hotels in the UAE. Who we are, where we work and how to buy.",
+   h1: "About Sourceaze",
+   lead: "Sourceaze is a food and FMCG sourcing service for restaurants, caterers and hotels in the UAE.",
+   sections: [
+    ["What Sourceaze does", ["Sourceaze buys food and FMCG products for restaurants, caterers and hotels in the UAE. We offer monthly and yearly sourcing contracts, and one-off quotes.", "On every request we get 3 to 5 quotes, so you can compare before you order. Contracts come with payment terms of 30 or 60 days."]],
+    ["Where we work", ["We deliver in all seven emirates of the UAE.", "Each city page on this website lists the services we offer in that city."]],
+    ["Track record", ["More than 25 years in UAE food purchasing.", "Our track record is at least 10% lower costs. This is a track record, not a guarantee."]],
+    ["Who runs it", ["Sourceaze is part of The Eaze Group.", "Rishab is a co-founder of Sourceaze."]],
+    ["How to buy from us", ["Email hello@sourceaze.com and tell us what you buy today. We come back with 3 to 5 quotes to compare."]]
+   ],
+   faqs: [
+    ["What is Sourceaze?", "Sourceaze is a food and FMCG sourcing service for restaurants, caterers and hotels in the UAE. It offers monthly and yearly contracts and one-off quotes."],
+    ["Who can find food suppliers for a restaurant in Dubai?", "Sourceaze sources food and FMCG products for restaurants in Dubai. Every request gets 3 to 5 quotes. Send your list to hello@sourceaze.com."],
+    ["How can a UAE restaurant lower its food cost?", "Compare several quotes for each item, and plan monthly or yearly contracts with clear payment terms. Sourceaze's track record is at least 10% lower costs, which is not a guarantee."]
+   ]
+  }
+ ],
 };
