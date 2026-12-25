@@ -27,5 +27,5 @@ Each daily run reads seo/AUTOPILOT.md and this log, then adds three lines at the
 - Website shows the company contact number on the homepage (already there). Rule: no phone or WhatsApp numbers in posts or ads.
 - Facts page lists no social profile links, because none exist on the site yet. Add sameAs when profiles are confirmed.
 - 26 Dec 2026 (Sat), daily run: health check OK. Live site, robots.txt, sitemap.xml, llms.txt and /about return 200. Build passes with 171 pages. Facts match on home, About, llms.txt and built pages (25 years, 3 to 5 quotes, 30 or 60 days, seven emirates, 10% as track record only).
-- 26 Dec 2026: published the direct answer for /services/food-suppliers, now 57 words (was 14), from section 2 facts only. The other 17 service answers are still 6 to 14 words, to fix over the coming days.
+- 26 Dec 2026: published the direct answer for /services/food-suppliers, now 57 words (was 14), from section 2 facts only, live and checked; sent to IndexNow (accepted). The other 17 service answers are still 6 to 14 words, to fix over the coming days.
 - 26 Dec 2026: listing follow-up: none yet, waiting for Muneez's yes on the list (Needs Muneez). Search Console, Bing, IndexNow and the monthly AI test need the browser (Needs browser).
