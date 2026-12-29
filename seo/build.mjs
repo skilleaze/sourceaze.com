@@ -118,7 +118,7 @@ const contact = () => page({ url: "/contact", title: `Contact | ${B.name}`, desc
 
 // Fixed pages with their own address, listed in sitemap.xml. Text is in brand.mjs under "pages".
 const fixed = (x) => page({ url: x.url, title: x.title, desc: x.desc, h1: x.h1, lead: x.lead, eyebrow: B.name, trail: [["Home", "/"], [x.h1, x.url]], open: true,
-  body: x.sections.map(([h, v], i) => `<section class="cp-sec${i % 2 ? " cp-alt" : ""}"><div class="cp-w"><h2>${esc(h)}</h2>${typeof v[0] === "string" ? v.map((t) => `<p>${esc(t)}</p>`).join("") : cards(v)}</div></section>`).join("") + (x.faqs ? faqs(x.faqs) : ""), ld: [...(x.faqs ? [faqLd(x.faqs)] : []), ...(x.ld || [])] });
+  body: x.sections.map(([h, v], i) => `<section class="cp-sec${i % 2 ? " cp-alt" : ""}"><div class="cp-w"><h2>${esc(h)}</h2>${typeof v[0] === "string" ? v.map((t) => `<p>${esc(t).replace("part of The Eaze Group.", 'part of <a href="https://www.theeazegroup.com/">The Eaze Group</a>.')}</p>`).join("") : cards(v)}</div></section>`).join("") + (x.faqs ? faqs(x.faqs) : ""), ld: [...(x.faqs ? [faqLd(x.faqs)] : []), ...(x.ld || [])] });
 
 /* write */
 if (B.copyFrom) { // sites with no build step of their own: copy the site first, then add the pages
